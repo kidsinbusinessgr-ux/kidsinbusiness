@@ -4,6 +4,7 @@ import { BOOK_CHAPTERS, TOTAL_COINS } from "@/config/bookConfig";
 import { supabase } from "@/integrations/supabase/client";
 import { Progress } from "@/components/ui/progress";
 import { checkBookAccess, clearBookAccess, hadOldAccess, BOOK_USER_KEY } from "@/lib/bookAccess";
+import BookLanding from "@/components/BookLanding";
 
 interface BookProgress {
   chapter_id: number;
@@ -25,6 +26,7 @@ export default function BookDashboard() {
   const [isFounder, setIsFounder] = useState(false);
   const [authLoading, setAuthLoading] = useState(true);
   const [showIntro, setShowIntro] = useState(false);
+  const [checked, setChecked] = useState(false);
 
   // Audio source — update path when file is ready
   const AUTHOR_AUDIO_SRC = "/audio/welcome.m4a";
@@ -118,6 +120,7 @@ export default function BookDashboard() {
       }
     }
     setAuthLoading(false);
+    setChecked(true);
   };
 
   const handleChapterClick = (chapterId: number, isUnlocked: boolean) => {
@@ -154,6 +157,18 @@ export default function BookDashboard() {
     localStorage.setItem("intro_seen", "1");
     setShowIntro(false);
   };
+
+  // Επισκέπτες χωρίς σύνδεση: η αρχική σελίδα του βιβλίου
+  if (!checked) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-[#FFFBF2]">
+        <img src="/badge-mikroi-ependytes.png" alt="" className="w-32 animate-pulse" />
+      </div>
+    );
+  }
+  if (!isLoggedIn) {
+    return <BookLanding audioSrc={AUTHOR_AUDIO_SRC} />;
+  }
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
