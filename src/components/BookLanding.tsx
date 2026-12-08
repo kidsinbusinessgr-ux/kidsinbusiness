@@ -7,6 +7,9 @@ import { BOOK_CHAPTERS, TOTAL_COINS } from "@/config/bookConfig";
 const FREE_CHAPTERS = 3;
 const PURPLE = "#4B2A86";
 const TEAL = "#5FB8B2";
+// Σελίδα αγοράς του βιβλίου
+const BUY_URL =
+  "https://fylatos.com/shop/%ce%bc%ce%b9%ce%ba%cf%81%ce%bf%ce%af-%ce%b5%cf%80%ce%b5%ce%bd%ce%b4%cf%85%cf%84%ce%ad%cf%82-%ce%bc%ce%b5%ce%b3%ce%ac%ce%bb%ce%bf-%ce%bc%ce%ad%ce%bb%ce%bb%ce%bf%ce%bd/";
 
 const ISLANDS = [
   { name: "Το Νησί της Ανακάλυψης", emoji: "🏝️", bg: "from-amber-100 to-orange-100", chapters: BOOK_CHAPTERS.slice(0, 4) },
@@ -80,6 +83,14 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
               >
                 🔑 Έχω το βιβλίο
               </button>
+              <a
+                href={BUY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-2xl bg-white px-6 py-3 text-base font-bold text-[#3B2170] shadow-lg hover:bg-purple-50"
+              >
+                🛒 Αγόρασε το βιβλίο
+              </a>
             </div>
             <p className="mt-4 text-sm text-white/80">
               Ο κωδικός βρίσκεται στο εσωτερικό εξώφυλλο του βιβλίου.
@@ -227,6 +238,14 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
               Το παιδί διαβάζει το βιβλίο και συνεχίζει εδώ με κουίζ και δραστηριότητες. Ο κωδικός στο
               εσωτερικό εξώφυλλο ξεκλειδώνει όλα τα κεφάλαια.
             </p>
+            <a
+              href={BUY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-block font-bold text-purple-700 hover:underline"
+            >
+              Αγόρασε το βιβλίο →
+            </a>
           </div>
           <div className="rounded-3xl bg-white p-6 shadow-sm">
             <div className="text-3xl">🧮</div>
@@ -293,6 +312,14 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
             >
               🔑 Έχω το βιβλίο
             </button>
+            <a
+              href={BUY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-2xl bg-white px-6 py-3 font-bold text-[#3B2170] hover:bg-purple-50"
+            >
+              🛒 Αγόρασε το βιβλίο
+            </a>
           </div>
         </div>
       </section>

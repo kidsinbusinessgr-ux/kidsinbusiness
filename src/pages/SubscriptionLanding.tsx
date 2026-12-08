@@ -118,6 +118,14 @@ const SubscriptionLanding = () => {
             </div>
           )}
           <p style={{ fontSize: 12, color: "#888", margin: "12px 0 0" }}>🎁 Δωρεάν με κάθε αγορά βιβλίου</p>
+          <a
+            href="https://fylatos.com/shop/%ce%bc%ce%b9%ce%ba%cf%81%ce%bf%ce%af-%ce%b5%cf%80%ce%b5%ce%bd%ce%b4%cf%85%cf%84%ce%ad%cf%82-%ce%bc%ce%b5%ce%b3%ce%ac%ce%bb%ce%bf-%ce%bc%ce%ad%ce%bb%ce%bb%ce%bf%ce%bd/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ display: "block", marginTop: 14, backgroundColor: "#f4b400", color: "#1a0a3d", borderRadius: 10, padding: "11px 20px", fontSize: 15, fontWeight: 800, textDecoration: "none" }}
+          >
+            🛒 Αγόρασε το βιβλίο
+          </a>
         </div>
       </section>
 
