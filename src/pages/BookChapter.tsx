@@ -181,7 +181,7 @@ const BookChapter = () => {
   const s = {
     page: { minHeight: "100vh", background: "#FFFBF2", fontFamily: "'Inter', sans-serif", paddingBottom: 60 } as React.CSSProperties,
     header: { background: "linear-gradient(160deg, #5FB8B2 0%, #3E9C97 100%)", borderBottom: "6px solid", borderImage: `linear-gradient(90deg, ${grad}) 1`, padding: "24px 20px 32px" } as React.CSSProperties,
-    backBtn: { background: "rgba(255,255,255,0.2)", border: "none", color: "#fff", fontWeight: 700, fontSize: 13, padding: "6px 14px", borderRadius: 99, cursor: "pointer", marginBottom: 16, display: "inline-flex", alignItems: "center", gap: 4 } as React.CSSProperties,
+    backBtn: { background: "#4B2A86", border: "none", color: "#fff", fontWeight: 700, fontSize: 13, padding: "8px 16px", borderRadius: 99, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 4 } as React.CSSProperties,
     body: { padding: "24px 16px", maxWidth: 680, margin: "0 auto" },
     card: { background: "#fff", borderRadius: 18, padding: "24px", marginBottom: 16, boxShadow: "0 4px 16px rgba(39,15,87,0.07)" } as React.CSSProperties,
     cardTitle: { fontSize: 16, fontWeight: 800, color: "#4B2A86", marginBottom: 14, display: "flex", alignItems: "center", gap: 8 },
@@ -215,12 +215,13 @@ const BookChapter = () => {
 
   return (
     <div style={s.page}>
+      {/* Λευκή μπάρα με το λογότυπο, πάνω από το πράσινο */}
+      <div style={{ background: "#fff", borderBottom: "1px solid rgba(0,0,0,0.06)", padding: "10px 20px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+        <button style={s.backBtn} onClick={() => navigate("/book")}>← Όλα τα κεφάλαια</button>
+        <img src="/logo.png" alt="Kids in Business" style={{ height: 40, width: "auto" }} />
+      </div>
       {/* HEADER */}
       <div style={s.header}>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
-          <button style={s.backBtn} onClick={() => navigate("/book")}>← Όλα τα κεφάλαια</button>
-          <img src="/logo.png" alt="Kids in Business" style={{ height: 32, width: "auto", opacity: 0.9 }} />
-        </div>
         <div style={{ color: "rgba(255,255,255,0.75)", fontSize: 12, fontWeight: 600, letterSpacing: "0.06em", marginBottom: 4 }}>ΚΕΦΑΛΑΙΟ {ch.id} · {ch.emoji}</div>
         <div style={{ color: "#fff", fontSize: 24, fontWeight: 900, lineHeight: 1.2, marginBottom: 4 }}>{ch.titleEl}</div>
         <div style={{ color: "rgba(255,255,255,0.8)", fontSize: 14 }}>{ch.subtitleEl}</div>
