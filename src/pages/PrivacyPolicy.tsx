@@ -3,12 +3,12 @@ import { useNavigate } from "react-router-dom";
 export default function PrivacyPolicy() {
   const navigate = useNavigate();
   return (
-    <div className="min-h-screen bg-gray-50 py-12 px-4">
+    <div className="min-h-screen bg-[#FFFBF2] py-12 px-4">
       <div className="max-w-2xl mx-auto bg-white rounded-2xl shadow-sm p-8">
-        <button onClick={() => navigate(-1)} className="text-purple-600 text-sm mb-6 hover:underline">
+        <button onClick={() => navigate(-1)} className="text-[#4B2A86] text-sm mb-6 hover:underline">
           ← Πίσω
         </button>
-        <h1 className="text-2xl font-bold text-gray-800 mb-1">
+        <h1 className="text-2xl font-black text-[#4B2A86] mb-1">
           Πολιτική Απορρήτου &amp; Όροι Χρήσης
         </h1>
         <p className="text-xs text-gray-400 mb-8">Τελευταία ενημέρωση: Αύγουστος 2026</p>
@@ -17,7 +17,7 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-base font-semibold text-gray-800 mb-2">1. Υπεύθυνος Επεξεργασίας</h2>
             <p>Αρνιθενού Σταυρούλα — Kids in Business GR<br />
-            Email: <a href="mailto:kidsinbusinessgr@gmail.com" className="text-purple-600 hover:underline">kidsinbusinessgr@gmail.com</a></p>
+            Email: <a href="mailto:kidsinbusinessgr@gmail.com" className="text-[#4B2A86] hover:underline">kidsinbusinessgr@gmail.com</a></p>
           </section>
 
           <section>
@@ -53,7 +53,7 @@ export default function PrivacyPolicy() {
               <li>Διαγραφής («δικαίωμα στη λήθη»)</li>
               <li>Φορητότητας δεδομένων</li>
             </ul>
-            <p className="mt-2">Για αίτημα: <a href="mailto:kidsinbusinessgr@gmail.com" className="text-purple-600 hover:underline">kidsinbusinessgr@gmail.com</a></p>
+            <p className="mt-2">Για αίτημα: <a href="mailto:kidsinbusinessgr@gmail.com" className="text-[#4B2A86] hover:underline">kidsinbusinessgr@gmail.com</a></p>
           </section>
 
           <section>
@@ -78,7 +78,7 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-base font-semibold text-gray-800 mb-2">9. Επικοινωνία</h2>
             <p>Kids in Business GR<br />
-            <a href="mailto:kidsinbusinessgr@gmail.com" className="text-purple-600 hover:underline">kidsinbusinessgr@gmail.com</a></p>
+            <a href="mailto:kidsinbusinessgr@gmail.com" className="text-[#4B2A86] hover:underline">kidsinbusinessgr@gmail.com</a></p>
           </section>
 
         </div>

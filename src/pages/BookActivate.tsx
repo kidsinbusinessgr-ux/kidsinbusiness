@@ -76,7 +76,7 @@ export default function BookActivate() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-[#FFFBF2] flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-8">
@@ -121,7 +121,7 @@ export default function BookActivate() {
             <button
               onClick={handleActivate}
               disabled={loading}
-              className="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white font-bold py-3 rounded-xl hover:opacity-90 transition-opacity disabled:opacity-50"
+              className="w-full bg-[#4B2A86] text-white font-bold py-3 rounded-xl hover:opacity-90 transition-opacity disabled:opacity-50"
             >
               {loading ? "Ελέγχω τον κωδικό..." : "🚀 Ξεκλείδωσε τώρα!"}
             </button>

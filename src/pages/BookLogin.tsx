@@ -94,7 +94,7 @@ const BookLogin = () => {
     border: "2px solid #e0d4f5",
     fontSize: 15,
     fontWeight: 600,
-    color: "#270F57",
+    color: "#4B2A86",
     outline: "none",
     boxSizing: "border-box",
     background: "#faf7ff",
@@ -103,16 +103,16 @@ const BookLogin = () => {
   });
 
   return (
-    <div style={{ minHeight: "100vh", background: "linear-gradient(135deg, #270F57, #765F8F)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "'Inter', sans-serif", padding: "20px" }}>
-      <div style={{ background: "#fff", borderRadius: 24, padding: "40px 32px", maxWidth: 420, width: "100%", textAlign: "center", boxShadow: "0 20px 60px rgba(39,15,87,0.3)" }}>
+    <div style={{ minHeight: "100vh", background: "linear-gradient(160deg, #5FB8B2 0%, #3E9C97 100%)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "'Inter', sans-serif", padding: "20px" }}>
+      <div style={{ background: "#fff", borderRadius: 24, padding: "40px 32px", maxWidth: 420, width: "100%", textAlign: "center", boxShadow: "0 20px 60px rgba(0,0,0,0.18)" }}>
         <img src="/logo.png" alt="Kids in Business" style={{ height: 70, width: "auto", margin: "0 auto 16px" }} />
-        <div style={{ fontSize: 22, fontWeight: 900, color: "#270F57", marginBottom: 4 }}>Μικροί Επενδυτές</div>
+        <div style={{ fontSize: 22, fontWeight: 900, color: "#4B2A86", marginBottom: 4 }}>Μικροί Επενδυτές</div>
         <div style={{ fontSize: 14, color: "#765F8F", marginBottom: 28, lineHeight: 1.5 }}>
           Μεγάλο Μέλλον<br />Συμπλήρωσε τα στοιχεία σου για να ξεκινήσεις!
         </div>
 
         {returning && !checking && (
-          <div style={{ fontSize: 13, color: "#270F57", fontWeight: 600, marginBottom: 16, padding: "10px 14px", background: "#f3edff", borderRadius: 12, lineHeight: 1.5 }}>
+          <div style={{ fontSize: 13, color: "#4B2A86", fontWeight: 600, marginBottom: 16, padding: "10px 14px", background: "#f3edff", borderRadius: 12, lineHeight: 1.5 }}>
             👋 Καλώς ήρθες ξανά! Γράψε τον κωδικό του βιβλίου σου μία φορά ακόμα. Η πρόοδός σου μένει όπως ήταν.
           </div>
         )}
@@ -131,7 +131,7 @@ const BookLogin = () => {
         )}
 
         <button
-          style={{ width: "100%", padding: "14px", borderRadius: 14, background: loading ? "#aaa" : "linear-gradient(135deg, #270F57, #765F8F)", color: "#fff", fontWeight: 800, fontSize: 16, border: "none", cursor: loading ? "default" : "pointer", marginBottom: 16 }}
+          style={{ width: "100%", padding: "14px", borderRadius: 14, background: loading ? "#aaa" : "#4B2A86", color: "#fff", fontWeight: 800, fontSize: 16, border: "none", cursor: loading ? "default" : "pointer", marginBottom: 16 }}
           onClick={handleSubmit} disabled={loading || checking}
         >
           {loading || checking ? "Φόρτωση..." : "Είσοδος 🚀"}

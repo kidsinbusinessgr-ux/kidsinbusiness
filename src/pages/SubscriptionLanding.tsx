@@ -37,22 +37,22 @@ const SubscriptionLanding = () => {
   ];
 
   return (
-    <div style={{ minHeight: "100vh", backgroundColor: "#fff9e9", fontFamily: "'Segoe UI', Arial, sans-serif", margin: 0, padding: 0 }}>
+    <div style={{ minHeight: "100vh", backgroundColor: "#FFFBF2", fontFamily: "'Segoe UI', Arial, sans-serif", margin: 0, padding: 0 }}>
       {/* Header */}
-      <header style={{ backgroundColor: "#270F57", padding: "16px 32px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+      <header style={{ backgroundColor: "#fff", borderBottom: "1px solid rgba(0,0,0,0.06)", padding: "12px 24px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
         <img src="/logo.png" alt="Kids in Business" style={{ height: 44 }} />
         <nav style={{ display: "flex", gap: 24, alignItems: "center" }}>
-          <a href="/book" style={{ color: "#fff9e9", textDecoration: "none", fontSize: 14, fontWeight: 500 }}>Το Βιβλίο</a>
-          <a href="/auth" style={{ color: "#fff9e9", textDecoration: "none", fontSize: 14, fontWeight: 600, backgroundColor: "rgba(255,249,233,0.18)", padding: "7px 18px", borderRadius: 20 }}>Είσοδος</a>
+          <a href="/book" style={{ color: "#4B2A86", textDecoration: "none", fontSize: 14, fontWeight: 700 }}>Το Βιβλίο</a>
+          <a href="/auth" style={{ color: "#fff", textDecoration: "none", fontSize: 14, fontWeight: 700, backgroundColor: "#4B2A86", padding: "8px 20px", borderRadius: 999 }}>Είσοδος</a>
         </nav>
       </header>
 
       {/* Hero */}
-      <section style={{ backgroundColor: "#270F57", color: "#fff9e9", textAlign: "center", padding: "60px 24px 100px" }}>
+      <section style={{ background: "linear-gradient(160deg, #5FB8B2 0%, #3E9C97 100%)", color: "#fff", textAlign: "center", padding: "60px 24px 100px" }}>
         {/* No age here: the book and the app are for different ages (shown on each). */}
 
         <h1 style={{ fontSize: "clamp(28px, 5vw, 52px)", fontWeight: 900, lineHeight: 1.15, margin: "0 auto 22px", maxWidth: 680 }}>
-          Μικροί Επενδυτές,<br />Μεγάλο Μέλλον
+          Μικροί Επενδυτές,<br /><span style={{ color: "#FDE047" }}>Μεγάλο Μέλλον</span>
         </h1>
         <p style={{ fontSize: "clamp(15px, 2.5vw, 18px)", opacity: 0.82, maxWidth: 560, margin: "0 auto 28px", lineHeight: 1.7 }}>
           Μάθε για χρήματα, αποταμίευση, επενδύσεις και επιχειρηματικότητα — μέσα από κεφάλαια, κουίζ και παιχνίδια.
@@ -61,7 +61,7 @@ const SubscriptionLanding = () => {
         {/* Feature badges */}
         <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap", marginBottom: 28 }}>
           {["📚 16 Κεφάλαια", "🎮 Παιχνίδι Αγοράς", "✅ Κουίζ"].map((t) => (
-            <span key={t} style={{ backgroundColor: "rgba(255,249,233,0.14)", borderRadius: 20, padding: "6px 16px", fontSize: 13 }}>{t}</span>
+            <span key={t} style={{ backgroundColor: "rgba(255,255,255,0.2)", fontWeight: 700, borderRadius: 20, padding: "6px 16px", fontSize: 13 }}>{t}</span>
           ))}
         </div>
 
@@ -90,14 +90,14 @@ const SubscriptionLanding = () => {
         {/* Card 1 — Book Code */}
         <div style={{ ...cardBase, backgroundColor: "#fff", boxShadow: "0 8px 32px rgba(39,15,87,0.13)" }}>
           <div style={{ fontSize: 46, marginBottom: 12 }}>📚</div>
-          <h2 style={{ color: "#270F57", fontSize: 20, fontWeight: 800, margin: "0 0 8px" }}>Έχω το Βιβλίο</h2>
+          <h2 style={{ color: "#4B2A86", fontSize: 20, fontWeight: 800, margin: "0 0 8px" }}>Έχω το Βιβλίο</h2>
           <p style={{ color: "#5a4070", fontSize: 12, fontWeight: 700, margin: "0 0 10px" }}>Για παιδιά 7–12 ετών</p>
           <p style={{ color: "#5a4070", fontSize: 14, lineHeight: 1.7, margin: "0 0 20px" }}>
             Αγόρασες το βιβλίο; Εισάγαγε τον κωδικό σου και απόκτησε <strong>δωρεάν</strong> πρόσβαση στην πλατφόρμα.
           </p>
           {!showCodeInput ? (
             <button onClick={() => setShowCodeInput(true)}
-              style={{ backgroundColor: "#270F57", color: "#fff9e9", border: "none", borderRadius: 10, padding: "12px 20px", fontSize: 15, fontWeight: 700, cursor: "pointer", width: "100%" }}>
+              style={{ backgroundColor: "#4B2A86", color: "#FFFBF2", border: "none", borderRadius: 10, padding: "12px 20px", fontSize: 15, fontWeight: 700, cursor: "pointer", width: "100%" }}>
               Εισαγωγή Κωδικού →
             </button>
           ) : (
@@ -109,10 +109,10 @@ const SubscriptionLanding = () => {
                 onKeyDown={(e) => e.key === "Enter" && handleCodeSubmit()}
                 placeholder="Κωδικός βιβλίου"
                 autoFocus
-                style={{ width: "100%", padding: "10px 14px", borderRadius: 8, border: "2px solid #270F57", fontSize: 14, marginBottom: 8, boxSizing: "border-box" as const, outline: "none" }}
+                style={{ width: "100%", padding: "10px 14px", borderRadius: 8, border: "2px solid #4B2A86", fontSize: 14, marginBottom: 8, boxSizing: "border-box" as const, outline: "none" }}
               />
               <button onClick={handleCodeSubmit}
-                style={{ backgroundColor: "#270F57", color: "#fff9e9", border: "none", borderRadius: 10, padding: "11px 20px", fontSize: 14, fontWeight: 700, cursor: "pointer", width: "100%" }}>
+                style={{ backgroundColor: "#4B2A86", color: "#FFFBF2", border: "none", borderRadius: 10, padding: "11px 20px", fontSize: 14, fontWeight: 700, cursor: "pointer", width: "100%" }}>
                 Ενεργοποίηση
               </button>
             </div>
@@ -153,7 +153,7 @@ const SubscriptionLanding = () => {
       </section>
 
       {/* Features */}
-      <section style={{ backgroundColor: "#270F57", color: "#fff9e9", padding: "56px 24px", textAlign: "center" }}>
+      <section style={{ backgroundColor: "#4B2A86", color: "#fff", padding: "56px 24px", textAlign: "center" }}>
         <h2 style={{ fontSize: "clamp(20px, 3vw, 28px)", fontWeight: 800, margin: "0 0 10px" }}>Τι περιλαμβάνει η πλατφόρμα</h2>
         <p style={{ opacity: 0.65, margin: "0 0 40px", fontSize: 15 }}>Όλα όσα χρειάζεται ένας μικρός επενδυτής</p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 20, justifyContent: "center", maxWidth: 860, margin: "0 auto" }}>
@@ -168,16 +168,16 @@ const SubscriptionLanding = () => {
       </section>
 
       {/* Parent Section */}
-      <section style={{ backgroundColor: "#fff9e9", padding: "64px 24px", textAlign: "center" }}>
+      <section style={{ backgroundColor: "#FFFBF2", padding: "64px 24px", textAlign: "center" }}>
         <p style={{ fontSize: 11, letterSpacing: 2.5, textTransform: "uppercase" as const, color: "#5a4070", fontWeight: 700, marginBottom: 12 }}>
           Φτιαγμένο για γονείς
         </p>
-        <h2 style={{ fontSize: "clamp(22px, 3.5vw, 32px)", fontWeight: 900, color: "#270F57", margin: "0 auto 36px", maxWidth: 560, lineHeight: 1.3 }}>
+        <h2 style={{ fontSize: "clamp(22px, 3.5vw, 32px)", fontWeight: 900, color: "#4B2A86", margin: "0 auto 36px", maxWidth: 560, lineHeight: 1.3 }}>
           Περισσότερη αυτοπεποίθηση στα παιδιά σας, κάθε μέρα.
         </h2>
         <ul style={{ listStyle: "none", padding: 0, maxWidth: 460, margin: "0 auto", textAlign: "left" as const }}>
           {parentBenefits.map((item) => (
-            <li key={item} style={{ display: "flex", alignItems: "flex-start", gap: 14, fontSize: 16, color: "#270F57", marginBottom: 18, lineHeight: 1.5 }}>
+            <li key={item} style={{ display: "flex", alignItems: "flex-start", gap: 14, fontSize: 16, color: "#4B2A86", marginBottom: 18, lineHeight: 1.5 }}>
               <span style={{ color: "#5a4070", fontWeight: 900, fontSize: 18, flexShrink: 0, marginTop: 1 }}>✓</span>
               {item}
             </li>
@@ -186,11 +186,11 @@ const SubscriptionLanding = () => {
       </section>
 
       {/* Footer */}
-      <footer style={{ backgroundColor: "#1a0a3d", color: "#f4eaff", padding: "28px 24px", textAlign: "center" }}>
+      <footer style={{ backgroundColor: "#fff", color: "#6b7280", padding: "28px 24px", textAlign: "center" }}>
         <img src="/logo.png" alt="Kids in Business" style={{ height: 30, marginBottom: 10, display: "block", margin: "0 auto 10px" }} />
-        <p style={{ opacity: 0.5, margin: "8px 0 0", fontSize: 13 }}>
+        <p style={{ margin: "8px 0 0", fontSize: 13 }}>
           © 2026 Kids in Business ·{" "}
-          <a href="/privacy" style={{ color: "#f4eaff" }}>Πολιτική Απορρήτου</a>
+          <a href="/privacy" style={{ color: "#4B2A86" }}>Πολιτική Απορρήτου</a>
         </p>
       </footer>
     </div>

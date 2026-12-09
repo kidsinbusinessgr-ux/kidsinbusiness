@@ -171,7 +171,7 @@ export default function BookDashboard() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
+    <div className="min-h-screen bg-[#FFFBF2]">
       {/* Intro Modal — first visit only */}
       {showIntro && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
@@ -197,7 +197,7 @@ export default function BookDashboard() {
             </audio>
             <button
               onClick={dismissIntro}
-              className="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white font-bold py-3 rounded-xl hover:opacity-90 transition"
+              className="w-full bg-gradient-to-br from-[#5FB8B2] to-[#3E9C97] text-white font-bold py-3 rounded-xl hover:opacity-90 transition"
             >
               Ξεκινάω την περιπέτεια! 🚀
             </button>
@@ -212,7 +212,7 @@ export default function BookDashboard() {
               <img src="/logo.png" alt="Kids in Business" className="h-10 w-auto" />
             </button>
             <div>
-              <h1 className="font-bold text-lg text-gray-800">Μικροί Επενδυτές, Μεγάλο Μέλλον</h1>
+              <h1 className="font-black text-lg text-[#4B2A86]">Μικροί Επενδυτές, Μεγάλο Μέλλον</h1>
               {isLoggedIn && childName ? (
                 <p className="text-xs text-gray-500">Γεια σου, {childName}!</p>
               ) : (
@@ -250,7 +250,7 @@ export default function BookDashboard() {
             ) : (
               <button
                 onClick={() => navigate("/book-login")}
-                className="bg-purple-600 text-white text-sm font-semibold px-4 py-2 rounded-xl hover:bg-purple-700 transition-colors"
+                className="bg-[#4B2A86] text-white text-sm font-semibold px-4 py-2 rounded-xl hover:opacity-90 transition-colors"
               >
                 Σύνδεση / Εγγραφή
               </button>
@@ -262,7 +262,7 @@ export default function BookDashboard() {
       <div className="max-w-4xl mx-auto px-4 py-6 space-y-6">
         {/* Banner for guests */}
         {!authLoading && !isLoggedIn && (
-          <div className="bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl p-5 text-white">
+          <div className="bg-gradient-to-br from-[#5FB8B2] to-[#3E9C97] rounded-2xl p-5 text-white">
             <div className="flex items-start gap-4">
               <div className="text-4xl">🎉</div>
               <div className="flex-1">
@@ -283,7 +283,7 @@ export default function BookDashboard() {
 
         {/* Banner for logged-in but no code */}
         {!authLoading && isLoggedIn && !hasCode && (
-          <div className="bg-gradient-to-r from-amber-400 to-orange-400 rounded-2xl p-5 text-white">
+          <div className="bg-gradient-to-br from-[#5FB8B2] to-[#3E9C97] rounded-2xl p-5 text-white">
             <div className="flex items-start gap-4">
               <div className="text-4xl">🔑</div>
               <div className="flex-1">
@@ -310,7 +310,7 @@ export default function BookDashboard() {
                 <h2 className="font-bold text-gray-800">Η πρόοδός σου</h2>
                 <p className="text-sm text-gray-500">{completedCount} από {BOOK_CHAPTERS.length} κεφάλαια ολοκληρωμένα</p>
               </div>
-              <div className="text-3xl font-black text-purple-600">{overallPercent}%</div>
+              <div className="text-3xl font-black text-[#4B2A86]">{overallPercent}%</div>
             </div>
             <Progress value={overallPercent} className="h-3" />
             {completedCount > 0 && (

@@ -91,7 +91,7 @@ const BookChapter = () => {
 
   if (allowed !== true) {
     return (
-      <div style={{ minHeight: "100vh", background: "#fff9e9", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Inter, sans-serif", color: "#270F57", fontWeight: 700 }}>
+      <div style={{ minHeight: "100vh", background: "#FFFBF2", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Inter, sans-serif", color: "#4B2A86", fontWeight: 700 }}>
         Φόρτωση...
       </div>
     );
@@ -99,17 +99,17 @@ const BookChapter = () => {
 
   if (!ch) {
     return (
-      <div style={{ minHeight: "100vh", background: "#fff9e9", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Inter, sans-serif" }}>
-        <div style={{ textAlign: "center", color: "#270F57" }}>
+      <div style={{ minHeight: "100vh", background: "#FFFBF2", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Inter, sans-serif" }}>
+        <div style={{ textAlign: "center", color: "#4B2A86" }}>
           <div style={{ fontSize: 48 }}>📚</div>
           <div style={{ fontWeight: 800, fontSize: 20, marginTop: 12 }}>Κεφάλαιο δεν βρέθηκε</div>
-          <button onClick={() => navigate("/book")} style={{ marginTop: 20, padding: "10px 24px", borderRadius: 12, background: "#270F57", color: "#fff", border: "none", fontWeight: 700, cursor: "pointer" }}>← Πίσω</button>
+          <button onClick={() => navigate("/book")} style={{ marginTop: 20, padding: "10px 24px", borderRadius: 12, background: "#4B2A86", color: "#fff", border: "none", fontWeight: 700, cursor: "pointer" }}>← Πίσω</button>
         </div>
       </div>
     );
   }
 
-  const grad = GRAD_MAP[ch.color] || "#765F8F, #270F57";
+  const grad = GRAD_MAP[ch.color] || "#765F8F, #4B2A86";
   const correctQuiz = quizAnswers.filter((a, i) => a === ch.quiz[i].correct).length;
   const quizScore = quizSubmitted ? Math.round((correctQuiz / ch.quiz.length) * 100) : 0;
   const mathCorrect = mathAnswers.filter((a, i) =>
@@ -166,7 +166,7 @@ const BookChapter = () => {
 
   const getSortItemStyle = (label: string, itemCat: string): React.CSSProperties => {
     const assigned = sortAssignments[label];
-    if (!assigned) return { background: "#f0e8ff", color: "#270F57", border: "2px solid #d8b4fe" };
+    if (!assigned) return { background: "#f0e8ff", color: "#4B2A86", border: "2px solid #d8b4fe" };
     if (!sortChecked) {
       return assigned === cats[0]
         ? { background: "#dbeafe", color: "#1d4ed8", border: "2px solid #93c5fd" }
@@ -179,31 +179,31 @@ const BookChapter = () => {
   };
 
   const s = {
-    page: { minHeight: "100vh", background: "#fff9e9", fontFamily: "'Inter', sans-serif", paddingBottom: 60 } as React.CSSProperties,
-    header: { background: `linear-gradient(135deg, ${grad})`, padding: "24px 20px 32px" } as React.CSSProperties,
+    page: { minHeight: "100vh", background: "#FFFBF2", fontFamily: "'Inter', sans-serif", paddingBottom: 60 } as React.CSSProperties,
+    header: { background: "linear-gradient(160deg, #5FB8B2 0%, #3E9C97 100%)", borderBottom: "6px solid", borderImage: `linear-gradient(90deg, ${grad}) 1`, padding: "24px 20px 32px" } as React.CSSProperties,
     backBtn: { background: "rgba(255,255,255,0.2)", border: "none", color: "#fff", fontWeight: 700, fontSize: 13, padding: "6px 14px", borderRadius: 99, cursor: "pointer", marginBottom: 16, display: "inline-flex", alignItems: "center", gap: 4 } as React.CSSProperties,
     body: { padding: "24px 16px", maxWidth: 680, margin: "0 auto" },
     card: { background: "#fff", borderRadius: 18, padding: "24px", marginBottom: 16, boxShadow: "0 4px 16px rgba(39,15,87,0.07)" } as React.CSSProperties,
-    cardTitle: { fontSize: 16, fontWeight: 800, color: "#270F57", marginBottom: 14, display: "flex", alignItems: "center", gap: 8 },
-    keyItem: { display: "flex", alignItems: "flex-start", gap: 10, marginBottom: 10, fontSize: 14, color: "#270F57", lineHeight: 1.5 },
+    cardTitle: { fontSize: 16, fontWeight: 800, color: "#4B2A86", marginBottom: 14, display: "flex", alignItems: "center", gap: 8 },
+    keyItem: { display: "flex", alignItems: "flex-start", gap: 10, marginBottom: 10, fontSize: 14, color: "#4B2A86", lineHeight: 1.5 },
     bullet: { width: 8, height: 8, borderRadius: "50%", background: `linear-gradient(135deg, ${grad})`, marginTop: 5, flexShrink: 0 },
     phaseTab: (active: boolean) => ({
       padding: "12px 16px", borderRadius: 14, fontWeight: 700, fontSize: 13, border: "none", cursor: "pointer",
-      background: active ? "#270F57" : "#fff", color: active ? "#fff" : "#270F57",
+      background: active ? "#4B2A86" : "#fff", color: active ? "#fff" : "#4B2A86",
       flex: 1, boxShadow: active ? "0 4px 12px rgba(39,15,87,0.25)" : "0 2px 8px rgba(39,15,87,0.08)",
       transition: "all 0.2s", display: "flex", flexDirection: "column" as const, alignItems: "center", gap: 4,
     } as React.CSSProperties),
-    quizQ: { fontSize: 15, fontWeight: 700, color: "#270F57", marginBottom: 12, lineHeight: 1.4 },
+    quizQ: { fontSize: 15, fontWeight: 700, color: "#4B2A86", marginBottom: 12, lineHeight: 1.4 },
     optionBtn: (sel: boolean, correct: boolean | null, isCorrect: boolean) => {
-      let bg = "#f4eaff", color = "#270F57", border = "2px solid transparent";
+      let bg = "#f4eaff", color = "#4B2A86", border = "2px solid transparent";
       if (sel && !quizSubmitted) { bg = "#e9d5ff"; border = "2px solid #765F8F"; }
       if (quizSubmitted && isCorrect) { bg = "#dcfce7"; color = "#15803d"; border = "2px solid #22c55e"; }
       if (quizSubmitted && sel && !isCorrect) { bg = "#fee2e2"; color = "#b91c1c"; border = "2px solid #f87171"; }
       return { display: "block", width: "100%", padding: "12px 14px", borderRadius: 12, marginBottom: 8, textAlign: "left" as const, fontWeight: 600, fontSize: 13, cursor: quizSubmitted ? "default" : "pointer", background: bg, color, border, transition: "all 0.15s" };
     },
-    primaryBtn: { display: "block", width: "100%", padding: "15px", borderRadius: 14, background: "#270F57", color: "#fff", fontWeight: 800, fontSize: 15, border: "none", cursor: "pointer", marginTop: 16 } as React.CSSProperties,
-    activityOption: (sel: boolean) => ({ display: "block", width: "100%", padding: "14px 16px", borderRadius: 14, marginBottom: 10, textAlign: "left" as const, fontWeight: 600, fontSize: 13, cursor: "pointer", background: sel ? "#270F57" : "#f4eaff", color: sel ? "#fff" : "#270F57", border: sel ? "2px solid #270F57" : "2px solid transparent", lineHeight: 1.5 } as React.CSSProperties),
-    mathInput: (correct: boolean | null) => ({ width: "100%", padding: "10px 14px", borderRadius: 10, border: correct === null ? "2px solid #e0d4f5" : correct ? "2px solid #22c55e" : "2px solid #f87171", fontSize: 15, fontWeight: 700, color: "#270F57", outline: "none", boxSizing: "border-box" as const, background: correct === null ? "#fff" : correct ? "#dcfce7" : "#fee2e2" } as React.CSSProperties),
+    primaryBtn: { display: "block", width: "100%", padding: "15px", borderRadius: 14, background: "#4B2A86", color: "#fff", fontWeight: 800, fontSize: 15, border: "none", cursor: "pointer", marginTop: 16 } as React.CSSProperties,
+    activityOption: (sel: boolean) => ({ display: "block", width: "100%", padding: "14px 16px", borderRadius: 14, marginBottom: 10, textAlign: "left" as const, fontWeight: 600, fontSize: 13, cursor: "pointer", background: sel ? "#4B2A86" : "#f4eaff", color: sel ? "#fff" : "#4B2A86", border: sel ? "2px solid #4B2A86" : "2px solid transparent", lineHeight: 1.5 } as React.CSSProperties),
+    mathInput: (correct: boolean | null) => ({ width: "100%", padding: "10px 14px", borderRadius: 10, border: correct === null ? "2px solid #e0d4f5" : correct ? "2px solid #22c55e" : "2px solid #f87171", fontSize: 15, fontWeight: 700, color: "#4B2A86", outline: "none", boxSizing: "border-box" as const, background: correct === null ? "#fff" : correct ? "#dcfce7" : "#fee2e2" } as React.CSSProperties),
   };
 
   const phaseConfig: { key: Phase; emoji: string; label: string }[] = [
@@ -324,7 +324,7 @@ const BookChapter = () => {
                               onDragStart={() => setDraggingItem(it.label)}
                               onDragEnd={() => setDraggingItem(null)}
                               onClick={() => cycleItem(it.label)}
-                              style={{ padding: "8px 16px", borderRadius: 99, fontSize: 13, fontWeight: 600, cursor: "grab", background: draggingItem === it.label ? "#e9d5ff" : "#f0e8ff", color: "#270F57", border: "2px solid #d8b4fe", transition: "all 0.15s" }}>
+                              style={{ padding: "8px 16px", borderRadius: 99, fontSize: 13, fontWeight: 600, cursor: "grab", background: draggingItem === it.label ? "#e9d5ff" : "#f0e8ff", color: "#4B2A86", border: "2px solid #d8b4fe", transition: "all 0.15s" }}>
                               {it.label}
                             </button>
                           ))}
@@ -380,7 +380,7 @@ const BookChapter = () => {
                     </button>
                   ) : (
                     <>
-                      <div style={{ textAlign: "center", fontWeight: 900, fontSize: 18, color: sortScore >= Math.ceil(allItems.length / 2) ? "#270F57" : "#b91c1c", margin: "16px 0 8px" }}>
+                      <div style={{ textAlign: "center", fontWeight: 900, fontSize: 18, color: sortScore >= Math.ceil(allItems.length / 2) ? "#4B2A86" : "#b91c1c", margin: "16px 0 8px" }}>
                         {sortScore}/{allItems.length} σωστά {sortScore === allItems.length ? "🏆" : sortScore >= Math.ceil(allItems.length / 2) ? "⭐" : "💪"}
                       </div>
                       {sortScore >= Math.ceil(allItems.length / 2)
@@ -403,7 +403,7 @@ const BookChapter = () => {
               {/* INPUT */}
               {ch.activity.type === "input" && ch.activity.options?.map((label, i) => (
                 <div key={i} style={{ marginBottom: 12 }}>
-                  <div style={{ fontSize: 13, fontWeight: 600, color: "#270F57", marginBottom: 6 }}>{label}</div>
+                  <div style={{ fontSize: 13, fontWeight: 600, color: "#4B2A86", marginBottom: 6 }}>{label}</div>
                   <input style={{ width: "100%", padding: "10px 14px", borderRadius: 10, border: "1.5px solid #e0d4f5", fontSize: 14, outline: "none", boxSizing: "border-box" as const }} placeholder={`${label}...`} />
                 </div>
               ))}
@@ -428,7 +428,7 @@ const BookChapter = () => {
               const correct = mathChecked ? parseFloat(val.trim().replace(",", ".")) === parseFloat(q.answer.replace(",", ".")) : null;
               return (
                 <div key={i} style={{ marginBottom: 20 }}>
-                  <div style={{ fontSize: 14, fontWeight: 700, color: "#270F57", marginBottom: 8, lineHeight: 1.5 }}>{i + 1}. {q.question}</div>
+                  <div style={{ fontSize: 14, fontWeight: 700, color: "#4B2A86", marginBottom: 8, lineHeight: 1.5 }}>{i + 1}. {q.question}</div>
                   <input style={s.mathInput(correct)} type="text" inputMode="decimal" placeholder="Απάντηση..." value={val}
                     onChange={(e) => { const a = [...mathAnswers]; a[i] = e.target.value; setMathAnswers(a); setMathChecked(false); }} />
                   {mathChecked && (
@@ -442,7 +442,7 @@ const BookChapter = () => {
             {!mathChecked
               ? <button style={{ ...s.primaryBtn, opacity: mathAnswers.some(a => !a.trim()) ? 0.5 : 1 }} disabled={mathAnswers.some(a => !a.trim())} onClick={() => setMathChecked(true)}>Έλεγχος</button>
               : <div>
-                  <div style={{ textAlign: "center", fontWeight: 900, fontSize: 18, color: "#270F57", marginBottom: 16 }}>{mathCorrect}/{ch.mathChallenge.length} σωστά {mathCorrect === ch.mathChallenge.length ? "🏆" : "💪"}</div>
+                  <div style={{ textAlign: "center", fontWeight: 900, fontSize: 18, color: "#4B2A86", marginBottom: 16 }}>{mathCorrect}/{ch.mathChallenge.length} σωστά {mathCorrect === ch.mathChallenge.length ? "🏆" : "💪"}</div>
                   {mathCorrect >= Math.ceil(ch.mathChallenge.length / 2)
                     ? <button style={s.primaryBtn} onClick={completeCh}>🎉 Ολοκλήρωση Κεφαλαίου → +{ch.coins} coins</button>
                     : <div>
@@ -459,17 +459,17 @@ const BookChapter = () => {
         {phase === "done" && (
           <div style={{ ...s.card, textAlign: "center", padding: "40px 20px" }}>
             <div style={{ fontSize: 72, marginBottom: 16 }}>{ch.badge}</div>
-            <div style={{ fontSize: 22, fontWeight: 900, color: "#270F57", marginBottom: 8 }}>Μπράβο! Κέρδισες το badge</div>
+            <div style={{ fontSize: 22, fontWeight: 900, color: "#4B2A86", marginBottom: 8 }}>Μπράβο! Κέρδισες το badge</div>
             <div style={{ fontSize: 18, fontWeight: 800, color: "#765F8F", marginBottom: 24 }}>{ch.badgeName}</div>
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, background: `linear-gradient(135deg, ${grad})`, borderRadius: 99, padding: "12px 28px", color: "#fff", fontWeight: 900, fontSize: 22, marginBottom: 28 }}>
               🪙 +{ch.coins} coins!
             </div>
             <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
               {ch.id < 16 && (
-                <button style={{ padding: "12px 28px", borderRadius: 14, background: "#270F57", color: "#fff", fontWeight: 800, fontSize: 14, border: "none", cursor: "pointer" }}
+                <button style={{ padding: "12px 28px", borderRadius: 14, background: "#4B2A86", color: "#fff", fontWeight: 800, fontSize: 14, border: "none", cursor: "pointer" }}
                   onClick={() => navigate(`/book/${ch.id + 1}`)}>Επόμενο Κεφάλαιο →</button>
               )}
-              <button style={{ padding: "12px 28px", borderRadius: 14, background: "#f4eaff", color: "#270F57", fontWeight: 800, fontSize: 14, border: "none", cursor: "pointer" }}
+              <button style={{ padding: "12px 28px", borderRadius: 14, background: "#f4eaff", color: "#4B2A86", fontWeight: 800, fontSize: 14, border: "none", cursor: "pointer" }}
                 onClick={() => navigate("/book")}>Όλα τα κεφάλαια</button>
             </div>
           </div>
