@@ -173,7 +173,7 @@ const SubscriptionLanding = () => {
           Φτιαγμένο για γονείς
         </p>
         <h2 style={{ fontSize: "clamp(22px, 3.5vw, 32px)", fontWeight: 900, color: "#4B2A86", margin: "0 auto 36px", maxWidth: 560, lineHeight: 1.3 }}>
-          Περισσότερη αυτοπεποίθηση στα παιδιά σας, κάθε μέρα.
+          Περισσότερη αυτοπεποίθηση στα παιδιά σας, κάθε ημέρα.
         </h2>
         <ul style={{ listStyle: "none", padding: 0, maxWidth: 460, margin: "0 auto", textAlign: "left" as const }}>
           {parentBenefits.map((item) => (

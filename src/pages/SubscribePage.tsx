@@ -54,7 +54,7 @@ const SubscribePage = () => {
           Το παιδί σου μαθαίνει<br />οικονομικά. Παίζοντας.
         </h1>
         <p style={{ color: "#5a4070", fontSize: 17, lineHeight: 1.8, margin: "0 auto", maxWidth: 520 }}>
-          Πρόσβαση στο πλήρες πρόγραμμα Kids in Business — βιβλίο, κουίζ, παιχνίδι αγοράς, και γονικό dashboard.
+          Πρόσβαση στο πλήρες πρόγραμμα Kids in Business — βιβλίο, κουίζ, παιχνίδι αγοράς και γονικό dashboard.
         </p>
       </section>
 

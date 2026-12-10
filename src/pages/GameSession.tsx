@@ -205,7 +205,7 @@ export default function GameSession() {
       <div className="container mx-auto px-4 py-6 max-w-4xl">
         <Tabs value={tab} onValueChange={setTab}>
           <TabsList className="w-full grid grid-cols-4 mb-6">
-            <TabsTrigger value="company">🏗️ Εταιρία</TabsTrigger>
+            <TabsTrigger value="company">🏗️ Εταιρεία</TabsTrigger>
             <TabsTrigger value="market">📊 Αγορά</TabsTrigger>
             <TabsTrigger value="portfolio">💼 Χαρτ/κιο</TabsTrigger>
             <TabsTrigger value="leaderboard">🏆 Ranking</TabsTrigger>
@@ -283,7 +283,7 @@ export default function GameSession() {
                 {/* My company performance */}
                 {myCompany && round >= 3 && (
                   <Card className="bg-green-50 border-green-200">
-                    <CardHeader><CardTitle className="text-base">📈 Απόδοση Εταιρίας μου</CardTitle></CardHeader>
+                    <CardHeader><CardTitle className="text-base">📈 Απόδοση Εταιρείας μου</CardTitle></CardHeader>
                     <CardContent className="grid grid-cols-2 gap-3 text-sm">
                       <Stat label="Πωλήσεις" value={`${myCompany.units_sold} τεμ.`} />
                       <Stat label="Έσοδα" value={`${myCompany.revenue.toLocaleString()} 🪙`} />
@@ -303,7 +303,7 @@ export default function GameSession() {
                           <CardContent className="pt-3 pb-3">
                             <div className="flex items-center justify-between">
                               <div>
-                                <div className="font-semibold">{(h.company as any)?.name || "Εταιρία"}</div>
+                                <div className="font-semibold">{(h.company as any)?.name || "Εταιρεία"}</div>
                                 <div className="text-xs text-muted-foreground">{h.shares_owned} μερίδια · Επένδυσα {h.coins_invested.toLocaleString()} 🪙</div>
                               </div>
                               {h.dividends_received > 0 && (
@@ -374,7 +374,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
 
   return (
     <div className="space-y-4">
-      <h2 className="font-bold text-lg">🏗️ Η Εταιρία μου</h2>
+      <h2 className="font-bold text-lg">🏗️ Η Εταιρεία μου</h2>
       {locked && <div className="bg-amber-50 border border-amber-200 rounded-lg p-3 text-sm text-amber-800">
         ⚠️ Το Round 1 έχει τελειώσει. Μπορείς να δεις τα στοιχεία αλλά όχι να αλλάξεις.
       </div>}
@@ -393,7 +393,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
                 </button>
               ))}
             </div>
-            <Label className="font-semibold">Χρώμα εταιρίας</Label>
+            <Label className="font-semibold">Χρώμα εταιρείας</Label>
             <div className="flex gap-2 flex-wrap">
               {COMPANY_COLORS.map(c => (
                 <button key={c.value} disabled={locked}
@@ -408,11 +408,11 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
         <Card>
           <CardContent className="pt-4 space-y-3">
             <div>
-              <Label>Όνομα εταιρίας *</Label>
+              <Label>Όνομα εταιρείας *</Label>
               <Input disabled={locked} value={form.name} onChange={e => setForm((f: any) => ({ ...f, name: e.target.value }))} placeholder="π.χ. GreenTech Kids" className="mt-1" />
             </div>
             <div>
-              <Label>Τι προσφέρει η εταιρία σου;</Label>
+              <Label>Τι προσφέρει η εταιρεία σου;</Label>
               <Textarea disabled={locked} value={form.description || ""} onChange={e => setForm((f: any) => ({ ...f, description: e.target.value }))} placeholder="Περίγραψε σε 1-2 προτάσεις..." className="mt-1 min-h-[70px]" />
             </div>
             <div className="grid grid-cols-2 gap-3">
@@ -433,7 +433,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
           <CardContent className="pt-4 space-y-3">
             <div>
               <Label>🎤 Pitch (60 δευτερόλεπτα — τι θα πεις;)</Label>
-              <Textarea disabled={locked} value={form.pitch_text || ""} onChange={e => setForm((f: any) => ({ ...f, pitch_text: e.target.value }))} placeholder="Γεια! Η εταιρία μου λέγεται... Λύνουμε το πρόβλημα..." className="mt-1 min-h-[80px]" />
+              <Textarea disabled={locked} value={form.pitch_text || ""} onChange={e => setForm((f: any) => ({ ...f, pitch_text: e.target.value }))} placeholder="Γεια! Η εταιρεία μου λέγεται... Λύνουμε το πρόβλημα..." className="mt-1 min-h-[80px]" />
             </div>
             <div>
               <Label>📢 Διαφήμιση (σύντομο slogan / post)</Label>
@@ -480,7 +480,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
               </div>
             </div>
             <p className="text-xs text-muted-foreground">
-              Αξία εταιρίας: <strong>{(form.share_price * 10).toLocaleString()} 🪙</strong> · Μέρισμα/μερίδιο: 10% κερδών
+              Αξία εταιρείας: <strong>{(form.share_price * 10).toLocaleString()} 🪙</strong> · Μέρισμα/μερίδιο: 10% κερδών
             </p>
           </CardContent>
         </Card>
@@ -489,7 +489,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
       {!locked && (
         <div>
           <Button onClick={onSave} disabled={saving} className="w-full py-5 text-base">
-            {saving ? "Αποθήκευση..." : "💾 Αποθήκευσε Εταιρία"}
+            {saving ? "Αποθήκευση..." : "💾 Αποθήκευσε Εταιρεία"}
           </Button>
           {saveMsg && <p className="text-center text-sm mt-2">{saveMsg}</p>}
         </div>
@@ -576,7 +576,7 @@ function TeacherRoundPanel({ session, allCompanies, players, salesInput, setSale
         <CardContent className="pt-4 text-center">
           <p className="text-sm text-muted-foreground mb-1">Κωδικός τάξης — δώσε στους μαθητές:</p>
           <div className="text-5xl font-extrabold tracking-widest text-primary font-mono">{session.class_code}</div>
-          <p className="text-xs text-muted-foreground mt-1">{players.length} μαθητές συνδεδεμένοι · {allCompanies.length} εταιρίες</p>
+          <p className="text-xs text-muted-foreground mt-1">{players.length} μαθητές συνδεδεμένοι · {allCompanies.length} εταιρείες</p>
         </CardContent>
       </Card>
 
@@ -648,7 +648,7 @@ function TeacherRoundPanel({ session, allCompanies, players, salesInput, setSale
               )}
             </div>
           ))}
-          {allCompanies.length === 0 && <p className="text-sm text-muted-foreground text-center py-4">Αναμονή για εγγραφή εταιριών...</p>}
+          {allCompanies.length === 0 && <p className="text-sm text-muted-foreground text-center py-4">Αναμονή για εγγραφή εταιρειών...</p>}
         </div>
       </div>
     </div>

@@ -178,7 +178,7 @@ export const translations = {
       en: "A complete platform for teaching entrepreneurship",
     } as LangString,
     howItWorksIntro: {
-      el: "Το Kids in Business είναι σχεδιασμένο να κάνει τη διδασκαλία της επιχειρηματικότητας εύκολη και αποτελεσματική, ακόμα κι αν δεν έχετε προηγούμενη εμπειρία στον τομέα.",
+      el: "Το Kids in Business είναι σχεδιασμένο να κάνει τη διδασκαλία της επιχειρηματικότητας εύκολη και αποτελεσματική, ακόμη και αν δεν έχετε προηγούμενη εμπειρία στον τομέα.",
       en: "Kids in Business is designed to make teaching entrepreneurship easy and effective, even if you have no prior experience in the field.",
     } as LangString,
     programStructureTitle: {
@@ -646,7 +646,7 @@ export const translations = {
       en: "Start building your amazing project here!",
     } as LangString,
     notFoundSubtitle: {
-      el: "Ουπς! Η σελίδα δεν βρέθηκε",
+      el: "Ουπς! Η σελίδα δε βρέθηκε",
       en: "Oops! Page not found",
     } as LangString,
     notFoundBackLink: {

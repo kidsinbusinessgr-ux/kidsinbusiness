@@ -79,7 +79,7 @@ const SECTIONS: Section[] = [
     id: "brainstorming",
     emoji: "🧠",
     title: "Business Brainstorming",
-    subtitle: "Γράψε όλες τις ιδέες σου, όσο μεγάλες ή μικρές κι αν είναι, και στη συνέχεια επίλεξε τις καλύτερες.",
+    subtitle: "Γράψε όλες τις ιδέες σου, όσο μεγάλες ή μικρές και αν είναι, και στη συνέχεια επίλεξε τις καλύτερες.",
     color: "from-amber-400 to-orange-500",
     fields: [
       {
@@ -219,14 +219,14 @@ const SECTIONS: Section[] = [
       {
         type: "text",
         key: "brand_name",
-        label: "Το όνομα της εταιρίας μου είναι:",
+        label: "Το όνομα της εταιρείας μου είναι:",
         placeholder: "Π.χ. EcoSnack Junior, PetPals, ArtKids...",
       },
       {
         type: "textarea",
         key: "brand_logo",
         label: "Περιγραφή logo μου (χρώματα, σχέδιο, στυλ):",
-        placeholder: "Π.χ. Ένα πολύχρωμο αστέρι με το όνομα της εταιρίας σε μπλε χρώμα...",
+        placeholder: "Π.χ. Ένα πολύχρωμο αστέρι με το όνομα της εταιρείας σε μπλε χρώμα...",
         rows: 4,
       },
       {
@@ -248,7 +248,7 @@ const SECTIONS: Section[] = [
   {
     id: "competition",
     emoji: "🔍",
-    title: "Υπάρχουν Άλλες Εταιρίες που Κάνουν το Ίδιο;",
+    title: "Υπάρχουν Άλλες Εταιρείες που Κάνουν το Ίδιο;",
     subtitle: "Εντόπισε άλλες επιχειρήσεις που πουλούν το ίδιο προϊόν ή υπηρεσία.",
     color: "from-cyan-400 to-sky-500",
     fields: [
@@ -256,7 +256,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "competition_who",
         label: "Ποιοι είναι οι ανταγωνιστές μου;",
-        placeholder: "Γράψε εδώ εταιρίες ή άτομα που κάνουν κάτι παρόμοιο...",
+        placeholder: "Γράψε εδώ εταιρείες ή άτομα που κάνουν κάτι παρόμοιο...",
         rows: 4,
       },
       {
@@ -410,7 +410,7 @@ const SECTIONS: Section[] = [
     id: "weekly_plan",
     emoji: "📅",
     title: "Εβδομαδιαίο Πλάνο",
-    subtitle: "Κατέγραψε τα βήματα που πρέπει να κάνεις κάθε ημέρα για να ξεκινήσεις την εταιρία σου.",
+    subtitle: "Κατέγραψε τα βήματα που πρέπει να κάνεις κάθε ημέρα για να ξεκινήσεις την εταιρεία σου.",
     color: "from-pink-400 to-fuchsia-600",
     fields: [
       {

@@ -46,7 +46,7 @@ const M3 = [
     emoji:"⛈️", title:"Κακός Καιρός!",
     story:"Μια μεγάλη καταιγίδα χτύπησε την περιοχή. Λίγοι πελάτες ήρθαν σήμερα.",
     a:{ text:"Κλείνω προσωρινά 🚪", delta:-100, explain:"Σωστή απόφαση! Λιγότερη ζημιά από τη λειτουργία χωρίς πελάτες.", tone:"invest" },
-    b:{ text:"Μένω ανοιχτός 💪",    delta:-300, explain:"Ατυχία! Τα έξοδα τρέχουν χωρίς έσοδα." },
+    b:{ text:"Μένω ανοιχτός 💪",    delta:-300, explain:"Ατυχία! Τα έξοδα συνεχίζονται χωρίς έσοδα." },
   },
   {
     emoji:"🏆", title:"Βραβείο Επιχείρησης!",
@@ -300,7 +300,7 @@ export default function MarketGame() {
       { id:"m1" as Screen, emoji:"🐷", title:"Ο Κουμπαράς μου", desc:"Αποτάμιευσε χρήματα και φτάσε τον στόχο σου!", color:"from-emerald-400 to-teal-600", bg:"bg-emerald-500" },
       { id:"m2" as Screen, emoji:"📊", title:"Κέρδος ή Ζημιά;",    desc:"Ξέρεις να υπολογίζεις αν η επιχείρηση κερδίζει;", color:"from-blue-400 to-indigo-600",  bg:"bg-blue-500"   },
       { id:"m3" as Screen, emoji:"⚠️", title:"Κάρτες Ρίσκου",     desc:"Αντιμετώπισε εκπλήξεις και πάρε αποφάσεις!",    color:"from-orange-400 to-rose-500",  bg:"bg-orange-500" },
-      { id:"m4" as Screen, emoji:"🏆", title:"Μεγάλος Επιχειρηματίας", desc:"Παίξε εναντίον ενός αντιπάλου για 6 μέρες!", color:"from-violet-500 to-purple-700", bg:"bg-violet-600" },
+      { id:"m4" as Screen, emoji:"🏆", title:"Μεγάλος Επιχειρηματίας", desc:"Παίξε εναντίον ενός αντιπάλου για 6 ημέρες!", color:"from-violet-500 to-purple-700", bg:"bg-violet-600" },
     ];
     return (
       <div className="min-h-screen flex flex-col items-center game-font"
@@ -749,7 +749,7 @@ export default function MarketGame() {
             <div className="bg-white rounded-3xl p-5 shadow-lg max-w-xs w-full text-center">
               <div className="text-5xl mb-3">⚠️</div>
               <h2 className="text-xl font-black text-orange-700 mb-2">Κάρτες Ρίσκου!</h2>
-              <p className="text-gray-600 text-sm mb-3">Ο επιχειρηματίας αντιμετωπίζει εκπλήξεις κάθε μέρα. Ξεκινάς με <strong className="text-orange-700">2.000€</strong>. Πάρε τις καλύτερες αποφάσεις!</p>
+              <p className="text-gray-600 text-sm mb-3">Ο επιχειρηματίας αντιμετωπίζει εκπλήξεις κάθε ημέρα. Ξεκινάς με <strong className="text-orange-700">2.000€</strong>. Πάρε τις καλύτερες αποφάσεις!</p>
               <div className="bg-orange-50 rounded-2xl p-3 text-xs text-gray-600 text-left space-y-1">
                 <div>🃏 Θα εμφανιστούν {M3.length} κάρτες</div>
                 <div>🅰️ ή 🅱️ Διάλεξε μια από τις 2 επιλογές</div>
@@ -888,7 +888,7 @@ export default function MarketGame() {
             {m4Phase !== "char" && m4Phase !== "biz" && m4Phase !== "done" && (
               <>
                 <ProgressBar step={m4Round-1} total={ROUNDS} />
-                <div className="text-xs mt-1 opacity-80">Μέρα {m4Round} από {ROUNDS}</div>
+                <div className="text-xs mt-1 opacity-80">Ημέρα {m4Round} από {ROUNDS}</div>
               </>
             )}
           </div>
@@ -951,7 +951,7 @@ export default function MarketGame() {
             <div className="flex-1 flex flex-col items-center justify-center gap-4">
               <div className="bg-white rounded-3xl p-5 shadow-lg max-w-xs w-full text-center">
                 <div className="text-4xl mb-2">📅</div>
-                <h2 className="text-2xl font-black text-violet-700">Μέρα {m4Round}</h2>
+                <h2 className="text-2xl font-black text-violet-700">Ημέρα {m4Round}</h2>
                 <p className="text-gray-500 text-sm mb-3">Μαζεύω κέρδη για την επιχείρησή μου!</p>
                 <div className="space-y-2">
                   <div className="flex justify-between bg-violet-50 rounded-xl p-2.5">
@@ -1028,7 +1028,7 @@ export default function MarketGame() {
               <button onClick={nextRound}
                 className="w-full max-w-xs py-4 rounded-2xl font-black text-white text-lg shadow-xl"
                 style={{ background:"linear-gradient(90deg,#7c3aed,#6d28d9)", boxShadow:"0 5px 0 #5b21b6" }}>
-                {m4Round < ROUNDS ? `Μέρα ${m4Round+1} →` : "Τελικό Αποτέλεσμα! 🏁"}
+                {m4Round < ROUNDS ? `Ημέρα ${m4Round+1} →` : "Τελικό Αποτέλεσμα! 🏁"}
               </button>
             </div>
           )}

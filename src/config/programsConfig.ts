@@ -143,7 +143,7 @@ export const PROGRAMS: Program[] = [
             warmupEn: "Say 'hello' in 3 different ways: happily, angrily, mysteriously.",
             activitiesEl: [
               "🃏 Κάρτα 11: Πες 'Μου αρέσει η σοκολάτα!' με 3 τρόπους: χαρούμενα, λυπημένα, ενθουσιασμένα.",
-              "🃏 Κάρτα 12: Πες 'Σήμερα είναι Σάββατο!' σαν να είναι η καλύτερη μέρα της ζωής σου.",
+              "🃏 Κάρτα 12: Πες 'Σήμερα είναι Σάββατο!' σαν να είναι η καλύτερη ημέρα της ζωής σου.",
               "🃏 Κάρτα 19: Πες μια πρόταση πολύ αργά και μετά πολύ γρήγορα — ποια ακούγεται καλύτερα;"
             ],
             activitiesEn: [
@@ -330,7 +330,7 @@ export const PROGRAMS: Program[] = [
             warmupEl: "Πείτε μαζί μια φανταστική ιστορία, εναλλάξ, μια πρόταση ο καθένας. Πού φτάσατε;",
             warmupEn: "Tell a fantasy story together, alternating one sentence each. Where did you end up?",
             activitiesEl: [
-              "🃏 Κάρτα 5: Αφηγήσου μια ιστορία για μια διασκεδαστική μέρα σου — ξεκίνα με κάτι εντυπωσιακό!",
+              "🃏 Κάρτα 5: Αφηγήσου μια ιστορία για μια διασκεδαστική ημέρα σου — ξεκίνα με κάτι εντυπωσιακό!",
               "🃏 Κάρτα 31: Αφηγήσου ιστορία που ξεκινά: 'Μια φορά κι έναν καιρό, βρήκα έναν μαγικό χάρτη...'",
               "🃏 Κάρτα 32: Αν ήσουν σούπερ ήρωας, ποιο θα ήταν το όνομά σου και ποιες οι δυνάμεις σου;"
             ],
@@ -351,7 +351,7 @@ export const PROGRAMS: Program[] = [
             durationMin: 15,
             objectiveEl: "Να μάθεις να οργανώνεις ιδέες με αρχή–μέση–τέλος.",
             objectiveEn: "Learn to organise ideas with a beginning–middle–end.",
-            warmupEl: "Εξάσκηση δομής: Πού ήμουν; → Τι συνέβη; → Τι έκανα; → Πώς τελείωσε; Δοκίμασε με μια πρόσφατη μέρα σου.",
+            warmupEl: "Εξάσκηση δομής: Πού ήμουν; → Τι συνέβη; → Τι έκανα; → Πώς τελείωσε; Δοκίμασε με μια πρόσφατη ημέρα σου.",
             warmupEn: "Structure practice: Where was I? → What happened? → What did I do? → How did it end? Try with a recent day.",
             activitiesEl: [
               "🃏 Κάρτα 33: Διάλεξε 3 αντικείμενα και φτιάξε ιστορία όπου θα είναι οι πρωταγωνιστές!",
@@ -493,7 +493,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 50: Present yourself as a candidate to lead a team!",
               "🎤 Final challenge: 1-minute presentation about anything you love. Speak to your audience!"
             ],
-            tipEl: "💡 Χειροκρότημα στο τέλος, ό,τι κι αν έγινε. Το μήνυμα: 'άξιζε που προσπάθησες', όχι 'ήταν τέλειο'.",
+            tipEl: "💡 Χειροκρότημα στο τέλος, ό,τι και αν έγινε. Το μήνυμα: 'άξιζε που προσπάθησες', όχι 'ήταν τέλειο'.",
             tipEn: "💡 Applause at the end, regardless of the outcome. The message: 'it was worth trying', not 'it was perfect'.",
             reflectionEl: "Στάθηκες μπροστά σε όλους και μίλησες — αυτό είναι θάρρος! Πώς ένιωσες;",
             reflectionEn: "You stood in front of everyone and spoke — that's courage! How did you feel?"
@@ -505,7 +505,7 @@ export const PROGRAMS: Program[] = [
             durationMin: 15,
             objectiveEl: "Να δεις την πρόοδό σου και να γιορτάσεις αυτά που κατάφερες.",
             objectiveEn: "See your progress and celebrate what you have achieved.",
-            warmupEl: "Θυμήσου μία στιγμή από κάθε κεφάλαιο που σου άρεσε. Μοιράσου την με τους άλλους!",
+            warmupEl: "Θυμήσου μία στιγμή από κάθε κεφάλαιο που σου άρεσε. Μοιράσου τη με τους άλλους!",
             warmupEn: "Remember one moment from each chapter that you liked. Share it with others!",
             activitiesEl: [
               "⭐ Διάλεξε την αγαπημένη σου κάρτα από όλο το πρόγραμμα και κάνε την ξανά — πόσο διαφορετικά νιώθεις τώρα;",

@@ -102,7 +102,7 @@ const BookChapter = () => {
       <div style={{ minHeight: "100vh", background: "#FFFBF2", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Inter, sans-serif" }}>
         <div style={{ textAlign: "center", color: "#4B2A86" }}>
           <div style={{ fontSize: 48 }}>📚</div>
-          <div style={{ fontWeight: 800, fontSize: 20, marginTop: 12 }}>Κεφάλαιο δεν βρέθηκε</div>
+          <div style={{ fontWeight: 800, fontSize: 20, marginTop: 12 }}>Κεφάλαιο δε βρέθηκε</div>
           <button onClick={() => navigate("/book")} style={{ marginTop: 20, padding: "10px 24px", borderRadius: 12, background: "#4B2A86", color: "#fff", border: "none", fontWeight: 700, cursor: "pointer" }}>← Πίσω</button>
         </div>
       </div>

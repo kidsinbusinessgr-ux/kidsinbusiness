@@ -15,7 +15,7 @@ const LandingPage = () => {
       <section style={{ maxWidth: 1100, margin: "0 auto", padding: "60px 40px 20px", textAlign: "center" }}>
         <div style={{ display: "inline-block", background: "#f4eaff", color: "#765F8F", fontWeight: 700, fontSize: 11, letterSpacing: "0.12em", padding: "6px 16px", borderRadius: 20, marginBottom: 28 }}>ΑΠΟ ΤΗΝ ΙΔΕΑ ΣΤΗΝ ΠΡΑΞΗ</div>
         <h1 style={{ fontSize: "clamp(40px, 7vw, 76px)", fontWeight: 800, lineHeight: 1.05, color: "#270F57", margin: "0 auto 24px", maxWidth: 820, letterSpacing: "-0.02em" }}>Χτίσε το Επιχειρηματικό Πλάνο. Μαζί.</h1>
-        <p style={{ fontSize: 18, color: "#5a4070", lineHeight: 1.6, maxWidth: 580, margin: "0 auto 40px" }}>Συνεργάσου με την ομάδα σου, μάθε Lean Canvas, και παρουσίασε την ιδέα σας με τρόπο που κάνει τους άλλους να θέλουν να ακούσουν.</p>
+        <p style={{ fontSize: 18, color: "#5a4070", lineHeight: 1.6, maxWidth: 580, margin: "0 auto 40px" }}>Συνεργάσου με την ομάδα σου, μάθε Lean Canvas και παρουσίασε την ιδέα σας με τρόπο που κάνει τους άλλους να θέλουν να ακούσουν.</p>
         <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap" }}>
           <Link to="/dashboard" style={{ padding: "14px 32px", borderRadius: 14, background: "#270F57", color: "#fff9e9", fontWeight: 700, fontSize: 16, textDecoration: "none", display: "inline-block" }}>Μπες στην ομάδα σου</Link>
           <Link to="/auth" style={{ padding: "14px 32px", borderRadius: 14, border: "1.5px solid #270F57", color: "#270F57", fontWeight: 700, fontSize: 16, textDecoration: "none", display: "inline-block", background: "transparent" }}>Ζήτησε πρόσβαση</Link>
@@ -37,7 +37,7 @@ const LandingPage = () => {
             </div>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 10 }}>
-            {[{ label: "ΙΔΕΑ", text: "Μία τσάντα που σκέφτεται μαζί μας." }, { label: "ΠΕΛΑΤΗΣ", text: "Μαθητές που θέλουν πιο ανάλαφρες μέρες." }, { label: "ΕΠΟΜΕΝΟ", text: "5 συνεντεύξεις μέχρι την Παρασκευή." }].map((item) => (
+            {[{ label: "ΙΔΕΑ", text: "Μία τσάντα που σκέφτεται μαζί μας." }, { label: "ΠΕΛΑΤΗΣ", text: "Μαθητές που θέλουν πιο ανάλαφρες ημέρες." }, { label: "ΕΠΟΜΕΝΟ", text: "5 συνεντεύξεις μέχρι την Παρασκευή." }].map((item) => (
               <div key={item.label} style={{ background: "#fffdf6", borderRadius: 14, padding: "14px 12px" }}>
                 <div style={{ fontSize: 9, fontWeight: 700, letterSpacing: "0.1em", color: "#765F8F", textTransform: "uppercase", marginBottom: 6 }}>{item.label}</div>
                 <div style={{ fontSize: 13, color: "#270F57", lineHeight: 1.4 }}>{item.text}</div>

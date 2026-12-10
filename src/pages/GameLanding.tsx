@@ -30,7 +30,7 @@ export default function GameLanding() {
     setJoinError("");
     try {
       const session = await getSessionByCode(code.trim());
-      if (!session) return setJoinError("Ο κωδικός δεν βρέθηκε ή το παιχνίδι έχει τελειώσει.");
+      if (!session) return setJoinError("Ο κωδικός δε βρέθηκε ή το παιχνίδι έχει τελειώσει.");
       const player = await joinGame(session.id, nickname.trim(), session.starting_coins);
       localStorage.setItem(`game_player_${session.class_code}`, JSON.stringify({ playerId: player.id, nickname: player.nickname, isTeacher: false }));
       navigate(`/game/${session.class_code}`);
@@ -65,13 +65,13 @@ export default function GameLanding() {
           <span className="text-5xl">🏦</span>
           <h1 className="text-4xl font-extrabold text-gray-800">Venture Game</h1>
         </div>
-        <p className="text-muted-foreground text-lg">Δημιούργησε εταιρία · Επένδυσε · Κέρδισε μερίσματα</p>
+        <p className="text-muted-foreground text-lg">Δημιούργησε εταιρεία · Επένδυσε · Κέρδισε μερίσματα</p>
       </div>
 
       {/* How it works */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8 w-full max-w-2xl">
         {[
-          { icon: <Rocket className="w-5 h-5" />, label: "Ίδρυσε εταιρία" },
+          { icon: <Rocket className="w-5 h-5" />, label: "Ίδρυσε εταιρεία" },
           { icon: <Users className="w-5 h-5" />, label: "Κάνε pitch" },
           { icon: <Coins className="w-5 h-5" />, label: "Κέρδισε coins" },
           { icon: <GraduationCap className="w-5 h-5" />, label: "Γίνε μέτοχος" },

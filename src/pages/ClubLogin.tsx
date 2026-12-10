@@ -31,7 +31,7 @@ const ClubLogin = () => {
     const code = classCode.trim().toUpperCase();
     const name = studentName.trim();
     const { data: classData, error: classError } = await supabase.from("club_classes").select("id, name").eq("class_code", code).single();
-    if (classError || !classData) { setError("Ο κωδικός τάξης δεν βρέθηκε. Ρώτησε τον εκπαιδευτικό σου."); setLoading(false); return; }
+    if (classError || !classData) { setError("Ο κωδικός τάξης δε βρέθηκε. Ρώτησε τον εκπαιδευτικό σου."); setLoading(false); return; }
     let { data: student } = await supabase.from("club_students").select("id, full_name, role").eq("class_id", classData.id).eq("full_name", name).single();
     if (!student) {
       const { data: newStudent, error: insertError } = await supabase.from("club_students").insert({ full_name: name, class_id: classData.id }).select("id, full_name, role").single();
