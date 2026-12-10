@@ -8,7 +8,7 @@ const LandingPage = () => {
           <img src="/logo.png" alt="Kids in Business" style={{ height: 44, width: "auto" }} />
         </div>
         <div style={{ display: "flex", gap: 12 }}>
-          <Link to="/auth" style={{ padding: "10px 22px", borderRadius: 14, border: "1.5px solid #270F57", color: "#270F57", fontWeight: 600, fontSize: 14, textDecoration: "none", background: "transparent" }}>Είσοδος</Link>
+          <Link to="/auth" style={{ padding: "10px 22px", borderRadius: 14, border: "1.5px solid #270F57", color: "#270F57", fontWeight: 600, fontSize: 14, textDecoration: "none", background: "transparent" }}>Σύνδεση</Link>
           <Link to="/dashboard" style={{ padding: "10px 22px", borderRadius: 14, background: "#270F57", color: "#fff9e9", fontWeight: 600, fontSize: 14, textDecoration: "none" }}>Dashboard →</Link>
         </div>
       </nav>
@@ -88,7 +88,7 @@ const LandingPage = () => {
             <h2 style={{ fontSize: 28, fontWeight: 800, color: "#fff9e9", marginBottom: 12 }}>Είσαι εκπαιδευτικός;</h2>
             <p style={{ fontSize: 16, color: "#c4a8e0", maxWidth: 400, lineHeight: 1.5 }}>Δώσε στις ομάδες σου χώρο για πραγματική συνεργασία.</p>
           </div>
-          <Link to="/teachers" style={{ padding: "14px 32px", borderRadius: 14, background: "#fff9e9", color: "#270F57", fontWeight: 700, fontSize: 16, textDecoration: "none", flexShrink: 0 }}>Είσοδος εκπαιδευτικού →</Link>
+          <Link to="/teachers" style={{ padding: "14px 32px", borderRadius: 14, background: "#fff9e9", color: "#270F57", fontWeight: 700, fontSize: 16, textDecoration: "none", flexShrink: 0 }}>Σύνδεση εκπαιδευτικού →</Link>
         </div>
       </section>
       <footer style={{ borderTop: "1px solid #e8dfc8", padding: "24px 40px", maxWidth: 1100, margin: "0 auto", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12 }}>

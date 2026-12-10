@@ -56,8 +56,8 @@ const M3 = [
   },
   {
     emoji:"💡", title:"Νέα Ιδέα!",
-    story:"Σκέφτεσαι να ανανεώσεις τον κατάλογο προϊόντων. Χρειάζεται επένδυση 300€ αλλά μπορεί να φέρει περισσότερους πελάτες.",
-    a:{ text:"Επενδύω 300€ 🚀",   delta:+500, explain:"Η καινοτομία πληρώνει! Κέρδισες 200€ καθαρό κέρδος." },
+    story:"Σκέφτεσαι να ανανεώσεις τον κατάλογο προϊόντων. Χρειάζεται επένδυση 300 € αλλά μπορεί να φέρει περισσότερους πελάτες.",
+    a:{ text:"Επενδύω 300 € 🚀",   delta:+500, explain:"Η καινοτομία πληρώνει! Κέρδισες 200 € καθαρό κέρδος." },
     b:{ text:"Μένω ως έχω 😴",    delta:+0,   explain:"Ασφαλής επιλογή, αλλά χάνεις ευκαιρία ανάπτυξης." },
   },
   {
@@ -109,10 +109,10 @@ const M1_WEEKS: { items:M1Item[]; bonus?:number; bonusText?:string }[] = [
   { items:[
     { emoji:"🥗", name:"Σχολικό γεύμα",   price:2, type:"need" },
     { emoji:"🍕", name:"Πίτσα με παρέα",  price:4, type:"want" },
-    { emoji:"🎵", name:"Τραγούδι online", price:1, type:"want" },
+    { emoji:"🎵", name:"Τραγούδι στο διαδίκτυο", price:1, type:"want" },
     { emoji:"🎨", name:"Χρώματα",         price:3, type:"want" },
   ]},
-  { bonus:5, bonusText:"🎂 Γενέθλια! Δώρο +5€",
+  { bonus:5, bonusText:"🎂 Γενέθλια! Δώρο +5 €",
     items:[
     { emoji:"🚌", name:"Εκδρομή σχολείου", price:3, type:"need" },
     { emoji:"🎲", name:"Επιτραπέζιο",      price:5, type:"want" },
@@ -207,15 +207,15 @@ const BizCard = ({ biz, cash, selected, onSelect }: { biz:typeof BIZ[0]; cash:nu
       <div className="grid grid-cols-3 gap-1 text-center text-xs">
         <div className="bg-gray-100 rounded-lg p-1.5">
           <div className="text-gray-500">Κόστος</div>
-          <div className="font-black text-gray-800">{fmt(biz.buy)}€</div>
+          <div className="font-black text-gray-800">{fmt(biz.buy)} €</div>
         </div>
         <div className="bg-emerald-100 rounded-lg p-1.5">
           <div className="text-gray-500">Έσοδα</div>
-          <div className="font-black text-emerald-700">+{biz.profit}€</div>
+          <div className="font-black text-emerald-700">+{biz.profit} €</div>
         </div>
         <div className={`rounded-lg p-1.5 ${netP>0?"bg-blue-100":"bg-red-100"}`}>
           <div className="text-gray-500">Κέρδος</div>
-          <div className={`font-black ${netP>0?"text-blue-700":"text-red-600"}`}>{netP>0?"+":""}{netP}€</div>
+          <div className={`font-black ${netP>0?"text-blue-700":"text-red-600"}`}>{netP>0?"+":""}{netP} €</div>
         </div>
       </div>
       {!canAfford && <div className="text-[10px] text-red-500 font-bold mt-1 text-center">Δεν φτάνουν τα χρήματα</div>}
@@ -413,7 +413,7 @@ export default function MarketGame() {
             {m1Phase === "week" && (
               <>
                 <ProgressBar step={m1Week} total={WEEKS} />
-                <div className="text-xs mt-1 opacity-80">Εβδομάδα {m1Week+1} από {WEEKS} · Αποταμιεύτηκαν: {m1Savings}€</div>
+                <div className="text-xs mt-1 opacity-80">Εβδομάδα {m1Week+1} από {WEEKS} · Αποταμιεύτηκαν: {m1Savings} €</div>
               </>
             )}
           </div>
@@ -427,7 +427,7 @@ export default function MarketGame() {
               <div className="bg-white rounded-3xl p-5 shadow-lg max-w-sm w-full text-center">
                 <div className="text-5xl mb-2">🐷</div>
                 <h2 className="text-2xl font-black text-emerald-700 mb-1">Ο Κουμπαράς μου!</h2>
-                <p className="text-gray-600 text-sm mb-4">Κάθε εβδομάδα κερδίζεις <strong className="text-emerald-700">{WEEKLY_INCOME}€</strong> χαρτζιλίκι. Επίλεξε τι θέλεις να αγοράσεις και αποφάσισε τι αξίζει να ξοδέψεις!</p>
+                <p className="text-gray-600 text-sm mb-4">Κάθε εβδομάδα κερδίζεις <strong className="text-emerald-700">{WEEKLY_INCOME} €</strong> χαρτζιλίκι. Επίλεξε τι θέλεις να αγοράσεις και αποφάσισε τι αξίζει να ξοδέψεις!</p>
                 <p className="font-black text-gray-700 mb-3">Ποιος είναι ο στόχος σου;</p>
                 <div className="flex flex-col gap-2">
                   {M1_GOALS.map((g, i) => (
@@ -436,7 +436,7 @@ export default function MarketGame() {
                       <div className={`w-12 h-12 rounded-full bg-gradient-to-br ${g.grad} flex items-center justify-center text-2xl shadow-md`}>{g.emoji}</div>
                       <div className="text-left flex-1">
                         <div className="font-black text-gray-800">{g.name}</div>
-                        <div className="text-sm text-gray-500">Κόστος: <strong className="text-emerald-700">{g.price}€</strong></div>
+                        <div className="text-sm text-gray-500">Κόστος: <strong className="text-emerald-700">{g.price} €</strong></div>
                       </div>
                       {m1GoalIdx===i && <div className="text-emerald-600 font-black text-xl">✓</div>}
                     </button>
@@ -464,12 +464,12 @@ export default function MarketGame() {
                   <div className={`w-12 h-12 rounded-full bg-gradient-to-br ${goal.grad} flex items-center justify-center text-2xl shadow`}>{goal.emoji}</div>
                   <div className="flex-1">
                     <div className="font-black text-gray-800">{goal.name}</div>
-                    <div className="text-xs text-gray-500">Στόχος: <strong>{goal.price}€</strong></div>
+                    <div className="text-xs text-gray-500">Στόχος: <strong>{goal.price} €</strong></div>
                     <div className="mt-1 h-3 bg-gray-100 rounded-full overflow-hidden">
                       <div className="h-full bg-gradient-to-r from-emerald-400 to-teal-500 rounded-full transition-all duration-700"
                         style={{ width:`${Math.min(100,(m1Savings/goal.price)*100)}%` }} />
                     </div>
-                    <div className="text-xs text-emerald-700 font-black mt-0.5">{m1Savings}€ / {goal.price}€</div>
+                    <div className="text-xs text-emerald-700 font-black mt-0.5">{m1Savings} € / {goal.price} €</div>
                   </div>
                 </div>
               </div>
@@ -478,7 +478,7 @@ export default function MarketGame() {
               <div className="bg-white rounded-3xl shadow-lg overflow-hidden w-full max-w-sm">
                 <div className="bg-gradient-to-r from-emerald-500 to-teal-600 p-4 text-white text-center">
                   <div className="font-black text-lg">📅 Εβδομάδα {m1Week+1}</div>
-                  <div className="text-sm opacity-80">Κέρδισες: <strong>{weekIncome}€</strong>
+                  <div className="text-sm opacity-80">Κέρδισες: <strong>{weekIncome} €</strong>
                     {weekData.bonus ? <span className="ml-1 bg-white/20 rounded-full px-2 py-0.5 text-xs">{weekData.bonusText}</span> : null}
                   </div>
                 </div>
@@ -502,7 +502,7 @@ export default function MarketGame() {
                             : <div className="text-[10px] bg-amber-200 text-amber-700 rounded-full px-2 py-0.5 inline-block font-bold">ΕΠΙΘΥΜΙΑ</div>
                           }
                         </div>
-                        <div className={`font-black ${sel ? (isNeed ? "text-rose-600" : "text-amber-600") : "text-gray-400"}`}>−{item.price}€</div>
+                        <div className={`font-black ${sel ? (isNeed ? "text-rose-600" : "text-amber-600") : "text-gray-400"}`}>−{item.price} €</div>
                         <div className={`w-6 h-6 rounded-full border-2 flex items-center justify-center text-xs font-black transition-all ${
                           sel ? (isNeed ? "bg-rose-400 border-rose-400 text-white" : "bg-amber-400 border-amber-400 text-white") : "border-gray-300"
                         }`}>
@@ -515,8 +515,8 @@ export default function MarketGame() {
                 <div className="px-4 pb-4">
                   <div className={`rounded-2xl p-3 text-center border-2 ${weekSaved>=0?"border-emerald-300 bg-emerald-50":"border-rose-300 bg-rose-50"}`}>
                     <div className="text-xs text-gray-500 mb-0.5">Αποταμίευση αυτής της εβδομάδας</div>
-                    <div className={`font-black text-2xl ${weekSaved>=0?"text-emerald-700":"text-rose-600"}`}>{weekSaved>=0?"+":""}{weekSaved}€</div>
-                    <div className="text-xs text-gray-400">{weekIncome}€ − {selectedNeedsCost+selectedWantsCost}€ έξοδα</div>
+                    <div className={`font-black text-2xl ${weekSaved>=0?"text-emerald-700":"text-rose-600"}`}>{weekSaved>=0?"+":""}{weekSaved} €</div>
+                    <div className="text-xs text-gray-400">{weekIncome} € − {selectedNeedsCost+selectedWantsCost} € έξοδα</div>
                   </div>
                 </div>
               </div>
@@ -555,20 +555,20 @@ export default function MarketGame() {
                 <div className="text-4xl my-2">{goal.emoji}</div>
                 <p className="text-gray-500 text-sm mb-3">
                   {m1Savings >= goal.price
-                    ? `Αποτάμιευσες ${m1Savings}€ και αγόρασες το ${goal.name}!`
-                    : `Αποτάμιευσες ${m1Savings}€ από τα ${goal.price}€ που χρειαζόσουν.`}
+                    ? `Αποτάμιευσες ${m1Savings} € και αγόρασες το ${goal.name}!`
+                    : `Αποτάμιευσες ${m1Savings} € από τα ${goal.price} € που χρειαζόσουν.`}
                 </p>
                 <div className="space-y-1.5 mb-3">
                   {m1WeekLog.map((s, i) => (
                     <div key={i} className="flex justify-between text-sm bg-gray-50 rounded-lg px-3 py-1.5">
                       <span className="text-gray-500">📅 Εβδομάδα {i+1}</span>
-                      <span className="font-black text-emerald-600">+{s}€</span>
+                      <span className="font-black text-emerald-600">+{s} €</span>
                     </div>
                   ))}
                 </div>
                 <div className={`rounded-2xl py-3 px-4 ${m1Savings>=goal.price?"bg-emerald-500":"bg-amber-400"} text-white`}>
                   <div className="text-xs opacity-80">Σύνολο αποταμίευσης</div>
-                  <div className="text-3xl font-black">{m1Savings}€</div>
+                  <div className="text-3xl font-black">{m1Savings} €</div>
                 </div>
                 <div className="mt-3 bg-blue-50 rounded-2xl p-3 text-xs text-blue-800 font-semibold">
                   💡 {m1Savings>=goal.price ? "Η αποταμίευση σε βοηθά να αγοράσεις αυτό που πραγματικά θέλεις!" : "Κάθε φορά που αρνείσαι μια επιθυμία, έρχεσαι πιο κοντά στον στόχο σου!"}
@@ -641,11 +641,11 @@ export default function MarketGame() {
               <div className="p-4 space-y-2">
                 <div className="flex justify-between bg-emerald-50 rounded-xl p-3">
                   <span className="font-semibold text-gray-600">💰 Έσοδα</span>
-                  <span className="font-black text-emerald-700">{scenario.income}€</span>
+                  <span className="font-black text-emerald-700">{scenario.income} €</span>
                 </div>
                 <div className="flex justify-between bg-rose-50 rounded-xl p-3">
                   <span className="font-semibold text-gray-600">💸 Έξοδα</span>
-                  <span className="font-black text-rose-600">{scenario.expense}€</span>
+                  <span className="font-black text-rose-600">{scenario.expense} €</span>
                 </div>
                 <div className="bg-gray-100 rounded-xl p-3 text-center text-sm text-gray-500 italic">{scenario.fact}</div>
               </div>
@@ -672,7 +672,7 @@ export default function MarketGame() {
                 <div className="px-4 pb-4 space-y-3">
                   <ResultBadge correct={correct} />
                   <div className={`rounded-2xl p-3 text-sm font-semibold text-center ${correct?"bg-emerald-50 text-emerald-800":"bg-rose-50 text-rose-800"}`}>
-                    {scenario.income} − {scenario.expense} = <strong className={diff>0?"text-emerald-700":diff<0?"text-rose-700":"text-gray-700"}>{diff>0?"+":""}{diff}€</strong>
+                    {scenario.income} − {scenario.expense} = <strong className={diff>0?"text-emerald-700":diff<0?"text-rose-700":"text-gray-700"}>{diff>0?"+":""}{diff} €</strong>
                     {" → "}{diff>0?"Κέρδος! 🎉":diff<0?"Ζημιά! 😬":"Μηδενικό 😐"}
                   </div>
                   <button onClick={() => {
@@ -737,7 +737,7 @@ export default function MarketGame() {
             {!done && (
               <>
                 <ProgressBar step={m3Step} total={M3.length} />
-                <div className="text-xs mt-1 opacity-80">Κάρτα {m3Step+1} από {M3.length} · Μετρητά: {fmt(m3Cash)}€</div>
+                <div className="text-xs mt-1 opacity-80">Κάρτα {m3Step+1} από {M3.length} · Μετρητά: {fmt(m3Cash)} €</div>
               </>
             )}
           </div>
@@ -749,7 +749,7 @@ export default function MarketGame() {
             <div className="bg-white rounded-3xl p-5 shadow-lg max-w-xs w-full text-center">
               <div className="text-5xl mb-3">⚠️</div>
               <h2 className="text-xl font-black text-orange-700 mb-2">Κάρτες Ρίσκου!</h2>
-              <p className="text-gray-600 text-sm mb-3">Ο επιχειρηματίας αντιμετωπίζει εκπλήξεις κάθε ημέρα. Ξεκινάς με <strong className="text-orange-700">2.000€</strong>. Πάρε τις καλύτερες αποφάσεις!</p>
+              <p className="text-gray-600 text-sm mb-3">Ο επιχειρηματίας αντιμετωπίζει εκπλήξεις κάθε ημέρα. Ξεκινάς με <strong className="text-orange-700">2.000 €</strong>. Πάρε τις καλύτερες αποφάσεις!</p>
               <div className="bg-orange-50 rounded-2xl p-3 text-xs text-gray-600 text-left space-y-1">
                 <div>🃏 Θα εμφανιστούν {M3.length} κάρτες</div>
                 <div>🅰️ ή 🅱️ Διάλεξε μια από τις 2 επιλογές</div>
@@ -783,11 +783,11 @@ export default function MarketGame() {
                 ) : (
                   <div className="space-y-3">
                     <div className={`text-center rounded-2xl py-3 px-4 font-black text-white text-xl ${m3Result.delta >= 0 ? "bg-emerald-500" : "bg-rose-500"}`}>
-                      {m3Result.delta > 0 ? `+${m3Result.delta}€ 🎉` : m3Result.delta < 0 ? `${m3Result.delta}€ 😬` : "Ουδέτερο ⚖️"}
+                      {m3Result.delta > 0 ? `+${m3Result.delta} € 🎉` : m3Result.delta < 0 ? `${m3Result.delta} € 😬` : "Ουδέτερο ⚖️"}
                     </div>
                     <div className="bg-gray-50 rounded-2xl p-3 text-sm text-gray-700 font-semibold text-center">{m3Result.explain}</div>
                     <div className="bg-indigo-50 rounded-xl p-2 text-center text-sm">
-                      Μετρητά: <strong className="text-indigo-700">{fmt(m3Cash)}€</strong>
+                      Μετρητά: <strong className="text-indigo-700">{fmt(m3Cash)} €</strong>
                     </div>
                     <button onClick={() => { setM3Result(null); const next = m3Step+1; setM3Step(next); if (next >= M3.length) setTimeout(()=>playClip(m3Cash+(m3Result?.delta??0)>=2000?"m3-win":"m3-lose"),100); }}
                       className="w-full py-3 rounded-2xl font-black text-white shadow-md"
@@ -810,8 +810,8 @@ export default function MarketGame() {
                 <p className="text-gray-500 text-sm mb-3">Αντιμετώπισες {M3.length} κάρτες ρίσκου</p>
                 <div className="bg-orange-500 text-white rounded-2xl py-3 px-4 mb-3">
                   <div className="text-sm opacity-80">Τελικά μετρητά</div>
-                  <div className="text-3xl font-black">{fmt(m3Cash)}€</div>
-                  <div className="text-sm opacity-80">{m3Cash > 2000 ? `+${m3Cash-2000}€ από την αρχή!` : `${m3Cash-2000}€ από την αρχή`}</div>
+                  <div className="text-3xl font-black">{fmt(m3Cash)} €</div>
+                  <div className="text-sm opacity-80">{m3Cash > 2000 ? `+${m3Cash-2000} € από την αρχή!` : `${m3Cash-2000} € από την αρχή`}</div>
                 </div>
                 <div className="bg-amber-50 rounded-2xl p-3 text-xs text-amber-800 font-semibold">
                   💡 Οι καλές αποφάσεις σε καιρό κρίσης κάνουν τη διαφορά!
@@ -901,7 +901,7 @@ export default function MarketGame() {
             <div className="flex-1 flex flex-col items-center justify-center gap-4">
               <div className="bg-white rounded-3xl p-5 shadow-lg max-w-sm w-full">
                 <h2 className="text-xl font-black text-center text-violet-700 mb-1">Διάλεξε το πιόνι σου!</h2>
-                <p className="text-gray-500 text-xs text-center mb-3">Ξεκινάς με <strong>3.500€</strong> — ο αντίπαλός σου επίσης!</p>
+                <p className="text-gray-500 text-xs text-center mb-3">Ξεκινάς με <strong>3.500 €</strong> — ο αντίπαλός σου επίσης!</p>
                 <div className="grid grid-cols-3 gap-2" style={{background:"linear-gradient(135deg,#7c3aed,#6d28d9)",borderRadius:"1rem",padding:"0.75rem"}}>
                   {CHARS.map((c,i) => <CharCard key={i} char={c} selected={m4Char===i} onSelect={()=>setM4Char(i)} />)}
                 </div>
@@ -919,7 +919,7 @@ export default function MarketGame() {
             <div className="flex flex-col gap-3 w-full">
               <div className="bg-white rounded-2xl p-3 shadow-sm text-center">
                 <span className={`${char.color} text-white rounded-full px-3 py-1 text-sm font-black`}>{char.emoji} {char.trait}</span>
-                <span className="text-gray-600 text-sm ml-2">Έχεις <strong className="text-violet-700">3.500€</strong></span>
+                <span className="text-gray-600 text-sm ml-2">Έχεις <strong className="text-violet-700">3.500 €</strong></span>
               </div>
               <p className="text-center font-black text-violet-800">Διάλεξε επιχείρηση:</p>
               <div className="grid grid-cols-1 gap-2">
@@ -956,11 +956,11 @@ export default function MarketGame() {
                 <div className="space-y-2">
                   <div className="flex justify-between bg-violet-50 rounded-xl p-2.5">
                     <span className="font-semibold text-sm text-gray-600">{char.emoji} {char.trait} ({m4Biz.emoji})</span>
-                    <span className="font-black text-violet-700">+{net(m4Biz.profit,m4Biz.expense)}€</span>
+                    <span className="font-black text-violet-700">+{net(m4Biz.profit,m4Biz.expense)} €</span>
                   </div>
                   <div className="flex justify-between bg-gray-50 rounded-xl p-2.5">
                     <span className="font-semibold text-sm text-gray-600">👦 Άλεξ ({m4BotBiz.emoji})</span>
-                    <span className="font-black text-gray-600">+{net(m4BotBiz.profit,m4BotBiz.expense)}€</span>
+                    <span className="font-black text-gray-600">+{net(m4BotBiz.profit,m4BotBiz.expense)} €</span>
                   </div>
                 </div>
               </div>
@@ -976,7 +976,7 @@ export default function MarketGame() {
           {m4Phase === "event" && m4Event && m4Biz && (
             <div className="flex-1 flex flex-col items-center justify-center gap-4">
               <div className="bg-white/80 rounded-2xl px-4 py-2 text-center text-sm font-black text-violet-700">
-                {char.emoji} {fmt(m4Player)}€ vs 👦 {fmt(m4Bot)}€
+                {char.emoji} {fmt(m4Player)} € vs 👦 {fmt(m4Bot)} €
               </div>
               <div className="bg-white rounded-3xl shadow-xl overflow-hidden max-w-xs w-full">
                 <div className="p-4 text-center" style={{background:"linear-gradient(135deg,#7c3aed,#6d28d9)"}}>
@@ -1011,13 +1011,13 @@ export default function MarketGame() {
                   <div className={`flex justify-between rounded-2xl p-3 ${m4EvRes.pDelta>=0?"bg-emerald-50":"bg-rose-50"}`}>
                     <span className="font-semibold text-sm">{char.emoji} {char.trait}</span>
                     <span className={`font-black ${m4EvRes.pDelta>=0?"text-emerald-700":"text-rose-600"}`}>
-                      {m4EvRes.pDelta>=0?"+":""}{m4EvRes.pDelta}€ → {fmt(m4Player)}€
+                      {m4EvRes.pDelta>=0?"+":""}{m4EvRes.pDelta} € → {fmt(m4Player)} €
                     </span>
                   </div>
                   <div className={`flex justify-between rounded-2xl p-3 ${m4EvRes.bDelta>=0?"bg-blue-50":"bg-gray-50"}`}>
                     <span className="font-semibold text-sm">👦 Άλεξ</span>
                     <span className="font-black text-gray-600">
-                      {m4EvRes.bDelta>=0?"+":""}{m4EvRes.bDelta}€ → {fmt(m4Bot)}€
+                      {m4EvRes.bDelta>=0?"+":""}{m4EvRes.bDelta} € → {fmt(m4Bot)} €
                     </span>
                   </div>
                 </div>
@@ -1044,11 +1044,11 @@ export default function MarketGame() {
                 <div className="space-y-2 mb-3">
                   <div className={`flex justify-between rounded-2xl p-3 border-2 ${m4Player>m4Bot?"border-violet-400 bg-violet-50":"border-gray-200 bg-gray-50"}`}>
                     <span className="font-black">{char.emoji} {char.trait}</span>
-                    <span className={`font-black text-lg ${m4Player>m4Bot?"text-violet-700":"text-gray-600"}`}>{fmt(m4Player)}€</span>
+                    <span className={`font-black text-lg ${m4Player>m4Bot?"text-violet-700":"text-gray-600"}`}>{fmt(m4Player)} €</span>
                   </div>
                   <div className={`flex justify-between rounded-2xl p-3 border-2 ${m4Bot>m4Player?"border-violet-400 bg-violet-50":"border-gray-200 bg-gray-50"}`}>
                     <span className="font-black">👦 Άλεξ</span>
-                    <span className={`font-black text-lg ${m4Bot>m4Player?"text-violet-700":"text-gray-600"}`}>{fmt(m4Bot)}€</span>
+                    <span className={`font-black text-lg ${m4Bot>m4Player?"text-violet-700":"text-gray-600"}`}>{fmt(m4Bot)} €</span>
                   </div>
                 </div>
                 <div className="bg-amber-50 rounded-2xl p-3 text-xs text-amber-800 font-semibold">

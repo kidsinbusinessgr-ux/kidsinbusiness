@@ -41,7 +41,7 @@ export const miniChallenges: MiniChallenge[] = [
   {
     id: "mini-2",
     title: "Λύσε το πρόβλημα",
-    description: "Εντοπίστε προβλήματα και προτείνετε λύσεις",
+    description: "Εντόπισε προβλήματα και πρότεινε λύσεις",
     duration: "10 λεπτά",
     chapter: "Chapter 1",
     chapterId: "1",
@@ -50,7 +50,7 @@ export const miniChallenges: MiniChallenge[] = [
   {
     id: "mini-3",
     title: "Pitch σε 30 δευτερόλεπτα",
-    description: "Παρουσιάστε μια ιδέα με σαφήνεια και ταχύτητα",
+    description: "Παρουσίασε μια ιδέα με σαφήνεια και ταχύτητα",
     duration: "15 λεπτά",
     chapter: "Chapter 5",
     chapterId: "5",
@@ -81,7 +81,7 @@ export const classActivities: ClassActivity[] = [
   {
     id: "class-2",
     title: "Η επιχείρησή μου",
-    description: "Δημιουργήστε μια επιχειρηματική ιδέα ως ομάδα",
+    description: "Δημιούργησε μια επιχειρηματική ιδέα ως ομάδα",
     duration: "45 λεπτά",
     chapter: "Chapter 3",
     chapterId: "3",

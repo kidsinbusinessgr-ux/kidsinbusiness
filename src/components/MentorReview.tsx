@@ -90,7 +90,7 @@ const MentorReview = () => {
         {reviews.length === 0 ? (
           <p className="text-sm text-muted-foreground">
             {language === "el"
-              ? "Δεν υπάρχουν ακόμα αποθηκευμένες αξιολογήσεις."
+              ? "Δεν υπάρχουν ακόμη αποθηκευμένες αξιολογήσεις."
               : "No reviews saved yet."}
           </p>
         ) : (

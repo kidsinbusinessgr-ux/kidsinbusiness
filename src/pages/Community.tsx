@@ -33,7 +33,7 @@ const Community = () => {
       role: language === "el" ? "Διευθυντής" : "Principal",
       title:
         language === "el"
-          ? "5 τρόποι να ενθαρρύνετε τη συνεργασία"
+          ? "5 τρόποι να ενθαρρύνεις τη συνεργασία"
           : "5 ways to encourage collaboration",
       excerpt:
         language === "el"

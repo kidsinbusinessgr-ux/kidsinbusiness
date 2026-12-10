@@ -259,7 +259,7 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
             <div className="text-3xl">🏫</div>
             <h3 className="mt-2 text-lg font-black">Για δημοτικά σχολεία</h3>
             <p className="mt-2 text-gray-600">
-              Το βιβλίο ταιριάζει σε ολόκληρη τάξη. Δηλώστε ενδιαφέρον για το σχολείο σας.
+              Το βιβλίο ταιριάζει σε ολόκληρη τάξη. Δήλωσε ενδιαφέρον για το σχολείο σου.
             </p>
             <a
               href="https://buddy.kidsinbusiness.gr/preregister"

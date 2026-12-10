@@ -411,7 +411,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 48: Prepare a 30-second presentation for an imaginary product.",
               "🃏 Card 8: Create a sentence using 3 random words you'll be given!"
             ],
-            tipEl: "💡 Μια καλή παρουσίαση: δυνατή αρχή + σαφές μέσο + αξέχαστο τέλος. Αν θέλει να ξαναδοκιμάσει, αφήστε το — η επανάληψη με ευχαρίστηση χτίζει άνεση!",
+            tipEl: "💡 Μια καλή παρουσίαση: δυνατή αρχή + σαφές μέσο + αξέχαστο τέλος. Αν θέλει να ξαναδοκιμάσει, άφησέ το — η επανάληψη με ευχαρίστηση χτίζει άνεση!",
             tipEn: "💡 A good presentation: strong opening + clear middle + memorable end. If they want to try again, let them — repetition with pleasure builds confidence!",
             reflectionEl: "Τι θα άλλαζες στο σενάριό σου αν το έκανες ξανά;",
             reflectionEn: "What would you change in your script if you did it again?"
@@ -445,7 +445,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 42: You're a salesperson who must sell an invisible product — convince us!",
               "🃏 Card 43: Give 3 reasons why school should have a 2-hour break."
             ],
-            tipEl: "💡 Το άγχος πριν την ομιλία είναι φυσιολογικό — ακόμα και οι επαγγελματίες το νιώθουν. Η διαφορά είναι ότι χρησιμοποιούν αυτή την ενέργεια για να μιλήσουν με πάθος.",
+            tipEl: "💡 Το άγχος πριν την ομιλία είναι φυσιολογικό — ακόμη και οι επαγγελματίες το νιώθουν. Η διαφορά είναι ότι χρησιμοποιούν αυτή την ενέργεια για να μιλήσουν με πάθος.",
             tipEn: "💡 Nerves before speaking are normal — even professionals feel them. The difference is they use that energy to speak with passion.",
             reflectionEl: "Πώς ένιωσες πριν, κατά τη διάρκεια και μετά; Τι άλλαξε;",
             reflectionEn: "How did you feel before, during, and after? What changed?"
@@ -469,7 +469,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 45: Describe your favourite book/film as if you're advertising it!",
               "🃏 Card 47: Imagine you have to convince your parents to buy you something — how?"
             ],
-            tipEl: "💡 Αν θέλει να ξαναδοκιμάσει, αφήστε το. Η επανάληψη με ευχαρίστηση χτίζει άνεση πολύ πιο γρήγορα από μία 'τέλεια' προσπάθεια.",
+            tipEl: "💡 Αν θέλει να ξαναδοκιμάσει, άφησέ το. Η επανάληψη με ευχαρίστηση χτίζει άνεση πολύ πιο γρήγορα από μία 'τέλεια' προσπάθεια.",
             tipEn: "💡 If they want to try again, let them. Repetition with pleasure builds confidence much faster than one 'perfect' attempt.",
             reflectionEl: "Ποια δεξιότητα (φωνή, σώμα, ιστορία) ένιωσες πιο δυνατή σήμερα;",
             reflectionEn: "Which skill (voice, body, story) felt strongest today?"
@@ -481,7 +481,7 @@ export const PROGRAMS: Program[] = [
             durationMin: 15,
             objectiveEl: "Να κάνεις την πρώτη σου πλήρη παρουσίαση μπροστά σε πραγματικό κοινό.",
             objectiveEn: "Do your first full presentation in front of a real audience.",
-            warmupEl: "Μάζεψε 'κοινό' 2-3 ατόμων (οικογένεια, φίλους ή ακόμα και λούτρινα ζωάκια!). Χειροκρότα τον εαυτό σου πριν ξεκινήσεις!",
+            warmupEl: "Μάζεψε 'κοινό' 2-3 ατόμων (οικογένεια, φίλους ή ακόμη και λούτρινα ζωάκια!). Χειροκρότα τον εαυτό σου πριν ξεκινήσεις!",
             warmupEn: "Gather an 'audience' of 2-3 (family, friends or stuffed animals!). Clap for yourself before you start!",
             activitiesEl: [
               "🃏 Κάρτα 46: Αν ήσουν ο δήμαρχος της πόλης σου, ποιο το πρώτο πράγμα που θα άλλαζες;",
@@ -517,7 +517,7 @@ export const PROGRAMS: Program[] = [
               "🎤 Final presentation: Prepare a 1-2 minute 'final presentation' for the family.",
               "🏆 Celebrate: Give yourself a compliment for every thing you improved!"
             ],
-            tipEl: "💡 Κλείστε με εορταστικό κλίμα, όχι αξιολόγηση. Η αυτοπεποίθηση χτίζεται με μικρές, συνεπείς στιγμές. Θυμήσου πού ήσουν στο Μάθημα 1!",
+            tipEl: "💡 Κλείσε με εορταστικό κλίμα, όχι αξιολόγηση. Η αυτοπεποίθηση χτίζεται με μικρές, συνεπείς στιγμές. Θυμήσου πού ήσουν στο Μάθημα 1!",
             tipEn: "💡 Close with a celebratory mood, not evaluation. Confidence is built with small, consistent moments. Remember where you were in Lesson 1!",
             reflectionEl: "Τι θα ήθελες να πεις την επόμενη φορά που θα μιλήσεις μπροστά σε κοινό;",
             reflectionEn: "What would you like to say the next time you speak in front of an audience?"

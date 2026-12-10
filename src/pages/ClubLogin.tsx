@@ -77,7 +77,7 @@ const ClubLogin = () => {
         )}
         {mode === "teacher" && (
           <>
-            <div style={s.title}>Είσοδος Εκπαιδευτικού</div>
+            <div style={s.title}>Σύνδεση εκπαιδευτικού</div>
             <div style={s.sub}>Χρησιμοποίησε το email σου</div>
             {error && <div style={s.error}>{error}</div>}
             <form onSubmit={handleTeacherLogin}>
@@ -85,14 +85,14 @@ const ClubLogin = () => {
               <input style={s.input} type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="email@school.gr" required />
               <label style={s.label}>Κωδικός</label>
               <input style={s.input} type="password" value={password} onChange={e => setPassword(e.target.value)} placeholder="••••••••" required />
-              <button type="submit" style={s.btnPrimary} disabled={loading}>{loading ? <Loader2 className="animate-spin inline w-4 h-4" /> : "Είσοδος →"}</button>
+              <button type="submit" style={s.btnPrimary} disabled={loading}>{loading ? <Loader2 className="animate-spin inline w-4 h-4" /> : "Σύνδεση →"}</button>
             </form>
             <button style={s.back} onClick={() => { setMode("choose"); setError(""); }}>← Πίσω</button>
           </>
         )}
         {mode === "student" && (
           <>
-            <div style={s.title}>Είσοδος Μαθητή</div>
+            <div style={s.title}>Σύνδεση μαθητή</div>
             <div style={s.sub}>Βάλε το όνομά σου και τον κωδικό της τάξης</div>
             {error && <div style={s.error}>{error}</div>}
             <form onSubmit={handleStudentLogin}>

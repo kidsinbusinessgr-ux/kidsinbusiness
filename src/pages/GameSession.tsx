@@ -321,7 +321,7 @@ export default function GameSession() {
 
                 {holdings.length === 0 && round >= 2 && (
                   <div className="text-center text-muted-foreground py-6 text-sm">
-                    Δεν έχεις αγοράσει μερίδια ακόμα. Πήγαινε στην καρτέλα Αγορά!
+                    Δεν έχεις αγοράσει μερίδια ακόμη. Πήγαινε στην καρτέλα Αγορά!
                   </div>
                 )}
               </div>

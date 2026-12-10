@@ -24,9 +24,9 @@ interface CanvasAnswer {
 // ─── Δεδομένα σεναρίου (MVP: online shop χειροποίητα) ────────────────────────
 
 const DECISIONS: Decision[] = [
-  { id: "budget", label: "5€", desc: "Χαμηλή τιμή, μεγάλος αριθμός πωλήσεων", icon: "💸" },
-  { id: "balanced", label: "12€", desc: "Ισορροπία τιμής και ζήτησης", icon: "🛍️" },
-  { id: "premium", label: "20€", desc: "Premium ποιότητα, λιγότεροι αγοραστές", icon: "⭐" },
+  { id: "budget", label: "5 €", desc: "Χαμηλή τιμή, μεγάλος αριθμός πωλήσεων", icon: "💸" },
+  { id: "balanced", label: "12 €", desc: "Ισορροπία τιμής και ζήτησης", icon: "🛍️" },
+  { id: "premium", label: "20 €", desc: "Premium ποιότητα, λιγότεροι αγοραστές", icon: "⭐" },
   { id: "promo", label: "Bundle 3+1 δώρο", desc: "Αυξάνει τεμάχια, μικρότερο περιθώριο", icon: "🎯" },
 ];
 
@@ -57,14 +57,14 @@ const CANVAS_QUESTIONS = [
     num: "04",
     question: "Πώς βγάζεις χρήματα;",
     hint: "Τιμή × πελάτες = έσοδα. Αφαίρεσε το κόστος υλικών.",
-    placeholder: "π.χ. 12€/τεμάχιο × 20 τεμάχια = 240€ — υλικά 3€ = κέρδος 180€/μήνα",
+    placeholder: "π.χ. 12 €/τεμάχιο × 20 τεμάχια = 240 € — υλικά 3 € = κέρδος 180 €/μήνα",
   },
   {
     key: "q5" as keyof CanvasAnswer,
     num: "05",
     question: "Τι χρειάζεσαι για να ξεκινήσεις;",
     hint: "Υλικά, εργαλεία, χρήματα — κράτα το μικρό",
-    placeholder: "π.χ. Υλικά 50€, Instagram account, καλό φως για φωτογραφίες",
+    placeholder: "π.χ. Υλικά 50 €, Instagram account, καλό φως για φωτογραφίες",
   },
   {
     key: "q6" as keyof CanvasAnswer,
@@ -162,7 +162,7 @@ const s = {
 // ─── Βοηθητικό: μπάρα βημάτων ─────────────────────────────────────────────
 
 const STEPS: { key: Step; label: string }[] = [
-  { key: "join", label: "Είσοδος" },
+  { key: "join", label: "Σύνδεση" },
   { key: "simulation", label: "Simulation" },
   { key: "leaderboard", label: "Leaderboard" },
   { key: "canvas", label: "Lean Canvas" },
@@ -198,7 +198,7 @@ function StepBar({ current }: { current: Step }) {
   );
 }
 
-// ─── Βήμα 1: Είσοδος ──────────────────────────────────────────────────────────
+// ─── Βήμα 1: Σύνδεση ──────────────────────────────────────────────────────────
 
 function StepJoin({ onNext }: { onNext: (name: string, team: string) => void }) {
   const [name, setName] = useState("");
@@ -235,7 +235,7 @@ function StepJoin({ onNext }: { onNext: (name: string, team: string) => void }) 
           ❌ {error}
         </div>
       )}
-      <button style={s.btn} onClick={handle}>Είσοδος 🚀</button>
+      <button style={s.btn} onClick={handle}>Σύνδεση 🚀</button>
     </>
   );
 }
@@ -273,7 +273,7 @@ function StepSimulation({
         </div>
         <div style={{ textAlign: "right" }}>
           <div style={{ fontSize: 11, color: "#765F8F", marginBottom: 2 }}>Ταμείο</div>
-          <div style={{ fontSize: 22, fontWeight: 800, color: "#270F57" }}>2.100€</div>
+          <div style={{ fontSize: 22, fontWeight: 800, color: "#270F57" }}>2.100 €</div>
         </div>
       </div>
 
@@ -303,7 +303,7 @@ function StepSimulation({
       </div>
 
       <div style={{ fontSize: 13, fontWeight: 700, color: "#270F57", marginBottom: 10 }}>
-        Κατανομή budget (σύνολο: {totalBudget}€)
+        Κατανομή budget (σύνολο: {totalBudget} €)
       </div>
 
       {(["marketing", "materials", "staff"] as const).map((key) => {
@@ -313,7 +313,7 @@ function StepSimulation({
           <div key={key} style={{ marginBottom: 12 }}>
             <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 4 }}>
               <span style={{ fontSize: 12, color: "#765F8F" }}>{labels[key]}</span>
-              <span style={{ fontSize: 12, fontWeight: 700, color: "#270F57" }}>{budget[key]}€</span>
+              <span style={{ fontSize: 12, fontWeight: 700, color: "#270F57" }}>{budget[key]} €</span>
             </div>
             <input
               type="range"
@@ -398,7 +398,7 @@ function StepLeaderboard({ teamCode, onNext }: { teamCode: string; onNext: () =>
               </div>
             </div>
             <div style={{ fontSize: 13, fontWeight: 800, color: team.profit > 0 ? "#085041" : "#712B13", minWidth: 60, textAlign: "right" }}>
-              {team.profit > 0 ? "+" : ""}{team.profit.toLocaleString("el-GR")}€
+              {team.profit > 0 ? "+" : ""}{team.profit.toLocaleString("el-GR")} €
             </div>
           </div>
         );

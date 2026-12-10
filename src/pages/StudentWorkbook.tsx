@@ -167,7 +167,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "customers_connect",
         label: "Πώς μπορώ να συνδεθώ με τους πελάτες μου;",
-        placeholder: "Instagram, σχολείο, γειτονιά, online...",
+        placeholder: "Instagram, σχολείο, γειτονιά, διαδίκτυο...",
         rows: 3,
       },
       {
@@ -286,26 +286,26 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "costs_materials",
         label: "Τι χρειάζεσαι για να ξεκινήσεις; (Υλικά / Πόροι):",
-        placeholder: "Λίστα: π.χ. Χαρτί €2, Μαρκαδόροι €5, Συσκευασίες €3...",
+        placeholder: "Λίστα: π.χ. Χαρτί 2 €, Μαρκαδόροι 5 €, Συσκευασίες 3 €...",
         rows: 6,
       },
       {
         type: "text",
         key: "costs_total_production",
         label: "💸 Συνολικό κόστος παραγωγής (€):",
-        placeholder: "π.χ. 10€",
+        placeholder: "π.χ. 10 €",
       },
       {
         type: "text",
         key: "costs_selling_price",
         label: "🏷️ Τιμή πώλησης (€):",
-        placeholder: "π.χ. 15€",
+        placeholder: "π.χ. 15 €",
       },
       {
         type: "text",
         key: "costs_profit",
         label: "✅ Συνολικό κέρδος (τιμή πώλησης − κόστος παραγωγής):",
-        placeholder: "π.χ. 5€",
+        placeholder: "π.χ. 5 €",
       },
     ],
   },
@@ -343,7 +343,7 @@ const SECTIONS: Section[] = [
     id: "action_plan",
     emoji: "📋",
     title: "Το Σχέδιο της Δράσης μου",
-    subtitle: "Συνοψίστε την επιχειρηματική σου ιδέα σε μια σελίδα.",
+    subtitle: "Συνόψισε την επιχειρηματική σου ιδέα σε μια σελίδα.",
     color: "from-indigo-400 to-violet-600",
     fields: [
       {
@@ -574,7 +574,7 @@ const StudentWorkbook = () => {
         {/* Parent Guide teaser */}
         <div className="bg-gradient-to-br from-violet-100 to-pink-100 rounded-2xl p-6 border border-violet-200 text-center">
           <div className="text-4xl mb-2">👨‍👩‍👧</div>
-          <h3 className="font-bold text-lg mb-2">Οδηγίες για τον Γονέα</h3>
+          <h3 className="font-bold text-lg mb-2">Οδηγίες για τον γονιό</h3>
           <p className="text-sm text-muted-foreground mb-3">
             Η δημιουργικότητα χρειάζεται χώρο, εμπιστοσύνη και υποστήριξη. Μη διορθώνεις — άκου και κάνε ανοιχτές ερωτήσεις!
           </p>

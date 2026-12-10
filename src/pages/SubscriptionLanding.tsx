@@ -27,13 +27,13 @@ const SubscriptionLanding = () => {
     { icon: "📖", title: "16 Κεφάλαια", desc: "Διαδραστικό περιεχόμενο για κάθε ηλικία" },
     { icon: "🎮", title: "Παιχνίδι Αγοράς", desc: "Simulation χρηματιστηρίου" },
     { icon: "✅", title: "Κουίζ & Αξιολόγηση", desc: "Τεστ γνώσεων ανά κεφάλαιο" },
-    { icon: "👨‍👩‍👧", title: "Γονικό Dashboard", desc: "Παρακολούθηση προόδου" },
+    { icon: "👨‍👩‍👧", title: "Πίνακας γονιού", desc: "Παρακολούθηση προόδου" },
   ];
 
   const parentBenefits = [
-    "Παρακολουθήστε την πρόοδο του παιδιού σας με μια ματιά",
-    "Θέστε ευέλικτες παραμέτρους μάθησης",
-    "Γιορτάστε τις υγιείς οικονομικές συνήθειες",
+    "Παρακολούθησε την πρόοδο του παιδιού σου με μια ματιά",
+    "Όρισε ευέλικτες παραμέτρους μάθησης",
+    "Γιόρτασε τις υγιείς οικονομικές συνήθειες",
   ];
 
   return (
@@ -43,7 +43,7 @@ const SubscriptionLanding = () => {
         <img src="/logo.png" alt="Kids in Business" style={{ height: 44 }} />
         <nav style={{ display: "flex", gap: 24, alignItems: "center" }}>
           <a href="/book" style={{ color: "#4B2A86", textDecoration: "none", fontSize: 14, fontWeight: 700 }}>Το Βιβλίο</a>
-          <a href="/auth" style={{ color: "#fff", textDecoration: "none", fontSize: 14, fontWeight: 700, backgroundColor: "#4B2A86", padding: "8px 20px", borderRadius: 999 }}>Είσοδος</a>
+          <a href="/auth" style={{ color: "#fff", textDecoration: "none", fontSize: 14, fontWeight: 700, backgroundColor: "#4B2A86", padding: "8px 20px", borderRadius: 999 }}>Σύνδεση</a>
         </nav>
       </header>
 
@@ -173,7 +173,7 @@ const SubscriptionLanding = () => {
           Φτιαγμένο για γονείς
         </p>
         <h2 style={{ fontSize: "clamp(22px, 3.5vw, 32px)", fontWeight: 900, color: "#4B2A86", margin: "0 auto 36px", maxWidth: 560, lineHeight: 1.3 }}>
-          Περισσότερη αυτοπεποίθηση στα παιδιά σας, κάθε ημέρα.
+          Περισσότερη αυτοπεποίθηση στα παιδιά σου, κάθε ημέρα.
         </h2>
         <ul style={{ listStyle: "none", padding: 0, maxWidth: 460, margin: "0 auto", textAlign: "left" as const }}>
           {parentBenefits.map((item) => (

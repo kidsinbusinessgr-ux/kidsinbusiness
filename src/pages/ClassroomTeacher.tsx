@@ -266,7 +266,7 @@ function StepLobby({ classCode, onStart }: { classCode: string; onStart: () => v
       <div style={{ ...s.card, textAlign: "center" }}>
         <div style={{ fontSize: 12, fontWeight: 700, color: "#765F8F", marginBottom: 8 }}>Κωδικός τάξης</div>
         <div style={{ fontSize: 48, fontWeight: 900, color: "#270F57", letterSpacing: "0.12em", fontFamily: "monospace", marginBottom: 4 }}>{classCode}</div>
-        <div style={{ fontSize: 12, color: "#aaa" }}>Γράψτε τον στον πίνακα ή προβάλετέ τον στην οθόνη</div>
+        <div style={{ fontSize: 12, color: "#aaa" }}>Γράψ' τον στον πίνακα ή πρόβαλέ τον στην οθόνη</div>
       </div>
 
       <div style={s.card}>
@@ -397,7 +397,7 @@ function StepLive({ onFinish }: { onFinish: () => void }) {
                 <div style={{ fontSize: 11, color: "#765F8F", marginTop: 3 }}>{team.strategy}</div>
               </div>
               <div style={{ fontSize: 15, fontWeight: 800, color: team.profit >= 0 ? "#085041" : "#712B13", minWidth: 72, textAlign: "right" }}>
-                {team.profit >= 0 ? "+" : ""}{team.profit.toLocaleString("el-GR")}€
+                {team.profit >= 0 ? "+" : ""}{team.profit.toLocaleString("el-GR")} €
               </div>
             </div>
           );
@@ -460,7 +460,7 @@ function StepResults({ onRestart }: { onRestart: () => void }) {
         </div>
         <div style={s.metricCard}>
           <div style={{ fontSize: 11, color: "#765F8F", marginBottom: 4 }}>Μέγιστο κέρδος</div>
-          <div style={{ fontSize: 20, fontWeight: 800, color: "#085041" }}>+2.340€</div>
+          <div style={{ fontSize: 20, fontWeight: 800, color: "#085041" }}>+2.340 €</div>
         </div>
         <div style={s.metricCard}>
           <div style={{ fontSize: 11, color: "#765F8F", marginBottom: 4 }}>Lean Canvas</div>
@@ -487,7 +487,7 @@ function StepResults({ onRestart }: { onRestart: () => void }) {
             </div>
             <div style={{ flex: 1, fontSize: 14, fontWeight: 700, color: "#270F57" }}>{team.name}</div>
             <div style={{ fontSize: 14, fontWeight: 800, color: team.profit >= 0 ? "#085041" : "#712B13" }}>
-              {team.profit >= 0 ? "+" : ""}{team.profit.toLocaleString("el-GR")}€
+              {team.profit >= 0 ? "+" : ""}{team.profit.toLocaleString("el-GR")} €
             </div>
           </div>
         ))}
@@ -541,7 +541,7 @@ const ClassroomTeacher = () => {
           <img src="/logo.png" alt="Kids in Business" style={{ height: 32, width: "auto" }} />
           <div>
             <div style={{ fontSize: 14, fontWeight: 700, color: "#fff" }}>Η Τάξη Επιχειρεί</div>
-            <div style={{ fontSize: 11, color: "#c4a8e0" }}>Dashboard εκπαιδευτικού</div>
+            <div style={{ fontSize: 11, color: "#c4a8e0" }}>Πίνακας εκπαιδευτικού</div>
           </div>
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>

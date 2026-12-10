@@ -164,7 +164,7 @@ const ClubStudent = () => {
           {([["lessons","📚 Μαθήματα"],["challenges","⚡ Challenges"],["leancanvas","🧩 Lean Canvas"],["pitch","🎤 Pitch"]] as [Tab,string][]).map(([t,l]) => <button key={t} style={s.tab(tab===t)} onClick={() => setTab(t)}>{l}</button>)}
         </div>
         {tab === "lessons" && <div style={{ display:"grid", gap:12 }}>
-          {lessons.length === 0 && <div style={{ ...s.card, textAlign:"center", padding:40, color:"#765F8F" }}>Δεν υπάρχουν μαθήματα ακόμα.</div>}
+          {lessons.length === 0 && <div style={{ ...s.card, textAlign:"center", padding:40, color:"#765F8F" }}>Δεν υπάρχουν μαθήματα ακόμη.</div>}
           {lessons.map(l => <div key={l.id} style={{ ...s.card, display:"flex", gap:16, alignItems:"flex-start" }}>
             <div style={{ background:"#270F57", color:"#fff", borderRadius:10, width:42, height:42, display:"flex", alignItems:"center", justifyContent:"center", fontWeight:800, flexShrink:0 }}>{l.week_number}</div>
             <div style={{ flex:1 }}><div style={{ fontWeight:700, color:"#270F57", fontSize:15, marginBottom:4 }}>{l.title}</div>{l.content && <div style={{ fontSize:13, color:"#5a4070", lineHeight:1.6, marginBottom:8 }}>{l.content}</div>}{l.material_url && <a href={l.material_url} target="_blank" rel="noreferrer" style={{ display:"inline-flex", alignItems:"center", gap:6, fontSize:12, color:"#270F57", textDecoration:"none", background:"#f4eaff", padding:"5px 12px", borderRadius:8 }}>📎 {l.material_name||"Υλικό"} <ExternalLink size={11} /></a>}</div>
@@ -184,7 +184,7 @@ const ClubStudent = () => {
             </div>
           </div>}
           <div style={{ display:"grid", gap:12 }}>
-            {challenges.length === 0 && <div style={{ ...s.card, textAlign:"center", padding:40, color:"#765F8F" }}>Δεν υπάρχουν challenges ακόμα.</div>}
+            {challenges.length === 0 && <div style={{ ...s.card, textAlign:"center", padding:40, color:"#765F8F" }}>Δεν υπάρχουν challenges ακόμη.</div>}
             {challenges.map(c => { const sub = submissions[c.id]; return <div key={c.id} style={{ ...s.card, display:"flex", gap:16, alignItems:"flex-start" }}>
               <div style={{ background:sub?"#d1fae5":"#f4eaff", color:"#270F57", borderRadius:10, width:42, height:42, display:"flex", alignItems:"center", justifyContent:"center", fontWeight:800, fontSize:13, flexShrink:0 }}>{sub ? "✅" : `W${c.week_number}`}</div>
               <div style={{ flex:1 }}><div style={{ fontWeight:700, color:"#270F57", marginBottom:4 }}>⚡ {c.title}</div>{c.description && <div style={{ fontSize:13, color:"#5a4070", marginBottom:6 }}>{c.description}</div>}{c.due_date && <div style={{ fontSize:12, color:"#765F8F", marginBottom:6 }}>📅 {new Date(c.due_date).toLocaleDateString("el-GR")}</div>}{sub ? <div style={{ fontSize:12, color:"#059669", fontWeight:600 }}>✅ Υποβλήθηκε</div> : <button style={s.btnSm} onClick={() => { setActiveChallenge(c); setSubmitText(""); setSubmitFile(null); }}>Υποβολή →</button>}</div>

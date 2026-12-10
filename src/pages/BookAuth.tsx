@@ -195,7 +195,7 @@ export default function BookAuth() {
 
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1">
-                Email γονέα <span className="text-red-500">*</span>
+                Email γονιού <span className="text-red-500">*</span>
               </label>
               <input
                 type="email"

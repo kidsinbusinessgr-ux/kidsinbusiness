@@ -86,7 +86,7 @@ export default function BookFounderDashboard() {
   };
 
   const exportToCSV = () => {
-    const headers = ["Όνομα παιδιού", "Email γονέα", "Ηλικία", "Ημ. Εγγραφής", "Ενεργοποιημένο", "Ημ. Ενεργοποίησης", "Κεφάλαια", "Νομίσματα"];
+    const headers = ["Όνομα παιδιού", "Email γονιού", "Ηλικία", "Ημ. Εγγραφής", "Ενεργοποιημένο", "Ημ. Ενεργοποίησης", "Κεφάλαια", "Νομίσματα"];
     const rows = users.map(u => [
       u.full_name,
       u.email || "—",
@@ -126,7 +126,7 @@ export default function BookFounderDashboard() {
       <div className="bg-white border-b sticky top-0 z-10 px-4 py-3">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div>
-            <h1 className="font-bold text-xl text-gray-800">📊 Dashboard Ιδρύτριας</h1>
+            <h1 className="font-bold text-xl text-gray-800">📊 Πίνακας ιδρύτριας</h1>
             <p className="text-xs text-gray-500">Αρνιθενού Σταυρούλα • Μικροί Επενδυτές, Μεγάλο Μέλλον</p>
           </div>
           <div className="flex items-center gap-3">
@@ -186,7 +186,7 @@ export default function BookFounderDashboard() {
                   <thead className="bg-gray-50 border-b">
                     <tr>
                       <th className="text-left px-4 py-2 text-gray-600 font-medium">Όνομα παιδιού</th>
-                      <th className="text-left px-4 py-2 text-gray-600 font-medium">Email γονέα</th>
+                      <th className="text-left px-4 py-2 text-gray-600 font-medium">Email γονιού</th>
                       <th className="text-left px-4 py-2 text-gray-600 font-medium">Ηλικία</th>
                       <th className="text-left px-4 py-2 text-gray-600 font-medium">Εγγραφή</th>
                       <th className="text-left px-4 py-2 text-gray-600 font-medium">Κωδικός</th>
@@ -220,7 +220,7 @@ export default function BookFounderDashboard() {
                   </tbody>
                 </table>
                 {users.length === 0 && (
-                  <div className="text-center py-10 text-gray-400">Δεν υπάρχουν εγγεγραμμένοι χρήστες ακόμα.</div>
+                  <div className="text-center py-10 text-gray-400">Δεν υπάρχουν εγγεγραμμένοι χρήστες ακόμη.</div>
                 )}
               </div>
             </div>

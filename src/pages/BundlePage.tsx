@@ -22,7 +22,7 @@ const BundlePage = () => {
     <div style={{ minHeight: "100vh", backgroundColor: "#fff9e9", fontFamily: "'Segoe UI', Arial, sans-serif" }}>
       <header style={{ backgroundColor: "#270F57", padding: "16px 32px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
         <a href="/"><img src="/logo.png" alt="Kids in Business" style={{ height: 44 }} /></a>
-        <a href="/book-login" style={{ color: "#fff9e9", textDecoration: "none", fontSize: 14, fontWeight: 600, backgroundColor: "rgba(255,249,233,0.18)", padding: "7px 18px", borderRadius: 20 }}>Είσοδος</a>
+        <a href="/book-login" style={{ color: "#fff9e9", textDecoration: "none", fontSize: 14, fontWeight: 600, backgroundColor: "rgba(255,249,233,0.18)", padding: "7px 18px", borderRadius: 20 }}>Σύνδεση</a>
       </header>
 
       <section style={{ textAlign: "center", padding: "72px 24px 56px", maxWidth: 600, margin: "0 auto" }}>
@@ -71,7 +71,7 @@ const BundlePage = () => {
         <div style={{ display: "flex", flexWrap: "wrap", gap: 16, justifyContent: "center", maxWidth: 600, margin: "0 auto" }}>
           {[
             { icon: "📚", title: "Φυσικό Βιβλίο", desc: "Μικροί Επενδυτές, Μεγάλο Μέλλον — το βιβλίο στα χέρια σου" },
-            { icon: "💻", title: "Ψηφιακή Πλατφόρμα", desc: "16 κεφάλαια, κουίζ, παιχνίδι αγοράς & γονικό dashboard" },
+            { icon: "💻", title: "Ψηφιακή Πλατφόρμα", desc: "16 κεφάλαια, κουίζ, παιχνίδι αγοράς & πίνακας γονιού" },
             { icon: "🚚", title: "Αποστολή στην Ελλάδα", desc: "Παράδοση σε όλη την Ελλάδα" },
           ].map(f => (
             <div key={f.title} style={{ backgroundColor: "#fff", borderRadius: 14, padding: "22px 20px", maxWidth: 180, width: "100%", border: "1px solid rgba(90,64,112,0.15)", boxShadow: "0 4px 16px rgba(39,15,87,0.07)" }}>

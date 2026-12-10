@@ -260,7 +260,7 @@ const BookChapter = () => {
                 <div key={i} style={s.keyItem}><div style={s.bullet} /><span>{k}</span></div>
               ))}
             </div>
-            <button style={s.primaryBtn} onClick={() => goToPhase("quiz")}>Ξεκίνα το Quiz →</button>
+            <button style={s.primaryBtn} onClick={() => goToPhase("quiz")}>Ξεκίνα το κουίζ →</button>
           </>
         )}
 
@@ -290,7 +290,7 @@ const BookChapter = () => {
               </div>
             ))}
             {!quizSubmitted
-              ? <button style={{ ...s.primaryBtn, opacity: quizAnswers.includes(null) ? 0.5 : 1 }} disabled={quizAnswers.includes(null)} onClick={() => setQuizSubmitted(true)}>Υποβολή Quiz</button>
+              ? <button style={{ ...s.primaryBtn, opacity: quizAnswers.includes(null) ? 0.5 : 1 }} disabled={quizAnswers.includes(null)} onClick={() => setQuizSubmitted(true)}>Υποβολή κουίζ</button>
               : quizScore >= 60
                 ? <button style={s.primaryBtn} onClick={() => goToPhase("activity")}>Δραστηριότητα →</button>
                 : <div>

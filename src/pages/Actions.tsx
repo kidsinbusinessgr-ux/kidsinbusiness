@@ -979,7 +979,7 @@ const Actions = () => {
                             {challenge.chapterId && (
                               <Link to={`/chapters/${challenge.chapterId}`}>
                                 <Button className="w-full" size="sm">
-                                  Ξεκινήστε το Challenge
+                                  Ξεκίνα το Challenge
                                 </Button>
                               </Link>
                             )}
@@ -1158,7 +1158,7 @@ const Actions = () => {
                             {activity.chapterId && (
                               <Link to={`/chapters/${activity.chapterId}`}>
                                 <Button variant="secondary" className="w-full" size="sm">
-                                  Δείτε τη δραστηριότητα
+                                  Δες τη δραστηριότητα
                                 </Button>
                               </Link>
                             )}
@@ -1316,7 +1316,7 @@ const Actions = () => {
                         {project.chapterId && (
                           <Link to={`/chapters/${project.chapterId}`}>
                             <Button variant="default" className="w-full" size="sm">
-                              Ξεκινήστε το Project
+                              Ξεκίνα το Project
                             </Button>
                           </Link>
                         )}
@@ -1339,7 +1339,7 @@ const Actions = () => {
                 </CardTitle>
                 <CardDescription className="text-sm text-muted-foreground">
                   {language === "el"
-                    ? "Τα παρακάτω στατιστικά αφορούν τις δράσεις που βλέπετε στην επιλεγμένη καρτέλα."
+                    ? "Τα παρακάτω στατιστικά αφορούν τις δράσεις που βλέπεις στην επιλεγμένη καρτέλα."
                     : "Stats below reflect the activities currently visible in the selected tab."}
                 </CardDescription>
               </CardHeader>

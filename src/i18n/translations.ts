@@ -86,15 +86,15 @@ export const translations = {
       en: "Sign-in required",
     } as LangString,
     toastAuthRequiredDeleteDescription: {
-      el: "Συνδεθείτε ως εκπαιδευτικός για να διαγράψετε δράσεις.",
+      el: "Συνδέσου ως εκπαιδευτικός για να διαγράψεις δράσεις.",
       en: "Sign in as a teacher to delete activities.",
     } as LangString,
     toastAuthRequiredEditDescription: {
-      el: "Συνδεθείτε ως εκπαιδευτικός για να αποθηκεύσετε αλλαγές.",
+      el: "Συνδέσου ως εκπαιδευτικός για να αποθηκεύσεις αλλαγές.",
       en: "Sign in as a teacher to save changes.",
     } as LangString,
     toastAuthRequiredCreateDescription: {
-      el: "Συνδεθείτε ως εκπαιδευτικός για να δημιουργήσετε νέες δράσεις.",
+      el: "Συνδέσου ως εκπαιδευτικός για να δημιουργήσεις νέες δράσεις.",
       en: "Sign in as a teacher to create new activities.",
     } as LangString,
     toastDeleteFailureTitle: {
@@ -130,7 +130,7 @@ export const translations = {
       en: "New activity created",
     } as LangString,
     toastCreateSuccessDescription: {
-      el: "Μπορείτε τώρα να προσαρμόσετε τα στοιχεία της.",
+      el: "Μπορείς τώρα να προσαρμόσεις τα στοιχεία της.",
       en: "You can now customize its details.",
     } as LangString,
     motivationalMessages: {
@@ -166,7 +166,7 @@ export const translations = {
       en: "Teacher Support",
     } as LangString,
     pageSubtitle: {
-      el: "Όλα όσα χρειάζεστε για να διδάξετε επιχειρηματικότητα με εμπιστοσύνη",
+      el: "Όλα όσα χρειάζεσαι για να διδάξεις επιχειρηματικότητα με εμπιστοσύνη",
       en: "Everything you need to teach entrepreneurship with confidence",
     } as LangString,
     howItWorksTitle: {
@@ -178,7 +178,7 @@ export const translations = {
       en: "A complete platform for teaching entrepreneurship",
     } as LangString,
     howItWorksIntro: {
-      el: "Το Kids in Business είναι σχεδιασμένο να κάνει τη διδασκαλία της επιχειρηματικότητας εύκολη και αποτελεσματική, ακόμη και αν δεν έχετε προηγούμενη εμπειρία στον τομέα.",
+      el: "Το Kids in Business είναι σχεδιασμένο να κάνει τη διδασκαλία της επιχειρηματικότητας εύκολη και αποτελεσματική, ακόμη και αν δεν έχεις προηγούμενη εμπειρία στον τομέα.",
       en: "Kids in Business is designed to make teaching entrepreneurship easy and effective, even if you have no prior experience in the field.",
     } as LangString,
     programStructureTitle: {
@@ -194,7 +194,7 @@ export const translations = {
       en: "Practical activities – immediate application of knowledge",
     } as LangString,
     programStructureItem3: {
-      el: "Ευέλικτος ρυθμός - Προσαρμόστε το στις ανάγκες σας",
+      el: "Ευέλικτος ρυθμός - Προσάρμοσέ το στις ανάγκες σου",
       en: "Flexible pacing – adapt it to your needs",
     } as LangString,
     includesTitle: {
@@ -262,7 +262,7 @@ export const translations = {
       en: "How much time is needed per week?",
     } as LangString,
     faqItem1Answer: {
-      el: "Συνιστούμε 2-3 ώρες την εβδομάδα, αλλά μπορείτε να προσαρμόσετε το πρόγραμμα ανάλογα με το ωρολόγιό σας. Κάθε μάθημα είναι σχεδιασμένο να διαρκεί 45-60 λεπτά.",
+      el: "Συνιστούμε 2-3 ώρες την εβδομάδα, αλλά μπορείς να προσαρμόσεις το πρόγραμμα ανάλογα με το ωρολόγιό σου. Κάθε μάθημα είναι σχεδιασμένο να διαρκεί 45-60 λεπτά.",
       en: "We recommend 2–3 hours per week, but you can adapt the schedule to your timetable. Each lesson is designed to last 45–60 minutes.",
     } as LangString,
     faqItem2Question: {
@@ -294,11 +294,11 @@ export const translations = {
       en: "Can I adapt the content?",
     } as LangString,
     faqItem5Answer: {
-      el: "Απολύτως! Ενθαρρύνουμε την προσαρμογή του περιεχομένου στις ανάγκες και τα ενδιαφέροντα της τάξης σας.",
+      el: "Απολύτως! Ενθαρρύνουμε την προσαρμογή του περιεχομένου στις ανάγκες και τα ενδιαφέροντα της τάξης σου.",
       en: "Absolutely! We encourage you to adapt the content to your class needs and interests.",
     } as LangString,
     globalTip: {
-      el: "Η καλύτερη συμβουλή για νέους εκπαιδευτικούς: Ξεκινήστε απλά! Δεν χρειάζεται να είστε expert - το πάθος και η περιέργεια είναι αρκετά.",
+      el: "Η καλύτερη συμβουλή για νέους εκπαιδευτικούς: Ξεκίνα απλά! Δε χρειάζεται να είσαι expert - το πάθος και η περιέργεια είναι αρκετά.",
       en: "Top tip for new teachers: start simple! You don't need to be an expert – passion and curiosity are enough.",
     } as LangString,
     classGuideTitle: {
@@ -310,7 +310,7 @@ export const translations = {
       en: "Before the lesson",
     } as LangString,
     classGuideBeforeText: {
-      el: "Διαβάστε το μάθημα και προετοιμάστε τα υλικά",
+      el: "Διάβασε το μάθημα και προετοίμασε τα υλικά",
       en: "Read through the lesson and prepare materials",
     } as LangString,
     classGuideDuringTitle: {
@@ -318,7 +318,7 @@ export const translations = {
       en: "During the lesson",
     } as LangString,
     classGuideDuringText: {
-      el: "Ακολουθήστε τις οδηγίες και προσαρμόστε αν χρειάζεται",
+      el: "Ακολούθησε τις οδηγίες και προσάρμοσέ τες αν χρειάζεται",
       en: "Follow the guidance and adapt where needed",
     } as LangString,
     classGuideAfterTitle: {
@@ -326,15 +326,15 @@ export const translations = {
       en: "After the lesson",
     } as LangString,
     classGuideAfterText: {
-      el: "Κάντε αναλογισμό με τους μαθητές",
+      el: "Κάνε αναστοχασμό με τους μαθητές",
       en: "Reflect together with your students",
     } as LangString,
     helpTitle: {
-      el: "Χρειάζεστε βοήθεια;",
+      el: "Χρειάζεσαι βοήθεια;",
       en: "Need help?",
     } as LangString,
     helpIntro: {
-      el: "Επικοινωνήστε μαζί μας για υποστήριξη και συμβουλές:",
+      el: "Επικοινώνησε μαζί μας για υποστήριξη και συμβουλές:",
       en: "Get in touch with us for support and guidance:",
     } as LangString,
     helpEmail: {
@@ -364,7 +364,7 @@ export const translations = {
       en: "6 chapters that help students think like young entrepreneurs",
     } as LangString,
     globalTip: {
-      el: "Κάθε chapter είναι σχεδιασμένο να διαρκεί 1-2 εβδομάδες. Προσαρμόστε το ρυθμό ανάλογα με τις ανάγκες της τάξης σας!",
+      el: "Κάθε chapter είναι σχεδιασμένο να διαρκεί 1-2 εβδομάδες. Προσάρμοσε τον ρυθμό ανάλογα με τις ανάγκες της τάξης σου!",
       en: "Each chapter is designed to last 1–2 weeks. Adjust the pace to your class needs!",
     } as LangString,
     lessonsLabel: {
@@ -376,19 +376,19 @@ export const translations = {
       en: "complete",
     } as LangString,
     howToUseTitle: {
-      el: "Πώς να χρησιμοποιήσετε τα Chapters",
+      el: "Πώς να χρησιμοποιήσεις τα Chapters",
       en: "How to use the chapters",
     } as LangString,
     howToUseStep1: {
-      el: "Ξεκινήστε με μια εισαγωγική συζήτηση",
+      el: "Ξεκίνα με μια εισαγωγική συζήτηση",
       en: "Start with an introductory discussion",
     } as LangString,
     howToUseStep2: {
-      el: "Ακολουθήστε τα μαθήματα με τη σειρά",
+      el: "Ακολούθησε τα μαθήματα με τη σειρά",
       en: "Follow the lessons in order",
     } as LangString,
     howToUseStep3: {
-      el: "Ολοκληρώστε με τις δραστηριότητες",
+      el: "Ολοκλήρωσε με τις δραστηριότητες",
       en: "Finish with the activities",
     } as LangString,
   },
@@ -402,7 +402,7 @@ export const translations = {
       en: "Teacher Community",
     } as LangString,
     pageSubtitle: {
-      el: "Μοιραστείτε ιδέες και εμπνευστείτε από άλλους εκπαιδευτικούς",
+      el: "Μοιράσου ιδέες και εμπνεύσου από άλλους εκπαιδευτικούς",
       en: "Share ideas and get inspired by other teachers",
     } as LangString,
     comingSoonTitle: {
@@ -410,11 +410,11 @@ export const translations = {
       en: "Coming soon! 🎉",
     } as LangString,
     comingSoonDescription: {
-      el: "Η πλήρης κοινότητα βρίσκεται υπό κατασκευή. Σύντομα θα μπορείτε να συνδεθείτε με άλλους εκπαιδευτικούς, να μοιραστείτε τις δράσεις σας και να ανακαλύψετε νέες ιδέες.",
+      el: "Η πλήρης κοινότητα βρίσκεται υπό κατασκευή. Σύντομα θα μπορείς να συνδεθείς με άλλους εκπαιδευτικούς, να μοιραστείς τις δράσεις σου και να ανακαλύψεις νέες ιδέες.",
       en: "The full community is under construction. Soon you will connect with other teachers, share your activities and discover new ideas.",
     } as LangString,
     comingSoonButton: {
-      el: "Ενημερώστε με",
+      el: "Ενημέρωσέ με",
       en: "Notify me",
     } as LangString,
     previewTitle: {
@@ -430,7 +430,7 @@ export const translations = {
       en: "comments",
     } as LangString,
     globalTip: {
-      el: "Η κοινότητα θα σας επιτρέψει να μοιραστείτε τις επιτυχίες σας και να μάθετε από τις εμπειρίες άλλων!",
+      el: "Η κοινότητα θα σου επιτρέψει να μοιραστείς τις επιτυχίες σου και να μάθεις από τις εμπειρίες άλλων!",
       en: "The community will let you share your wins and learn from other teachers' experiences!",
     } as LangString,
     whatWillIncludeTitle: {
@@ -438,11 +438,11 @@ export const translations = {
       en: "What will it include?",
     } as LangString,
     shareActivitiesTitle: {
-      el: "Μοιραστείτε Δράσεις",
+      el: "Μοιράσου δράσεις",
       en: "Share activities",
     } as LangString,
     shareActivitiesDescription: {
-      el: "Δημοσιεύστε τις δικές σας δραστηριότητες",
+      el: "Δημοσίευσε τις δικές σου δραστηριότητες",
       en: "Publish your own classroom activities",
     } as LangString,
     ideasInspirationTitle: {
@@ -450,7 +450,7 @@ export const translations = {
       en: "Ideas & inspiration",
     } as LangString,
     ideasInspirationDescription: {
-      el: "Ανακαλύψτε τι κάνουν άλλοι",
+      el: "Ανακάλυψε τι κάνουν οι άλλοι",
       en: "Discover what other teachers are doing",
     } as LangString,
     bestPracticesTitle: {
@@ -458,7 +458,7 @@ export const translations = {
       en: "Best practices",
     } as LangString,
     bestPracticesDescription: {
-      el: "Μάθετε από τους καλύτερους",
+      el: "Μάθε από τους καλύτερους",
       en: "Learn from the best",
     } as LangString,
     updatesTitle: {
@@ -466,7 +466,7 @@ export const translations = {
       en: "Updates",
     } as LangString,
     updatesDescription: {
-      el: "Γίνετε από τους πρώτους που θα έχουν πρόσβαση στην κοινότητα. Θα σας ειδοποιήσουμε μόλις είναι έτοιμη!",
+      el: "Γίνε από τους πρώτους που θα έχουν πρόσβαση στην κοινότητα. Θα σε ειδοποιήσουμε μόλις είναι έτοιμη!",
       en: "Be among the first to access the community. We’ll notify you as soon as it’s ready!",
     } as LangString,
     updatesButton: {
@@ -484,7 +484,7 @@ export const translations = {
       en: "Welcome to Kids in Business",
     } as LangString,
     welcomeSubtitle: {
-      el: "Εμπνεύστε τους μαθητές σας να γίνουν οι επιχειρηματίες του αύριο",
+      el: "Έμπνευσε τους μαθητές σου να γίνουν οι επιχειρηματίες του αύριο",
       en: "Inspire your students to become the entrepreneurs of tomorrow",
     } as LangString,
     renameClassesTitle: {
@@ -552,11 +552,11 @@ export const translations = {
       en: "Teacher Sign Up",
     } as LangString,
     pageSubtitleLogin: {
-      el: "Εισάγετε τα στοιχεία σας για να αποκτήσετε πρόσβαση στις τάξεις σας",
+      el: "Γράψε τα στοιχεία σου για να μπεις στις τάξεις σου",
       en: "Enter your credentials to access your classes",
     } as LangString,
     pageSubtitleSignup: {
-      el: "Δημιουργήστε λογαριασμό για να διαχειρίζεστε τις τάξεις σας",
+      el: "Φτιάξε λογαριασμό για να διαχειρίζεσαι τις τάξεις σου",
       en: "Create an account to manage your classes",
     } as LangString,
     emailLabel: {
@@ -584,15 +584,15 @@ export const translations = {
       en: "Sign Up",
     } as LangString,
     loadingButton: {
-      el: "Παρακαλώ περιμένετε...",
+      el: "Περίμενε…",
       en: "Please wait...",
     } as LangString,
     toggleToSignup: {
-      el: "Δεν έχετε λογαριασμό; ",
+      el: "Δεν έχεις λογαριασμό; ",
       en: "Don't have an account? ",
     } as LangString,
     toggleToLogin: {
-      el: "Έχετε ήδη λογαριασμό; ",
+      el: "Έχεις ήδη λογαριασμό; ",
       en: "Already have an account? ",
     } as LangString,
     toggleSignupButton: {
@@ -616,7 +616,7 @@ export const translations = {
       en: "Error",
     } as LangString,
     toastGenericErrorDescription: {
-      el: "Προέκυψε ένα απρόσμενο σφάλμα. Προσπαθήστε ξανά.",
+      el: "Προέκυψε ένα απρόσμενο σφάλμα. Δοκίμασε ξανά.",
       en: "An unexpected error occurred. Please try again.",
     } as LangString,
     toastWelcomeBackTitle: {
@@ -632,17 +632,17 @@ export const translations = {
       en: "Account created!",
     } as LangString,
     toastAccountCreatedDescription: {
-      el: "Μπορείτε τώρα να συνδεθείτε με τα στοιχεία σας.",
+      el: "Μπορείς τώρα να συνδεθείς με τα στοιχεία σου.",
       en: "You can now log in with your credentials.",
     } as LangString,
   },
   generic: {
     indexTitle: {
-      el: "Καλώς ήρθατε στην εφαρμογή σας",
+      el: "Καλώς ήρθες στην εφαρμογή σου",
       en: "Welcome to Your Blank App",
     } as LangString,
     indexSubtitle: {
-      el: "Ξεκινήστε να χτίζετε το project σας εδώ!",
+      el: "Ξεκίνα να χτίζεις το project σου εδώ!",
       en: "Start building your amazing project here!",
     } as LangString,
     notFoundSubtitle: {

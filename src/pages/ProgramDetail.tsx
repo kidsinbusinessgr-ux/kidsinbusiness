@@ -227,11 +227,11 @@ const ProgramDetail = () => {
         {/* CTA */}
         <div className="mt-10 bg-gradient-to-br from-primary/10 to-accent/10 rounded-2xl p-8 text-center border border-primary/20">
           <h2 className="text-xl font-bold mb-2">
-            {el ? "Ενδιαφέρεστε για αυτό το πρόγραμμα;" : "Interested in this programme?"}
+            {el ? "Σε ενδιαφέρει αυτό το πρόγραμμα;" : "Interested in this programme?"}
           </h2>
           <p className="text-muted-foreground mb-5 max-w-md mx-auto text-sm">
             {el
-              ? "Επικοινωνήστε μαζί μας για να μάθετε πώς μπορείτε να το εντάξετε στο σχολείο σας."
+              ? "Επικοινώνησε μαζί μας για να μάθεις πώς μπορείς να το εντάξεις στο σχολείο σου."
               : "Contact us to find out how to bring this programme to your school."}
           </p>
           <a href="mailto:info@kidsinbusiness.gr">

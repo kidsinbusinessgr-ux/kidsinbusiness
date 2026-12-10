@@ -449,7 +449,7 @@ const Dashboard = () => {
 
           {/* Tip of the Week */}
           <div>
-            <GlobalTip tip="Ξεκινήστε κάθε μάθημα με ένα παράδειγμα από την καθημερινή ζωή των παιδιών - η σύνδεση με την πραγματικότητα κάνει τη μάθηση πιο ουσιαστική!" />
+            <GlobalTip tip="Ξεκίνα κάθε μάθημα με ένα παράδειγμα από την καθημερινή ζωή των παιδιών - η σύνδεση με την πραγματικότητα κάνει τη μάθηση πιο ουσιαστική!" />
           </div>
         </div>
 
@@ -465,7 +465,7 @@ const Dashboard = () => {
               <div className="grid md:grid-cols-3 gap-4">
                 {recentCompleted.length === 0 && (
                   <p className="text-sm text-muted-foreground">
-                    Δεν υπάρχουν ακόμη ολοκληρωμένες δράσεις. Ξεκινήστε από τη σελίδα Δράσεις για να δείτε εδώ τα πιο πρόσφατα challenges.
+                    Δεν υπάρχουν ακόμη ολοκληρωμένες δράσεις. Ξεκίνα από τη σελίδα Δράσεις για να δεις εδώ τα πιο πρόσφατα challenges.
                   </p>
                 )}
                 {recentCompleted.map((id) => {
@@ -580,7 +580,7 @@ const Dashboard = () => {
               {language === "el" ? "Προτεινόμενο Κεφάλαιο" : "Recommended Chapter"}
             </CardTitle>
             <CardDescription>
-              {language === "el" ? "Συνεχίστε από εκεί που σταματήσατε" : "Continue from where you left off"}
+              {language === "el" ? "Συνέχισε από εκεί που σταμάτησες" : "Continue from where you left off"}
             </CardDescription>
           </CardHeader>
           <CardContent>

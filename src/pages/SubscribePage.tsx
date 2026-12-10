@@ -12,7 +12,7 @@ const SubscribePage = () => {
     { icon: "📖", text: "16 ψηφιακά κεφάλαια", desc: "Δομημένη μάθηση για παιδιά 7–12" },
     { icon: "✅", text: "Κουίζ ανά κεφάλαιο", desc: "Επιβεβαίωση κατανόησης" },
     { icon: "🎮", text: "Παιχνίδι Αγοράς", desc: "Μάθηση μέσα από προσομοίωση" },
-    { icon: "👨‍👩‍👧", text: "Γονικό Dashboard", desc: "Παρακολούθηση προόδου παιδιού" },
+    { icon: "👨‍👩‍👧", text: "Πίνακας γονιού", desc: "Παρακολούθηση προόδου παιδιού" },
     { icon: "💡", text: "Εβδομαδιαίο περιεχόμενο", desc: "Νέο υλικό κάθε εβδομάδα" },
     { icon: "📊", text: "Παρακολούθηση προόδου", desc: "Στατιστικά και αξιολόγηση" },
   ];
@@ -41,7 +41,7 @@ const SubscribePage = () => {
           href="/book-login"
           style={{ color: "#fff9e9", textDecoration: "none", fontSize: 14, fontWeight: 600, backgroundColor: "rgba(255,249,233,0.18)", padding: "7px 18px", borderRadius: 20 }}
         >
-          Είσοδος
+          Σύνδεση
         </a>
       </header>
 
@@ -70,7 +70,7 @@ const SubscribePage = () => {
         }}>
           <p style={{ color: "#5a4070", fontSize: 13, fontWeight: 700, margin: "0 0 8px", textTransform: "uppercase", letterSpacing: 1 }}>Μηνιαία</p>
           <div style={{ display: "flex", alignItems: "flex-end", gap: 4, marginBottom: 4 }}>
-            <span style={{ color: "#270F57", fontSize: 48, fontWeight: 900, lineHeight: 1 }}>€4,99</span>
+            <span style={{ color: "#270F57", fontSize: 48, fontWeight: 900, lineHeight: 1 }}>4,99 €</span>
             <span style={{ color: "#5a4070", fontSize: 15, marginBottom: 8 }}>/μήνα</span>
           </div>
           <p style={{ color: "#aaa", fontSize: 13, margin: "0 0 24px" }}>Ακύρωση οποτεδήποτε</p>
@@ -133,11 +133,11 @@ const SubscribePage = () => {
 
           <p style={{ color: "#f4eaff", fontSize: 13, fontWeight: 700, margin: "0 0 8px", textTransform: "uppercase", letterSpacing: 1, opacity: 0.75 }}>Ετήσια</p>
           <div style={{ display: "flex", alignItems: "flex-end", gap: 4, marginBottom: 4 }}>
-            <span style={{ color: "#fff9e9", fontSize: 48, fontWeight: 900, lineHeight: 1 }}>€39</span>
+            <span style={{ color: "#fff9e9", fontSize: 48, fontWeight: 900, lineHeight: 1 }}>39 €</span>
             <span style={{ color: "#f4eaff", fontSize: 15, marginBottom: 8, opacity: 0.7 }}>/χρόνο</span>
           </div>
           <p style={{ color: "#f4eaff", fontSize: 13, margin: "0 0 24px", opacity: 0.6 }}>
-            αντί €59,88 · μόλις <strong style={{ opacity: 1, color: "#fff9e9" }}>€3,25/μήνα</strong>
+            αντί 59,88 € · μόλις <strong style={{ opacity: 1, color: "#fff9e9" }}>3,25 €/μήνα</strong>
           </p>
           <a
             href={STRIPE_ANNUAL_URL}

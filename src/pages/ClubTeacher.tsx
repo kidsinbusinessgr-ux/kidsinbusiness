@@ -192,7 +192,7 @@ const ClubTeacher = () => {
                 {students.length === 0 ? (
                   <div style={{ textAlign: "center", padding: 32, color: "#765F8F" }}>
                     <div style={{ fontSize: 32, marginBottom: 8 }}>👋</div>
-                    Κανένας μαθητής ακόμα. Μοιράσου τον κωδικό <strong>{selectedClass.class_code}</strong>!
+                    Κανένας μαθητής ακόμη. Μοιράσου τον κωδικό <strong>{selectedClass.class_code}</strong>!
                   </div>
                 ) : (
                   <div style={{ display: "grid", gap: 10 }}>
@@ -245,7 +245,7 @@ const ClubTeacher = () => {
                       </div>
                     </div>
                   ))}
-                  {lessons.length === 0 && <div style={{ textAlign: "center", padding: 32, color: "#765F8F" }}>Δεν υπάρχουν μαθήματα ακόμα.</div>}
+                  {lessons.length === 0 && <div style={{ textAlign: "center", padding: 32, color: "#765F8F" }}>Δεν υπάρχουν μαθήματα ακόμη.</div>}
                 </div>
               </div>
             )}
@@ -283,7 +283,7 @@ const ClubTeacher = () => {
                       </div>
                     </div>
                   ))}
-                  {challenges.length === 0 && <div style={{ textAlign: "center", padding: 32, color: "#765F8F" }}>Δεν υπάρχουν challenges ακόμα.</div>}
+                  {challenges.length === 0 && <div style={{ textAlign: "center", padding: 32, color: "#765F8F" }}>Δεν υπάρχουν challenges ακόμη.</div>}
                 </div>
               </div>
             )}

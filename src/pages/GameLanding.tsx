@@ -87,7 +87,7 @@ export default function GameLanding() {
       <Card className="w-full max-w-md shadow-lg">
         <Tabs defaultValue="join">
           <TabsList className="w-full grid grid-cols-2 m-3" style={{ width: "calc(100% - 24px)" }}>
-            <TabsTrigger value="join">🎮 Είσοδος Παιδιού</TabsTrigger>
+            <TabsTrigger value="join">🎮 Σύνδεση παιδιού</TabsTrigger>
             <TabsTrigger value="create">🏫 Εκπαιδευτικός</TabsTrigger>
           </TabsList>
 

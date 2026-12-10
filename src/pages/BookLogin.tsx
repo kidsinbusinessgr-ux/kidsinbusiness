@@ -42,7 +42,7 @@ const BookLogin = () => {
   const handleSubmit = async () => {
     if (!name.trim()) { setError("Γράψε το όνομά σου!"); return; }
     if (!age.trim()) { setError("Γράψε την ηλικία σου!"); return; }
-    if (!parentEmail.trim() || !parentEmail.includes("@")) { setError("Γράψε σωστό email γονέα!"); return; }
+    if (!parentEmail.trim() || !parentEmail.includes("@")) { setError("Γράψε σωστό email γονιού!"); return; }
     if (name.trim().length > 50) { setError("Το όνομα είναι πολύ μακρύ!"); return; }
     if (parentEmail.trim().length > 100) { setError("Το email είναι πολύ μακρύ!"); return; }
     if (!code.trim()) { setError("Γράψε τον κωδικό βιβλίου!"); return; }
@@ -127,13 +127,13 @@ const BookLogin = () => {
 
         {returning && !checking && (
           <div style={{ fontSize: 13, color: "#4B2A86", fontWeight: 600, marginBottom: 16, padding: "10px 14px", background: "#f3edff", borderRadius: 12, lineHeight: 1.5 }}>
-            👋 Καλώς ήρθες ξανά! Γράψε τον κωδικό του βιβλίου σου μία φορά ακόμα. Η πρόοδός σου μένει όπως ήταν.
+            👋 Καλώς ήρθες ξανά! Γράψε τον κωδικό του βιβλίου σου μία φορά ακόμη. Η πρόοδός σου μένει όπως ήταν.
           </div>
         )}
 
         <input style={inp()} type="text" placeholder="Όνομα παιδιού..." value={name} onChange={e => { setName(e.target.value); setError(""); }}  maxLength={50}/>
         <input style={inp()} type="number" placeholder="Ηλικία..." value={age} min="6" max="18" onChange={e => { setAge(e.target.value); setError(""); }} />
-        <input style={inp()} type="email" placeholder="Email γονέα..." value={parentEmail} onChange={e => { setParentEmail(e.target.value); setError(""); }}  maxLength={100}/>
+        <input style={inp()} type="email" placeholder="Email γονιού..." value={parentEmail} onChange={e => { setParentEmail(e.target.value); setError(""); }}  maxLength={100}/>
         <div style={{ fontSize: 12, color: "#765F8F", margin: "-4px 0 10px", textAlign: "left" }}>
           Θα στείλουμε ένα email στον γονιό σου για να το επιβεβαιώσει.
         </div>
@@ -151,7 +151,7 @@ const BookLogin = () => {
           style={{ width: "100%", padding: "14px", borderRadius: 14, background: loading ? "#aaa" : "#4B2A86", color: "#fff", fontWeight: 800, fontSize: 16, border: "none", cursor: loading ? "default" : "pointer", marginBottom: 16 }}
           onClick={handleSubmit} disabled={loading || checking}
         >
-          {loading || checking ? "Φόρτωση..." : "Είσοδος 🚀"}
+          {loading || checking ? "Φόρτωση..." : "Σύνδεση 🚀"}
         </button>
 
         <div style={{ fontSize: 12, color: "#aaa" }}>
