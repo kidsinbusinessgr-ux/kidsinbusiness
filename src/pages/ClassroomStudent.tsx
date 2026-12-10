@@ -26,8 +26,8 @@ interface CanvasAnswer {
 const DECISIONS: Decision[] = [
   { id: "budget", label: "5 €", desc: "Χαμηλή τιμή, μεγάλος αριθμός πωλήσεων", icon: "💸" },
   { id: "balanced", label: "12 €", desc: "Ισορροπία τιμής και ζήτησης", icon: "🛍️" },
-  { id: "premium", label: "20 €", desc: "Premium ποιότητα, λιγότεροι αγοραστές", icon: "⭐" },
-  { id: "promo", label: "Bundle 3+1 δώρο", desc: "Αυξάνει τεμάχια, μικρότερο περιθώριο", icon: "🎯" },
+  { id: "premium", label: "20 €", desc: "Ανώτερη ποιότητα, λιγότεροι αγοραστές", icon: "⭐" },
+  { id: "promo", label: "Πακέτο 3+1 δώρο", desc: "Περισσότερα τεμάχια, μικρότερο περιθώριο κέρδους", icon: "🎯" },
 ];
 
 const CANVAS_QUESTIONS = [
@@ -35,7 +35,7 @@ const CANVAS_QUESTIONS = [
     key: "q1" as keyof CanvasAnswer,
     num: "01",
     question: "Ποιο πρόβλημα λύνεις;",
-    hint: "Κάτι που ενοχλεί κόσμο σήμερα — μην είσαι γενικός",
+    hint: "Κάτι που ενοχλεί τους ανθρώπους σήμερα. Μη μένεις στα γενικά.",
     placeholder: "π.χ. Τα χειροποίητα δώρα στα μαγαζιά κοστίζουν πολύ και δεν είναι προσωπικά",
   },
   {
@@ -43,34 +43,34 @@ const CANVAS_QUESTIONS = [
     num: "02",
     question: "Ποιος είναι ο πελάτης σου;",
     hint: "Όχι «όλοι» — πες μία συγκεκριμένη ομάδα ανθρώπων",
-    placeholder: "π.χ. Νέοι 15-30 ετών που ψάχνουν μοναδικά δώρα για φίλους online",
+    placeholder: "π.χ. Νέοι 15–30 ετών που ψάχνουν μοναδικά δώρα για φίλους στο διαδίκτυο",
   },
   {
     key: "q3" as keyof CanvasAnswer,
     num: "03",
     question: "Πώς το λύνει τώρα ο πελάτης σου;",
-    hint: "Ψάξε πώς το κάνουν τώρα — τι τους ενοχλεί σε αυτή τη λύση;",
-    placeholder: "π.χ. Ψωνίζουν από μεγάλα e-shops — πληρώνουν παραπάνω για μαζική παραγωγή",
+    hint: "Ψάξε πώς το κάνουν τώρα. Τι τους ενοχλεί σε αυτή τη λύση;",
+    placeholder: "π.χ. Ψωνίζουν από μεγάλα ηλεκτρονικά καταστήματα και πληρώνουν ακριβά προϊόντα μαζικής παραγωγής",
   },
   {
     key: "q4" as keyof CanvasAnswer,
     num: "04",
     question: "Πώς βγάζεις χρήματα;",
     hint: "Τιμή × πελάτες = έσοδα. Αφαίρεσε το κόστος υλικών.",
-    placeholder: "π.χ. 12 €/τεμάχιο × 20 τεμάχια = 240 € — υλικά 3 € = κέρδος 180 €/μήνα",
+    placeholder: "π.χ. 12 € × 20 τεμάχια = 240 € έσοδα. Υλικά 3 € × 20 = 60 €. Κέρδος 180 € τον μήνα.",
   },
   {
     key: "q5" as keyof CanvasAnswer,
     num: "05",
     question: "Τι χρειάζεσαι για να ξεκινήσεις;",
-    hint: "Υλικά, εργαλεία, χρήματα — κράτα το μικρό",
-    placeholder: "π.χ. Υλικά 50 €, Instagram account, καλό φως για φωτογραφίες",
+    hint: "Υλικά, εργαλεία, χρήματα. Ξεκίνα με λίγα.",
+    placeholder: "π.χ. Υλικά 50 €, λογαριασμός στο Instagram, καλό φως για φωτογραφίες",
   },
   {
     key: "q6" as keyof CanvasAnswer,
     num: "06",
     question: "Γιατί εσύ και όχι κάποιος άλλος;",
-    hint: "Το πλεονέκτημά σου — μπορεί να είναι απλό",
+    hint: "Το πλεονέκτημά σου. Μπορεί να είναι κάτι απλό.",
     placeholder: "π.χ. Φτιάχνω κάθε προϊόν στα χέρια μου με προσωπικό μήνυμα για τον αγοραστή",
   },
 ];
@@ -269,7 +269,7 @@ function StepSimulation({
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 16 }}>
         <div>
           <div style={s.h1}>Γύρος 3 / 5</div>
-          <div style={s.sub}>Online Shop Χειροποίητων · Ομάδα {teamCode}</div>
+          <div style={s.sub}>Ηλεκτρονικό κατάστημα χειροποίητων · Ομάδα {teamCode}</div>
         </div>
         <div style={{ textAlign: "right" }}>
           <div style={{ fontSize: 11, color: "#765F8F", marginBottom: 2 }}>Ταμείο</div>
@@ -303,7 +303,7 @@ function StepSimulation({
       </div>
 
       <div style={{ fontSize: 13, fontWeight: 700, color: "#270F57", marginBottom: 10 }}>
-        Κατανομή budget (σύνολο: {totalBudget} €)
+        Κατανομή προϋπολογισμού (σύνολο: {totalBudget} €)
       </div>
 
       {(["marketing", "materials", "staff"] as const).map((key) => {
@@ -345,7 +345,7 @@ function StepSimulation({
         </button>
       ) : (
         <div style={{ textAlign: "center", padding: "14px", background: "#E1F5EE", borderRadius: 14, color: "#085041", fontWeight: 700, fontSize: 14 }}>
-          ✅ Υποβλήθηκε! Περιμένουμε τις άλλες ομάδες...
+          ✅ Υποβλήθηκε! Περιμένουμε τις άλλες ομάδες…
         </div>
       )}
     </>
@@ -369,7 +369,7 @@ function StepLeaderboard({ teamCode, onNext }: { teamCode: string; onNext: () =>
   return (
     <>
       <div style={s.h1}>Αποτελέσματα</div>
-      <div style={s.sub}>Τέλος γύρων · Online Shop Χειροποίητων</div>
+      <div style={s.sub}>Τέλος γύρων · Ηλεκτρονικό κατάστημα χειροποίητων</div>
 
       {MOCK_TEAMS.map((team, i) => {
         const barWidth = team.profit > 0 ? Math.round((team.profit / maxProfit) * 100) : 0;
@@ -407,8 +407,8 @@ function StepLeaderboard({ teamCode, onNext }: { teamCode: string; onNext: () =>
       <div style={{ background: "#f4eaff", borderRadius: 14, padding: "14px", marginTop: 16, marginBottom: 8 }}>
         <div style={{ fontSize: 12, fontWeight: 700, color: "#765F8F", marginBottom: 6 }}>Τι έμαθες σήμερα</div>
         <div style={{ fontSize: 12, color: "#270F57", lineHeight: 1.7 }}>
-          📈 Η τιμή επηρεάζει τη ζήτηση — αλλά όχι πάντα γραμμικά<br />
-          💼 Τα κόστη υλικών και αποστολής κόβουν το κέρδος<br />
+          📈 Η τιμή επηρεάζει τη ζήτηση, αλλά όχι πάντα με τον ίδιο τρόπο<br />
+          💼 Το κόστος των υλικών και της αποστολής μειώνει το κέρδος<br />
           📱 Η διαφήμιση σε social media αυξάνει τις πωλήσεις
         </div>
       </div>
@@ -444,7 +444,7 @@ function StepCanvas({ studentName, onDone }: { studentName: string; onDone: () =
         <div style={{ textAlign: "center", padding: "20px 0" }}>
           <div style={{ fontSize: 48, marginBottom: 12 }}>🎉</div>
           <div style={s.h1}>Μπράβο, {studentName}!</div>
-          <div style={s.sub}>Το Lean Canvas σου είναι έτοιμο. Ετοιμάσου να παρουσιάσεις στην τάξη.</div>
+          <div style={s.sub}>Το Lean Canvas σου είναι έτοιμο. Ετοιμάσου να το παρουσιάσεις στην τάξη.</div>
           <div style={{ background: "#f4eaff", borderRadius: 14, padding: "14px", textAlign: "left", marginBottom: 16 }}>
             <div style={{ fontSize: 12, fontWeight: 700, color: "#765F8F", marginBottom: 8 }}>Elevator pitch — 2 λεπτά:</div>
             <div style={{ fontSize: 13, color: "#270F57", lineHeight: 1.7 }}>

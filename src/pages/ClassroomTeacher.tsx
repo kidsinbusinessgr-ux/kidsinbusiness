@@ -30,7 +30,7 @@ interface Team {
 const SCENARIOS: Scenario[] = [
   {
     id: "cafe",
-    title: "Online Shop Χειροποίητων",
+    title: "Ηλεκτρονικό κατάστημα χειροποίητων",
     desc: "Τιμολόγηση, κόστος και ζήτηση. Ιδανικό για πρώτη επαφή με την αγορά.",
     ageRange: "12–15 ετών",
     icon: "🥤",

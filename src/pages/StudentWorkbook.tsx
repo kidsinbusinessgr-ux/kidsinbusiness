@@ -30,7 +30,7 @@ const SECTIONS: Section[] = [
   {
     id: "entrepreneur",
     emoji: "🚀",
-    title: "Ποιος είναι ο Νέος Επιχειρηματίας;",
+    title: "Ποιος είναι ο νέος επιχειρηματίας;",
     subtitle: "Ο νέος επιχειρηματίας είναι ένα παιδί που βρίσκει ωραίες ιδέες και εργάζεται σκληρά για να τις υλοποιήσει.",
     color: "from-violet-400 to-purple-500",
     fields: [
@@ -59,7 +59,7 @@ const SECTIONS: Section[] = [
   {
     id: "skills",
     emoji: "💡",
-    title: "Ποιες Δεξιότητες Χρειάζεσαι;",
+    title: "Ποιες δεξιότητες χρειάζεσαι;",
     subtitle: "Χρειάζεσαι δημιουργικότητα, υπευθυνότητα και καλές επικοινωνιακές δεξιότητες.",
     color: "from-sky-400 to-blue-500",
     fields: [
@@ -136,7 +136,7 @@ const SECTIONS: Section[] = [
   {
     id: "my_business",
     emoji: "🏪",
-    title: "Η Επιχείρησή μου…",
+    title: "Η επιχείρησή μου…",
     subtitle: "Γράψε μια σύντομη περιγραφή που να εξηγεί τι θα προσφέρει η επιχείρησή σου και πώς θα λειτουργεί.",
     color: "from-teal-400 to-emerald-500",
     fields: [
@@ -152,15 +152,15 @@ const SECTIONS: Section[] = [
   {
     id: "customers",
     emoji: "🧑‍🤝‍🧑",
-    title: "Ποιοι είναι οι Πελάτες μου;",
-    subtitle: "Η κατανόηση του ποιος θα αγοράσει το προϊόν ή την υπηρεσία σου βοηθά να διασφαλίσεις ότι προσφέρεις κάτι που θα τους αρέσει.",
+    title: "Ποιοι είναι οι πελάτες μου;",
+    subtitle: "Όταν ξέρεις ποιος θα αγοράσει το προϊόν ή την υπηρεσία σου, μπορείς να προσφέρεις κάτι που θα του αρέσει.",
     color: "from-pink-400 to-rose-500",
     fields: [
       {
         type: "textarea",
         key: "customers_who",
         label: "Ποιος θα αγοράσει το προϊόν ή την υπηρεσία μου;",
-        placeholder: "Π.χ. παιδιά 8-12 χρονών, γονείς, σχολεία…",
+        placeholder: "Π.χ. παιδιά 8–12 χρονών, γονείς, σχολεία…",
         rows: 3,
       },
       {
@@ -189,22 +189,22 @@ const SECTIONS: Section[] = [
   {
     id: "product",
     emoji: "🎨",
-    title: "Σχεδίασε το Προϊόν σου",
+    title: "Σχεδίασε το προϊόν σου",
     subtitle: "Χρησιμοποίησε αυτόν τον χώρο για να περιγράψεις ή να σχεδιάσεις το προϊόν ή την υπηρεσία που επέλεξες.",
     color: "from-violet-400 to-fuchsia-500",
     fields: [
       {
         type: "textarea",
         key: "product_description",
-        label: "Πώς μοιάζει / λειτουργεί το προϊόν μου;",
+        label: "Πώς μοιάζει και πώς λειτουργεί το προϊόν μου;",
         placeholder: "Περίγραψε το πρωτότυπο προϊόν σου εδώ…",
         rows: 6,
       },
       {
         type: "textarea",
         key: "product_idea_board",
-        label: "💡 Idea Board — Εικόνες και ιδέες που με εμπνέουν:",
-        placeholder: "Τι χρώματα, σχέδια, στυλ σε εμπνέουν; Περίγραψε ή λίστα…",
+        label: "💡 Πίνακας έμπνευσης (εικόνες και ιδέες που με εμπνέουν):",
+        placeholder: "Τι χρώματα, σχέδια, στυλ σε εμπνέουν; Περίγραψέ τα ή φτιάξε μια λίστα…",
         rows: 5,
       },
     ],
@@ -212,7 +212,7 @@ const SECTIONS: Section[] = [
   {
     id: "branding",
     emoji: "✨",
-    title: "Σχεδίασε το Brand σου",
+    title: "Σχεδίασε το brand σου",
     subtitle: "Ένα ισχυρό εμπορικό σήμα κάνει το προϊόν σου εύκολα αναγνωρίσιμο.",
     color: "from-yellow-400 to-amber-500",
     fields: [
@@ -225,15 +225,15 @@ const SECTIONS: Section[] = [
       {
         type: "textarea",
         key: "brand_logo",
-        label: "Περιγραφή logo μου (χρώματα, σχέδιο, στυλ):",
+        label: "Περιγραφή του λογοτύπου μου (χρώματα, σχέδιο, στυλ):",
         placeholder: "Π.χ. Ένα πολύχρωμο αστέρι με το όνομα της εταιρείας σε μπλε χρώμα…",
         rows: 4,
       },
       {
         type: "textarea",
         key: "brand_packaging",
-        label: "Πώς θα μοιάζει η συσκευασία / παρουσίαση μου;",
-        placeholder: "Π.χ. ροζ κουτί με χρυσό ribbon, χάρτινη σακούλα με αυτοκόλλητο…",
+        label: "Πώς θα μοιάζει η συσκευασία ή η παρουσίασή μου;",
+        placeholder: "Π.χ. ροζ κουτί με χρυσή κορδέλα, χάρτινη σακούλα με αυτοκόλλητο…",
         rows: 4,
       },
       {
@@ -248,7 +248,7 @@ const SECTIONS: Section[] = [
   {
     id: "competition",
     emoji: "🔍",
-    title: "Υπάρχουν Άλλες Εταιρείες που Κάνουν το Ίδιο;",
+    title: "Υπάρχουν άλλες εταιρείες που κάνουν το ίδιο;",
     subtitle: "Εντόπισε άλλες επιχειρήσεις που πουλούν το ίδιο προϊόν ή υπηρεσία.",
     color: "from-cyan-400 to-sky-500",
     fields: [
@@ -279,14 +279,14 @@ const SECTIONS: Section[] = [
     id: "costs",
     emoji: "💰",
     title: "Κόστος και κέρδος",
-    subtitle: "Κατέγραψε το κόστος παραγωγής του προϊόντος ή της υπηρεσίας σου.",
+    subtitle: "Κατάγραψε το κόστος παραγωγής του προϊόντος ή της υπηρεσίας σου.",
     color: "from-green-400 to-emerald-600",
     fields: [
       {
         type: "textarea",
         key: "costs_materials",
         label: "Τι χρειάζεσαι για να ξεκινήσεις; (Υλικά / Πόροι):",
-        placeholder: "Λίστα: π.χ. Χαρτί 2 €, Μαρκαδόροι 5 €, Συσκευασίες 3 €…",
+        placeholder: "π.χ. χαρτί 2 €, μαρκαδόροι 5 €, συσκευασίες 3 €…",
         rows: 6,
       },
       {
@@ -320,7 +320,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "ads_ideas",
         label: "Πώς θα ενημερώσω το κοινό μου;",
-        placeholder: "Π.χ. Instagram posts, flyers στο σχολείο, word of mouth, TikTok…",
+        placeholder: "Π.χ. αναρτήσεις στο Instagram και στο TikTok, φυλλάδια στο σχολείο, από στόμα σε στόμα…",
         rows: 5,
       },
       {
@@ -333,8 +333,8 @@ const SECTIONS: Section[] = [
       {
         type: "textarea",
         key: "ads_slogan",
-        label: "Το slogan της επιχείρησής μου:",
-        placeholder: "Π.χ. \"Fresh ideas for little entrepreneurs!\"",
+        label: "Το σύνθημα της επιχείρησής μου:",
+        placeholder: "Π.χ. «Φρέσκες ιδέες για μικρούς επιχειρηματίες!»",
         rows: 2,
       },
     ],
@@ -342,7 +342,7 @@ const SECTIONS: Section[] = [
   {
     id: "action_plan",
     emoji: "📋",
-    title: "Το Σχέδιο της Δράσης μου",
+    title: "Το σχέδιο δράσης μου",
     subtitle: "Συνόψισε την επιχειρηματική σου ιδέα σε μια σελίδα.",
     color: "from-indigo-400 to-violet-600",
     fields: [
@@ -382,7 +382,7 @@ const SECTIONS: Section[] = [
       {
         type: "textarea",
         key: "plan_sell_where",
-        label: "Που μπορώ να το πουλήσω;",
+        label: "Πού μπορώ να το πουλήσω;",
         placeholder: "...",
         rows: 2,
       },
@@ -409,14 +409,14 @@ const SECTIONS: Section[] = [
   {
     id: "weekly_plan",
     emoji: "📅",
-    title: "Εβδομαδιαίο Πλάνο",
-    subtitle: "Κατέγραψε τα βήματα που πρέπει να κάνεις κάθε ημέρα για να ξεκινήσεις την εταιρεία σου.",
+    title: "Εβδομαδιαίο πλάνο",
+    subtitle: "Κατάγραψε τα βήματα που πρέπει να κάνεις κάθε ημέρα για να ξεκινήσεις την εταιρεία σου.",
     color: "from-pink-400 to-fuchsia-600",
     fields: [
       {
         type: "week",
         key: "weekly",
-        label: "Εβδομαδιαίο Πλάνο",
+        label: "Εβδομαδιαίο πλάνο",
       },
     ],
   },
@@ -576,10 +576,10 @@ const StudentWorkbook = () => {
           <div className="text-4xl mb-2">👨‍👩‍👧</div>
           <h3 className="font-bold text-lg mb-2">Οδηγίες για τον γονιό</h3>
           <p className="text-sm text-muted-foreground mb-3">
-            Η δημιουργικότητα χρειάζεται χώρο, εμπιστοσύνη και υποστήριξη. Μη διορθώνεις — άκου και κάνε ανοιχτές ερωτήσεις!
+            Η δημιουργικότητα χρειάζεται χώρο, εμπιστοσύνη και υποστήριξη. Μη διορθώνεις. Άκου και κάνε ανοιχτές ερωτήσεις!
           </p>
           <div className="bg-white rounded-xl p-4 text-left text-sm space-y-1">
-            <p className="font-semibold text-violet-700 mb-2">Ερωτήσεις-Κλειδιά:</p>
+            <p className="font-semibold text-violet-700 mb-2">Ερωτήσεις-κλειδιά:</p>
             {[
               "Πώς σκέφτηκες αυτή την ιδέα;",
               "Σε ποιον θα άρεσε; Γιατί;",

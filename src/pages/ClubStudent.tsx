@@ -17,12 +17,12 @@ const ROLES = [
 const LEAN_FIELDS = [
   { key: "problem", label: "Πρόβλημα", emoji: "🔍", hint: "Ποιο πρόβλημα λύνεις;" },
   { key: "solution", label: "Λύση", emoji: "💡", hint: "Ποια είναι η λύση σου;" },
-  { key: "unique_value_prop", label: "Μοναδική Αξία", emoji: "⭐", hint: "Τι σε κάνει μοναδικό;" },
+  { key: "unique_value_prop", label: "Μοναδική αξία", emoji: "⭐", hint: "Τι σε κάνει μοναδικό;" },
   { key: "customer_segments", label: "Πελάτες", emoji: "👥", hint: "Ποιοι είναι οι πελάτες σου;" },
-  { key: "channels", label: "Κανάλια", emoji: "📡", hint: "Πώς θα φτάσεις τους πελάτες;" },
+  { key: "channels", label: "Κανάλια", emoji: "📡", hint: "Πώς θα φτάσεις στους πελάτες;" },
   { key: "revenue_streams", label: "Έσοδα", emoji: "💰", hint: "Πώς θα βγάλεις χρήματα;" },
-  { key: "cost_structure", label: "Κόστος", emoji: "📊", hint: "Ποια είναι τα κόστη;" },
-  { key: "key_metrics", label: "Μετρικές", emoji: "📈", hint: "Πώς θα μετράς επιτυχία;" },
+  { key: "cost_structure", label: "Κόστος", emoji: "📊", hint: "Ποιο είναι το κόστος;" },
+  { key: "key_metrics", label: "Μετρικές", emoji: "📈", hint: "Πώς θα μετράς την επιτυχία;" },
   { key: "unfair_advantage", label: "Πλεονέκτημα", emoji: "🏆", hint: "Τι δεν μπορεί να αντιγράψει κανείς;" },
 ];
 
@@ -141,14 +141,14 @@ const ClubStudent = () => {
           <div><div style={{ color:"#fff", fontWeight:700, fontSize:14 }}>{session.name}</div><div style={{ color:"#c4a8e0", fontSize:12 }}>{session.className}</div></div>
           {session.role && <span style={{ ...s.pill(session.role), marginLeft:8 }}>{ri?.emoji} {ri?.label}</span>}
         </div>
-        <button onClick={logout} style={{ background:"none", border:"none", color:"#c4a8e0", cursor:"pointer", display:"flex", alignItems:"center", gap:6, fontSize:13 }}><LogOut size={15} /> Έξοδος</button>
+        <button onClick={logout} style={{ background:"none", border:"none", color:"#c4a8e0", cursor:"pointer", display:"flex", alignItems:"center", gap:6, fontSize:13 }}><LogOut size={15} /> Αποσύνδεση</button>
       </nav>
       <div style={s.body}>
         {!session.role && !choosingRole && (
           <div style={{ ...s.card, marginBottom:20, background:"#270F57", color:"#fff9e9" }}>
             <div style={{ fontWeight:700, fontSize:16, marginBottom:8 }}>👋 Καλώς ήρθες, {session.name.split(" ")[0]}!</div>
             <div style={{ fontSize:14, marginBottom:16, opacity:0.8 }}>Επίλεξε τον ρόλο σου στην ομάδα:</div>
-            <button onClick={() => setChoosingRole(true)} style={{ ...s.btn, background:"#fff9e9", color:"#270F57" }}>🎯 Επιλογή Ρόλου</button>
+            <button onClick={() => setChoosingRole(true)} style={{ ...s.btn, background:"#fff9e9", color:"#270F57" }}>🎯 Επιλογή ρόλου</button>
           </div>
         )}
         {choosingRole && (
@@ -207,7 +207,7 @@ const ClubStudent = () => {
         </div>}
         {tab === "pitch" && <div style={{ display:"grid", gap:16 }}>
           <div style={s.card}>
-            <div style={s.h}>🎤 Το Pitch μου</div>
+            <div style={s.h}>🎤 Το pitch μου</div>
             <label style={s.lbl}>Γράψε το elevator pitch σου</label>
             <textarea style={{ ...s.inp, minHeight:140, resize:"vertical" as const }} value={pitch.content} onChange={e => setPitch(prev => ({ ...prev, content: e.target.value }))} placeholder="Γεια! Το προϊόν μου είναι…" />
             <button style={s.btn} onClick={savePitch} disabled={savingPitch}>{savingPitch ? <Loader2 size={14} className="animate-spin inline" /> : "💾 Αποθήκευση"}</button>
