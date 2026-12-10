@@ -7,11 +7,11 @@ type Tab = "lessons" | "challenges" | "leancanvas" | "pitch";
 interface StudentSession { id: string; name: string; role: string | null; classId: string; className: string; }
 
 const ROLES = [
-  { key: "sales", label: "Sales", emoji: "💼", desc: "Πωλήσεις & εξεύρεση πελατών" },
-  { key: "marketing", label: "Marketing", emoji: "📣", desc: "Επικοινωνία & προώθηση" },
-  { key: "technical", label: "Technical", emoji: "⚙️", desc: "Τεχνολογία & υλοποίηση" },
-  { key: "finance", label: "Finance", emoji: "💰", desc: "Οικονομικά & κόστος" },
-  { key: "operations", label: "Operations", emoji: "📋", desc: "Οργάνωση & λειτουργία" },
+  { key: "sales", label: "Sales", emoji: "💼", desc: "Πωλήσεις και εξεύρεση πελατών" },
+  { key: "marketing", label: "Marketing", emoji: "📣", desc: "Επικοινωνία και προώθηση" },
+  { key: "technical", label: "Technical", emoji: "⚙️", desc: "Τεχνολογία και υλοποίηση" },
+  { key: "finance", label: "Finance", emoji: "💰", desc: "Οικονομικά και κόστος" },
+  { key: "operations", label: "Operations", emoji: "📋", desc: "Οργάνωση και λειτουργία" },
 ];
 
 const LEAN_FIELDS = [
@@ -175,7 +175,7 @@ const ClubStudent = () => {
             <div style={s.h}>⚡ {activeChallenge.title}</div>
             {activeChallenge.description && <div style={{ fontSize:13, color:"#5a4070", marginBottom:12 }}>{activeChallenge.description}</div>}
             <label style={s.lbl}>Η απάντησή σου</label>
-            <textarea style={{ ...s.inp, minHeight:80, resize:"vertical" as const }} value={submitText} onChange={e => setSubmitText(e.target.value)} placeholder="Γράψε την απάντησή σου..." />
+            <textarea style={{ ...s.inp, minHeight:80, resize:"vertical" as const }} value={submitText} onChange={e => setSubmitText(e.target.value)} placeholder="Γράψε την απάντησή σου…" />
             <label style={s.lbl}>Αρχείο (προαιρετικό)</label>
             <input type="file" onChange={e => setSubmitFile(e.target.files?.[0]||null)} style={{ marginBottom:12 }} />
             <div style={{ display:"flex", gap:10 }}>
@@ -209,7 +209,7 @@ const ClubStudent = () => {
           <div style={s.card}>
             <div style={s.h}>🎤 Το Pitch μου</div>
             <label style={s.lbl}>Γράψε το elevator pitch σου</label>
-            <textarea style={{ ...s.inp, minHeight:140, resize:"vertical" as const }} value={pitch.content} onChange={e => setPitch(prev => ({ ...prev, content: e.target.value }))} placeholder="Γεια! Το προϊόν μου είναι..." />
+            <textarea style={{ ...s.inp, minHeight:140, resize:"vertical" as const }} value={pitch.content} onChange={e => setPitch(prev => ({ ...prev, content: e.target.value }))} placeholder="Γεια! Το προϊόν μου είναι…" />
             <button style={s.btn} onClick={savePitch} disabled={savingPitch}>{savingPitch ? <Loader2 size={14} className="animate-spin inline" /> : "💾 Αποθήκευση"}</button>
           </div>
           <div style={s.card}>

@@ -73,7 +73,7 @@ export default function GameLanding() {
         {[
           { icon: <Rocket className="w-5 h-5" />, label: "Ίδρυσε εταιρεία" },
           { icon: <Users className="w-5 h-5" />, label: "Κάνε pitch" },
-          { icon: <Coins className="w-5 h-5" />, label: "Κέρδισε coins" },
+          { icon: <Coins className="w-5 h-5" />, label: "Κέρδισε νομίσματα" },
           { icon: <GraduationCap className="w-5 h-5" />, label: "Γίνε μέτοχος" },
         ].map((s, i) => (
           <div key={i} className="bg-white/80 rounded-xl p-3 flex flex-col items-center gap-1 text-center shadow-sm border">
@@ -110,7 +110,7 @@ export default function GameLanding() {
               </div>
               {joinError && <p className="text-red-500 text-sm">{joinError}</p>}
               <Button onClick={handleJoin} disabled={joining} className="w-full text-base py-5">
-                {joining ? "Σύνδεση..." : "Μπαίνω στο Παιχνίδι 🚀"}
+                {joining ? "Σύνδεση…" : "Μπαίνω στο Παιχνίδι 🚀"}
               </Button>
             </CardContent>
           </TabsContent>
@@ -132,7 +132,7 @@ export default function GameLanding() {
               </div>
               {createError && <p className="text-red-500 text-sm">{createError}</p>}
               <Button onClick={handleCreate} disabled={creating} variant="outline" className="w-full text-base py-5">
-                {creating ? "Δημιουργία..." : "Δημιουργία Παιχνιδιού 🏫"}
+                {creating ? "Δημιουργία…" : "Δημιουργία Παιχνιδιού 🏫"}
               </Button>
               <p className="text-xs text-muted-foreground text-center">Το PIN είναι: kib2025</p>
             </CardContent>

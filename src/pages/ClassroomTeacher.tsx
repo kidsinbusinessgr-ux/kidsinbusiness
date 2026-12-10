@@ -388,7 +388,7 @@ function StepLive({ onFinish }: { onFinish: () => void }) {
                 <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 4 }}>
                   <span style={{ fontSize: 13, fontWeight: 700, color: "#270F57" }}>{team.name}</span>
                   <span style={{ fontSize: 11, color: team.submitted ? "#085041" : "#765F8F", fontWeight: 600 }}>
-                    {team.submitted ? "✓ Υπέβαλε" : `Γύρος ${team.round}...`}
+                    {team.submitted ? "✓ Υπέβαλε" : `Γύρος ${team.round}…`}
                   </span>
                 </div>
                 <div style={{ height: 8, background: "#f0e8f5", borderRadius: 4, overflow: "hidden" }}>

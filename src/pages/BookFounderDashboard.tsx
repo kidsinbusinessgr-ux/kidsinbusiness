@@ -145,7 +145,7 @@ export default function BookFounderDashboard() {
 
       <div className="max-w-6xl mx-auto px-4 py-6 space-y-6">
         {loading ? (
-          <div className="text-center py-20 text-gray-400">Φόρτωση...</div>
+          <div className="text-center py-20 text-gray-400">Φόρτωση…</div>
         ) : error ? (
           <div className="bg-red-50 border border-red-200 rounded-xl p-4 text-red-600 text-sm">{error}</div>
         ) : (

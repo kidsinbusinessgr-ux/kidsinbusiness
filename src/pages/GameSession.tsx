@@ -116,13 +116,13 @@ export default function GameSession() {
   // ── Teacher: enter sales ──────────────────────────────────────────────
   const handleEnterSales = async () => {
     if (!session) return;
-    setSalesMsg("⏳ Υπολογισμός...");
+    setSalesMsg("⏳ Υπολογισμός…");
     try {
       for (const company of allCompanies) {
         const units = parseInt(salesInput[company.id] || "0");
         await enterSalesAndCalculate(company, units);
       }
-      setSalesMsg("✅ Πωλήσεις καταχωρήθηκαν & μερίσματα μοιράστηκαν!");
+      setSalesMsg("✅ Πωλήσεις καταχωρήθηκαν και μερίσματα μοιράστηκαν!");
       await loadData();
     } catch (e: any) { setSalesMsg("❌ " + e.message); }
   };
@@ -142,7 +142,7 @@ export default function GameSession() {
     <div className="min-h-screen flex items-center justify-center">
       <div className="text-center space-y-2">
         <div className="text-4xl animate-spin">🏦</div>
-        <p className="text-muted-foreground">Φόρτωση παιχνιδιού...</p>
+        <p className="text-muted-foreground">Φόρτωση παιχνιδιού…</p>
       </div>
     </div>
   );
@@ -332,7 +332,7 @@ export default function GameSession() {
           <TabsContent value="leaderboard">
             <div className="space-y-3">
               <h2 className="font-bold text-lg">🏆 Leaderboard</h2>
-              <p className="text-xs text-muted-foreground">Ταξινόμηση βάσει συνολικών coins (μετρητά + επενδύσεις).</p>
+              <p className="text-xs text-muted-foreground">Σειρά με βάση τα συνολικά νομίσματα (μετρητά και επενδύσεις).</p>
               {players.sort((a, b) => b.coins - a.coins).map((p, i) => {
                 const company = allCompanies.find(c => c.player_id === p.id);
                 return (
@@ -413,7 +413,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
             </div>
             <div>
               <Label>Τι προσφέρει η εταιρεία σου;</Label>
-              <Textarea disabled={locked} value={form.description || ""} onChange={e => setForm((f: any) => ({ ...f, description: e.target.value }))} placeholder="Περίγραψε σε 1-2 προτάσεις..." className="mt-1 min-h-[70px]" />
+              <Textarea disabled={locked} value={form.description || ""} onChange={e => setForm((f: any) => ({ ...f, description: e.target.value }))} placeholder="Περίγραψε σε 1-2 προτάσεις…" className="mt-1 min-h-[70px]" />
             </div>
             <div className="grid grid-cols-2 gap-3">
               <div>
@@ -421,7 +421,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
                 <Input disabled={locked} value={form.product_name || ""} onChange={e => setForm((f: any) => ({ ...f, product_name: e.target.value }))} placeholder="π.χ. Eco Bag" className="mt-1" />
               </div>
               <div>
-                <Label>Τιμή (coins)</Label>
+                <Label>Τιμή (νομίσματα)</Label>
                 <Input disabled={locked} type="number" min={1} value={form.product_price} onChange={e => setForm((f: any) => ({ ...f, product_price: +e.target.value }))} className="mt-1" />
               </div>
             </div>
@@ -433,11 +433,11 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
           <CardContent className="pt-4 space-y-3">
             <div>
               <Label>🎤 Pitch (60 δευτερόλεπτα — τι θα πεις;)</Label>
-              <Textarea disabled={locked} value={form.pitch_text || ""} onChange={e => setForm((f: any) => ({ ...f, pitch_text: e.target.value }))} placeholder="Γεια! Η εταιρεία μου λέγεται... Λύνουμε το πρόβλημα..." className="mt-1 min-h-[80px]" />
+              <Textarea disabled={locked} value={form.pitch_text || ""} onChange={e => setForm((f: any) => ({ ...f, pitch_text: e.target.value }))} placeholder="Γεια! Η εταιρεία μου λέγεται… Λύνουμε το πρόβλημα…" className="mt-1 min-h-[80px]" />
             </div>
             <div>
               <Label>📢 Διαφήμιση (σύντομο slogan / post)</Label>
-              <Textarea disabled={locked} value={form.ad_text || ""} onChange={e => setForm((f: any) => ({ ...f, ad_text: e.target.value }))} placeholder="Το καλύτερο προϊόν για..." className="mt-1 min-h-[60px]" />
+              <Textarea disabled={locked} value={form.ad_text || ""} onChange={e => setForm((f: any) => ({ ...f, ad_text: e.target.value }))} placeholder="Το καλύτερο προϊόν για…" className="mt-1 min-h-[60px]" />
             </div>
           </CardContent>
         </Card>
@@ -469,7 +469,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
             <p className="text-sm font-semibold text-muted-foreground">📊 ΜΕΡΙΔΙΑ (εσύ κρατάς πάντα 5/10)</p>
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <Label>Τιμή μεριδίου (coins)</Label>
+                <Label>Τιμή μεριδίου (νομίσματα)</Label>
                 <Input disabled={locked} type="number" min={10} value={form.share_price}
                   onChange={e => setForm((f: any) => ({ ...f, share_price: +e.target.value }))} className="mt-1" />
               </div>
@@ -489,7 +489,7 @@ function CompanyForm({ form, setForm, onSave, saving, saveMsg, round, myCompany 
       {!locked && (
         <div>
           <Button onClick={onSave} disabled={saving} className="w-full py-5 text-base">
-            {saving ? "Αποθήκευση..." : "💾 Αποθήκευσε Εταιρεία"}
+            {saving ? "Αποθήκευση…" : "💾 Αποθήκευσε Εταιρεία"}
           </Button>
           {saveMsg && <p className="text-center text-sm mt-2">{saveMsg}</p>}
         </div>
@@ -648,7 +648,7 @@ function TeacherRoundPanel({ session, allCompanies, players, salesInput, setSale
               )}
             </div>
           ))}
-          {allCompanies.length === 0 && <p className="text-sm text-muted-foreground text-center py-4">Αναμονή για εγγραφή εταιρειών...</p>}
+          {allCompanies.length === 0 && <p className="text-sm text-muted-foreground text-center py-4">Αναμονή για εγγραφή εταιρειών…</p>}
         </div>
       </div>
     </div>

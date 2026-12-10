@@ -142,8 +142,8 @@ export const PROGRAMS: Program[] = [
             warmupEl: "Πες τη λέξη «γεια» με 3 διαφορετικούς τρόπους: χαρούμενα, θυμωμένα, μυστηριωδώς.",
             warmupEn: "Say 'hello' in 3 different ways: happily, angrily, mysteriously.",
             activitiesEl: [
-              "🃏 Κάρτα 11: Πες 'Μου αρέσει η σοκολάτα!' με 3 τρόπους: χαρούμενα, λυπημένα, ενθουσιασμένα.",
-              "🃏 Κάρτα 12: Πες 'Σήμερα είναι Σάββατο!' σαν να είναι η καλύτερη ημέρα της ζωής σου.",
+              "🃏 Κάρτα 11: Πες «Μου αρέσει η σοκολάτα!» με 3 τρόπους: χαρούμενα, λυπημένα, ενθουσιασμένα.",
+              "🃏 Κάρτα 12: Πες «Σήμερα είναι Σάββατο!» σαν να είναι η καλύτερη ημέρα της ζωής σου.",
               "🃏 Κάρτα 19: Πες μια πρόταση πολύ αργά και μετά πολύ γρήγορα — ποια ακούγεται καλύτερα;"
             ],
             activitiesEn: [
@@ -151,7 +151,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 12: Say 'Today is Saturday!' as if it's the best day of your life.",
               "🃏 Card 19: Say a sentence very slowly then very fast — which sounds better?"
             ],
-            tipEl: "💡 Παίξτε το ίδιο παιχνίδι στο αυτοκίνητο ή στο τραπέζι. Η εξάσκηση σε καθημερινές στιγμές μετράει περισσότερο από ένα επίσημο 'μάθημα'.",
+            tipEl: "💡 Παίξτε το ίδιο παιχνίδι στο αυτοκίνητο ή στο τραπέζι. Η εξάσκηση σε καθημερινές στιγμές μετράει περισσότερο από ένα επίσημο «μάθημα».",
             tipEn: "💡 Play the same game in the car or at dinner. Practising in everyday moments counts more than a formal 'lesson'.",
             reflectionEl: "Ποια φωνή σου άρεσε να χρησιμοποιείς περισσότερο; Γιατί;",
             reflectionEn: "Which voice did you enjoy using most? Why?"
@@ -167,7 +167,7 @@ export const PROGRAMS: Program[] = [
             warmupEn: "Deep breath: inhale 4 seconds → hold 4 → exhale 4. Repeat 3 times.",
             activitiesEl: [
               "🃏 Κάρτα 13: Μίλα για 30 δευτερόλεπτα με υπερβολικό ενθουσιασμό — μη σταματάς!",
-              "🃏 Κάρτα 9: Μίλα για 1 λεπτό χωρίς να χρησιμοποιήσεις τη λέξη 'και'.",
+              "🃏 Κάρτα 9: Μίλα για 1 λεπτό χωρίς να χρησιμοποιήσεις τη λέξη «και».",
               "🃏 Κάρτα 15: Μίλα για 10 δευτερόλεπτα σαν να είσαι πολύ κουρασμένος/η."
             ],
             activitiesEn: [
@@ -187,12 +187,12 @@ export const PROGRAMS: Program[] = [
             durationMin: 15,
             objectiveEl: "Να συνδυάσεις τόνο, ρυθμό και αναπνοή σε πραγματική ομιλία.",
             objectiveEn: "Combine tone, rhythm and breathing in real speech.",
-            warmupEl: "Επανέλαβε γρήγορα: 'Πέτρος πήρε πέτρα, πέτρα πήρε ο Πέτρος'. Πόσες φορές το λες χωρίς λάθος;",
+            warmupEl: "Επανέλαβε γρήγορα: «Πέτρος πήρε πέτρα, πέτρα πήρε ο Πέτρος». Πόσες φορές το λες χωρίς λάθος;",
             warmupEn: "Say quickly: 'She sells seashells by the seashore'. How many times without mistakes?",
             activitiesEl: [
               "🃏 Κάρτα 14: Πες κάτι ψιθυρίζοντας — κάνε τους άλλους να σε ακούσουν χωρίς να σηκώσεις τη φωνή σου.",
               "🃏 Κάρτα 16: Διάβασε μια φράση σαν να είσαι θυμωμένος/η.",
-              "🃏 Κάρτα 49: Μίλα για κάτι που αγαπάς χωρίς να χρησιμοποιήσεις τις λέξεις 'μου αρέσει'."
+              "🃏 Κάρτα 49: Μίλα για κάτι που αγαπάς χωρίς να χρησιμοποιήσεις τις λέξεις «μου αρέσει»."
             ],
             activitiesEn: [
               "🃏 Card 14: Say something whispering — make others hear you without raising your voice.",
@@ -221,7 +221,7 @@ export const PROGRAMS: Program[] = [
             durationMin: 15,
             objectiveEl: "Να καταλάβεις πώς η στάση σώματος επικοινωνεί αυτοπεποίθηση πριν πεις μια λέξη.",
             objectiveEn: "Understand how posture communicates confidence before you say a word.",
-            warmupEl: "Στάση 'υπερήρωα': πόδια ανοιχτά, χέρια στη μέση, κεφάλι ψηλά — κράτα για 10 δευτερόλεπτα. Πώς νιώθεις;",
+            warmupEl: "Στάση «υπερήρωα»: πόδια ανοιχτά, χέρια στη μέση, κεφάλι ψηλά — κράτα για 10 δευτερόλεπτα. Πώς νιώθεις;",
             warmupEn: "Superhero pose: feet wide, hands on hips, head high — hold for 10 seconds. How do you feel?",
             activitiesEl: [
               "🃏 Κάρτα 22: Στάσου όρθιος/α και δείξε αυτοπεποίθηση χωρίς να μιλάς καθόλου.",
@@ -233,7 +233,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 25: Copy the movements and body language of someone next to you.",
               "🃏 Discussion: Which posture shows confidence and which shows anxiety? Demonstrate both."
             ],
-            tipEl: "💡 Μην λες 'μην κοιτάς κάτω' σαν διόρθωση. Πες τι κάνει σωστά όταν συμβαίνει, ώστε να το επαναλάβει από μόνο του.",
+            tipEl: "💡 Μην λες «μην κοιτάς κάτω» σαν διόρθωση. Πες τι κάνει σωστά όταν συμβαίνει, ώστε να το επαναλάβει από μόνο του.",
             tipEn: "💡 Don't say 'don't look down' as a correction. Say what they're doing right when it happens, so they repeat it on their own.",
             reflectionEl: "Τι πρόσεξες στο σώμα σου όσο μιλούσες;",
             reflectionEn: "What did you notice about your body while you were speaking?"
@@ -257,7 +257,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 23: Play mime — make others guess what you're saying.",
               "🃏 Mirror game: one person shows a pose/expression, the other copies — then swap."
             ],
-            tipEl: "💡 Η επαφή με τα μάτια δεν είναι 'κοίταγμα' — είναι σύνδεση. Εναλλαγή βλέμματος κάθε 3-4 δευτερόλεπτα κάνει τον ομιλητή να φαίνεται φυσικός.",
+            tipEl: "💡 Η επαφή με τα μάτια δεν είναι «κοίταγμα» — είναι σύνδεση. Εναλλαγή βλέμματος κάθε 3-4 δευτερόλεπτα κάνει τον ομιλητή να φαίνεται φυσικός.",
             tipEn: "💡 Eye contact isn't 'staring' — it's connecting. Shifting your gaze every 3-4 seconds makes a speaker look natural.",
             reflectionEl: "Πότε ήταν πιο εύκολο να κοιτάς στα μάτια; Τι σε βοήθησε;",
             reflectionEn: "When was it easiest to make eye contact? What helped you?"
@@ -269,7 +269,7 @@ export const PROGRAMS: Program[] = [
             durationMin: 15,
             objectiveEl: "Να χρησιμοποιείς τα χέρια σου για να ενισχύεις αυτά που λες.",
             objectiveEn: "Use your hands to reinforce what you're saying.",
-            warmupEl: "Πες 'μεγάλο', 'μικρό', 'δεξιά', 'αριστερά' μόνο με τα χέρια σου — χωρίς λόγια!",
+            warmupEl: "Πες «μεγάλο», «μικρό», «δεξιά», «αριστερά» μόνο με τα χέρια σου — χωρίς λόγια!",
             warmupEn: "Say 'big', 'small', 'right', 'left' only with your hands — no words!",
             activitiesEl: [
               "🃏 Κάρτα 20: Χρησιμοποίησε τα χέρια σου για να δώσεις έμφαση σε αυτά που λες.",
@@ -297,7 +297,7 @@ export const PROGRAMS: Program[] = [
             warmupEn: "Look at yourself in the mirror and smile for 10 seconds. How do you feel?",
             activitiesEl: [
               "🃏 Κάρτα 18: Παρουσίασε το αγαπημένο σου φαγητό σαν να ήταν το πιο νόστιμο γεύμα του κόσμου!",
-              "🃏 Κάρτα 29: Προσπάθησε να πεις 'είμαι θυμωμένος/η' χωρίς να μιλάς — μόνο με το σώμα σου.",
+              "🃏 Κάρτα 29: Προσπάθησε να πεις «είμαι θυμωμένος/η» χωρίς να μιλάς — μόνο με το σώμα σου.",
               "🃏 Κάρτα 30: Παρουσίασε κάτι σαν να είσαι ενθουσιασμένος/η, αλλά κράτα το πρόσωπό σου σοβαρό."
             ],
             activitiesEn: [
@@ -331,7 +331,7 @@ export const PROGRAMS: Program[] = [
             warmupEn: "Tell a fantasy story together, alternating one sentence each. Where did you end up?",
             activitiesEl: [
               "🃏 Κάρτα 5: Αφηγήσου μια ιστορία για μια διασκεδαστική ημέρα σου — ξεκίνα με κάτι εντυπωσιακό!",
-              "🃏 Κάρτα 31: Αφηγήσου ιστορία που ξεκινά: 'Μια φορά κι έναν καιρό, βρήκα έναν μαγικό χάρτη...'",
+              "🃏 Κάρτα 31: Αφηγήσου ιστορία που ξεκινά: «Μια φορά κι έναν καιρό, βρήκα έναν μαγικό χάρτη…»",
               "🃏 Κάρτα 32: Αν ήσουν σούπερ ήρωας, ποιο θα ήταν το όνομά σου και ποιες οι δυνάμεις σου;"
             ],
             activitiesEn: [
@@ -339,7 +339,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 31: Tell a story that starts: 'Once upon a time, I found a magic map...'",
               "🃏 Card 32: If you were a superhero, what would your name be and what powers would you have?"
             ],
-            tipEl: "💡 Η αρχή είναι η πιο σημαντική στιγμή — πρέπει να 'πιάσεις' το κοινό στα πρώτα 10 δευτερόλεπτα. Μια ερώτηση, μια αστεία παρατήρηση ή ένα εκπληκτικό γεγονός κάνουν θαύματα.",
+            tipEl: "💡 Η αρχή είναι η πιο σημαντική στιγμή — πρέπει να «πιάσεις» το κοινό στα πρώτα 10 δευτερόλεπτα. Μια ερώτηση, μια αστεία παρατήρηση ή ένα εκπληκτικό γεγονός κάνουν θαύματα.",
             tipEn: "💡 The opening is the most important moment — you need to 'hook' the audience in the first 10 seconds. A question, funny observation or surprising fact works wonders.",
             reflectionEl: "Ποιο άνοιγμα σου φάνηκε πιο ελκυστικό; Γιατί;",
             reflectionEn: "Which opening felt most engaging? Why?"
@@ -363,7 +363,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 34: Tell a funny story from your life — with beginning, middle, end.",
               "🃏 Card 35: Describe your favourite fairy tale/book in your own words."
             ],
-            tipEl: "💡 Αν κολλήσει, ρώτα 'και μετά τι έγινε;' αντί να δώσεις την απάντηση. Ιστορίες από πραγματικά περιστατικά (σχολείο, φίλοι) βοηθούν περισσότερο.",
+            tipEl: "💡 Αν κολλήσει, ρώτα «και μετά τι έγινε;» αντί να δώσεις την απάντηση. Ιστορίες από πραγματικά περιστατικά (σχολείο, φίλοι) βοηθούν περισσότερο.",
             tipEn: "💡 If they get stuck, ask 'and then what happened?' instead of giving the answer. Stories from real events (school, friends) help more.",
             reflectionEl: "Ποιο κομμάτι της ιστορίας σου ήταν το πιο σημαντικό για σένα;",
             reflectionEn: "Which part of your story was most important to you?"
@@ -387,7 +387,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 37: If you could change one thing in the world, what would it be?",
               "🃏 Card 39: Tell a story with a problem and a solution — end strongly!"
             ],
-            tipEl: "💡 Το τέλος πρέπει να αφήνει κάτι στο κοινό: ένα συναίσθημα, μια σκέψη, ή μια αξέχαστη εικόνα. Ποτέ μην τελειώνεις με 'εντάξει, τελείωσα'!",
+            tipEl: "💡 Το τέλος πρέπει να αφήνει κάτι στο κοινό: ένα συναίσθημα, μια σκέψη, ή μια αξέχαστη εικόνα. Ποτέ μην τελειώνεις με «εντάξει, τελείωσα»!",
             tipEn: "💡 The ending must leave something with the audience: a feeling, a thought, or an unforgettable image. Never end with 'OK, I'm done'!",
             reflectionEl: "Πώς θα ήθελες το κοινό να νιώθει στο τέλος της ομιλίας σου;",
             reflectionEn: "How do you want the audience to feel at the end of your speech?"
@@ -402,7 +402,7 @@ export const PROGRAMS: Program[] = [
             warmupEl: "Δώσε στον εαυτό σου 2 λεπτά για προετοιμασία πριν μιλήσεις. Η προετοιμασία μειώνει το άγχος!",
             warmupEn: "Give yourself 2 minutes to prepare before speaking. Preparation reduces anxiety!",
             activitiesEl: [
-              "🃏 Κάρτα 38: Διάλεξε ένα ζώο και πες μια ιστορία με τη δική του 'ματιά'.",
+              "🃏 Κάρτα 38: Διάλεξε ένα ζώο και πες μια ιστορία με τη δική του «ματιά».",
               "🃏 Κάρτα 48: Ετοίμασε παρουσίαση 30 δευτερολέπτων για ένα φανταστικό προϊόν.",
               "🃏 Κάρτα 8: Φτιάξε μια πρόταση χρησιμοποιώντας 3 τυχαίες λέξεις που θα σου δοθούν!"
             ],
@@ -457,10 +457,10 @@ export const PROGRAMS: Program[] = [
             durationMin: 15,
             objectiveEl: "Να συνδυάσεις φωνή, σώμα και ιστορία σε μία ολοκληρωμένη παρουσίαση.",
             objectiveEn: "Combine voice, body and story in one complete presentation.",
-            warmupEl: "Επανέλαβε τη στάση 'υπερήρωα' (Κεφ. 2) και 3 αναπνοές (Κεφ. 1). Είσαι έτοιμος/η!",
+            warmupEl: "Επανέλαβε τη στάση «υπερήρωα» (Κεφ. 2) και 3 αναπνοές (Κεφ. 1). Είσαι έτοιμος/η!",
             warmupEn: "Repeat the 'superhero' pose (Ch. 2) and 3 deep breaths (Ch. 1). You're ready!",
             activitiesEl: [
-              "🃏 Κάρτα 44: Μίλα για 1 λεπτό χωρίς να χρησιμοποιήσεις τις λέξεις 'ναι' ή 'όχι'.",
+              "🃏 Κάρτα 44: Μίλα για 1 λεπτό χωρίς να χρησιμοποιήσεις τις λέξεις «ναι» ή «όχι».",
               "🃏 Κάρτα 45: Περίγραψε το αγαπημένο σου βιβλίο/ταινία σαν να το διαφημίζεις!",
               "🃏 Κάρτα 47: Φαντάσου ότι πρέπει να πείσεις τους γονείς σου να σου αγοράσουν κάτι — πώς;"
             ],
@@ -469,7 +469,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 45: Describe your favourite book/film as if you're advertising it!",
               "🃏 Card 47: Imagine you have to convince your parents to buy you something — how?"
             ],
-            tipEl: "💡 Αν θέλει να ξαναδοκιμάσει, άφησέ το. Η επανάληψη με ευχαρίστηση χτίζει άνεση πολύ πιο γρήγορα από μία 'τέλεια' προσπάθεια.",
+            tipEl: "💡 Αν θέλει να ξαναδοκιμάσει, άφησέ το. Η επανάληψη με ευχαρίστηση χτίζει άνεση πολύ πιο γρήγορα από μία «τέλεια» προσπάθεια.",
             tipEn: "💡 If they want to try again, let them. Repetition with pleasure builds confidence much faster than one 'perfect' attempt.",
             reflectionEl: "Ποια δεξιότητα (φωνή, σώμα, ιστορία) ένιωσες πιο δυνατή σήμερα;",
             reflectionEn: "Which skill (voice, body, story) felt strongest today?"
@@ -481,7 +481,7 @@ export const PROGRAMS: Program[] = [
             durationMin: 15,
             objectiveEl: "Να κάνεις την πρώτη σου πλήρη παρουσίαση μπροστά σε πραγματικό κοινό.",
             objectiveEn: "Do your first full presentation in front of a real audience.",
-            warmupEl: "Μάζεψε 'κοινό' 2-3 ατόμων (οικογένεια, φίλους ή ακόμη και λούτρινα ζωάκια!). Χειροκρότα τον εαυτό σου πριν ξεκινήσεις!",
+            warmupEl: "Μάζεψε «κοινό» 2-3 ατόμων (οικογένεια, φίλους ή ακόμη και λούτρινα ζωάκια!). Χειροκρότα τον εαυτό σου πριν ξεκινήσεις!",
             warmupEn: "Gather an 'audience' of 2-3 (family, friends or stuffed animals!). Clap for yourself before you start!",
             activitiesEl: [
               "🃏 Κάρτα 46: Αν ήσουν ο δήμαρχος της πόλης σου, ποιο το πρώτο πράγμα που θα άλλαζες;",
@@ -493,14 +493,14 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 50: Present yourself as a candidate to lead a team!",
               "🎤 Final challenge: 1-minute presentation about anything you love. Speak to your audience!"
             ],
-            tipEl: "💡 Χειροκρότημα στο τέλος, ό,τι και αν έγινε. Το μήνυμα: 'άξιζε που προσπάθησες', όχι 'ήταν τέλειο'.",
+            tipEl: "💡 Χειροκρότημα στο τέλος, ό,τι και αν έγινε. Το μήνυμα: «άξιζε που προσπάθησες», όχι «ήταν τέλειο».",
             tipEn: "💡 Applause at the end, regardless of the outcome. The message: 'it was worth trying', not 'it was perfect'.",
             reflectionEl: "Στάθηκες μπροστά σε όλους και μίλησες — αυτό είναι θάρρος! Πώς ένιωσες;",
             reflectionEn: "You stood in front of everyone and spoke — that's courage! How did you feel?"
           },
           {
             id: 4,
-            titleEl: "Ανατροφοδότηση & βελτίωση",
+            titleEl: "Ανατροφοδότηση και βελτίωση",
             titleEn: "Feedback & improvement",
             durationMin: 15,
             objectiveEl: "Να δεις την πρόοδό σου και να γιορτάσεις αυτά που κατάφερες.",
@@ -509,7 +509,7 @@ export const PROGRAMS: Program[] = [
             warmupEn: "Remember one moment from each chapter that you liked. Share it with others!",
             activitiesEl: [
               "⭐ Διάλεξε την αγαπημένη σου κάρτα από όλο το πρόγραμμα και κάνε την ξανά — πόσο διαφορετικά νιώθεις τώρα;",
-              "🎤 Τελική παρουσίαση: Ετοίμασε μια 'τελική παρουσίαση' 1-2 λεπτών για την οικογένεια.",
+              "🎤 Τελική παρουσίαση: Ετοίμασε μια «τελική παρουσίαση» 1-2 λεπτών για την οικογένεια.",
               "🏆 Γιόρτασε: Δώσε έναν έπαινο στον εαυτό σου για κάθε πράγμα που βελτιώθηκες!"
             ],
             activitiesEn: [
@@ -561,7 +561,7 @@ export const PROGRAMS: Program[] = [
       },
       {
         id: 2,
-        titleEl: "Έσοδα, Έξοδα & Αποταμίευση",
+        titleEl: "Έσοδα, έξοδα και αποταμίευση",
         titleEn: "Income, Expenses & Saving",
         descriptionEl: "Πώς λειτουργεί ο προϋπολογισμός και γιατί η αποταμίευση μετράει",
         descriptionEn: "How budgeting works and why saving matters",

@@ -71,7 +71,7 @@ const BundlePage = () => {
         <div style={{ display: "flex", flexWrap: "wrap", gap: 16, justifyContent: "center", maxWidth: 600, margin: "0 auto" }}>
           {[
             { icon: "📚", title: "Φυσικό Βιβλίο", desc: "Μικροί Επενδυτές, Μεγάλο Μέλλον — το βιβλίο στα χέρια σου" },
-            { icon: "💻", title: "Ψηφιακή Πλατφόρμα", desc: "16 κεφάλαια, κουίζ, παιχνίδι αγοράς & πίνακας γονιού" },
+            { icon: "💻", title: "Ψηφιακή Πλατφόρμα", desc: "16 κεφάλαια, κουίζ, παιχνίδι αγοράς και πίνακας γονιού" },
             { icon: "🚚", title: "Αποστολή στην Ελλάδα", desc: "Παράδοση σε όλη την Ελλάδα" },
           ].map(f => (
             <div key={f.title} style={{ backgroundColor: "#fff", borderRadius: 14, padding: "22px 20px", maxWidth: 180, width: "100%", border: "1px solid rgba(90,64,112,0.15)", boxShadow: "0 4px 16px rgba(39,15,87,0.07)" }}>

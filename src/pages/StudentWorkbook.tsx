@@ -38,7 +38,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "entrepreneur_goal",
         label: "Ο στόχος μου είναι:",
-        placeholder: "Γράψε τον στόχο σου...",
+        placeholder: "Γράψε τον στόχο σου…",
         rows: 4,
       },
       {
@@ -51,7 +51,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "entrepreneur_notes",
         label: "Σημειώσεις:",
-        placeholder: "Γράψε εδώ τις σκέψεις σου...",
+        placeholder: "Γράψε εδώ τις σκέψεις σου…",
         rows: 5,
       },
     ],
@@ -86,42 +86,42 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "brainstorm_idea1",
         label: "💜 Ιδέα 1",
-        placeholder: "Γράψε την πρώτη σου ιδέα...",
+        placeholder: "Γράψε την πρώτη σου ιδέα…",
         rows: 3,
       },
       {
         type: "textarea",
         key: "brainstorm_idea2",
         label: "💛 Ιδέα 2",
-        placeholder: "Γράψε τη δεύτερη ιδέα σου...",
+        placeholder: "Γράψε τη δεύτερη ιδέα σου…",
         rows: 3,
       },
       {
         type: "textarea",
         key: "brainstorm_idea3",
         label: "🩷 Ιδέα 3",
-        placeholder: "Γράψε την τρίτη ιδέα σου...",
+        placeholder: "Γράψε την τρίτη ιδέα σου…",
         rows: 3,
       },
       {
         type: "textarea",
         key: "brainstorm_idea4",
         label: "🩵 Ιδέα 4",
-        placeholder: "Γράψε την τέταρτη ιδέα σου...",
+        placeholder: "Γράψε την τέταρτη ιδέα σου…",
         rows: 3,
       },
       {
         type: "textarea",
         key: "brainstorm_idea5",
         label: "🟢 Ιδέα 5",
-        placeholder: "Γράψε μια ακόμη ιδέα...",
+        placeholder: "Γράψε μια ακόμη ιδέα…",
         rows: 3,
       },
       {
         type: "textarea",
         key: "brainstorm_idea6",
         label: "🟡 Ιδέα 6",
-        placeholder: "Και άλλη μία...",
+        placeholder: "Και άλλη μία…",
         rows: 3,
       },
       {
@@ -136,7 +136,7 @@ const SECTIONS: Section[] = [
   {
     id: "my_business",
     emoji: "🏪",
-    title: "Η Επιχείρησή μου...",
+    title: "Η Επιχείρησή μου…",
     subtitle: "Γράψε μια σύντομη περιγραφή που να εξηγεί τι θα προσφέρει η επιχείρησή σου και πώς θα λειτουργεί.",
     color: "from-teal-400 to-emerald-500",
     fields: [
@@ -144,7 +144,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "business_description",
         label: "Τι θα κάνει η επιχείρησή μου;",
-        placeholder: "Περίγραψε εδώ την επιχείρησή σου...",
+        placeholder: "Περίγραψε εδώ την επιχείρησή σου…",
         rows: 8,
       },
     ],
@@ -160,14 +160,14 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "customers_who",
         label: "Ποιος θα αγοράσει το προϊόν ή την υπηρεσία μου;",
-        placeholder: "Π.χ. παιδιά 8-12 χρονών, γονείς, σχολεία...",
+        placeholder: "Π.χ. παιδιά 8-12 χρονών, γονείς, σχολεία…",
         rows: 3,
       },
       {
         type: "textarea",
         key: "customers_connect",
         label: "Πώς μπορώ να συνδεθώ με τους πελάτες μου;",
-        placeholder: "Instagram, σχολείο, γειτονιά, διαδίκτυο...",
+        placeholder: "Instagram, σχολείο, γειτονιά, διαδίκτυο…",
         rows: 3,
       },
       {
@@ -197,14 +197,14 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "product_description",
         label: "Πώς μοιάζει / λειτουργεί το προϊόν μου;",
-        placeholder: "Περίγραψε το πρωτότυπο προϊόν σου εδώ...",
+        placeholder: "Περίγραψε το πρωτότυπο προϊόν σου εδώ…",
         rows: 6,
       },
       {
         type: "textarea",
         key: "product_idea_board",
-        label: "💡 Idea Board — Εικόνες & ιδέες που με εμπνέουν:",
-        placeholder: "Τι χρώματα, σχέδια, στυλ σε εμπνέουν; Περίγραψε ή λίστα...",
+        label: "💡 Idea Board — Εικόνες και ιδέες που με εμπνέουν:",
+        placeholder: "Τι χρώματα, σχέδια, στυλ σε εμπνέουν; Περίγραψε ή λίστα…",
         rows: 5,
       },
     ],
@@ -220,27 +220,27 @@ const SECTIONS: Section[] = [
         type: "text",
         key: "brand_name",
         label: "Το όνομα της εταιρείας μου είναι:",
-        placeholder: "Π.χ. EcoSnack Junior, PetPals, ArtKids...",
+        placeholder: "Π.χ. EcoSnack Junior, PetPals, ArtKids…",
       },
       {
         type: "textarea",
         key: "brand_logo",
         label: "Περιγραφή logo μου (χρώματα, σχέδιο, στυλ):",
-        placeholder: "Π.χ. Ένα πολύχρωμο αστέρι με το όνομα της εταιρείας σε μπλε χρώμα...",
+        placeholder: "Π.χ. Ένα πολύχρωμο αστέρι με το όνομα της εταιρείας σε μπλε χρώμα…",
         rows: 4,
       },
       {
         type: "textarea",
         key: "brand_packaging",
         label: "Πώς θα μοιάζει η συσκευασία / παρουσίαση μου;",
-        placeholder: "Π.χ. ροζ κουτί με χρυσό ribbon, χάρτινη σακούλα με αυτοκόλλητο...",
+        placeholder: "Π.χ. ροζ κουτί με χρυσό ribbon, χάρτινη σακούλα με αυτοκόλλητο…",
         rows: 4,
       },
       {
         type: "textarea",
         key: "brand_colors",
         label: "Τα χρώματα του brand μου:",
-        placeholder: "Π.χ. μωβ, λευκό, χρυσό...",
+        placeholder: "Π.χ. μωβ, λευκό, χρυσό…",
         rows: 2,
       },
     ],
@@ -256,7 +256,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "competition_who",
         label: "Ποιοι είναι οι ανταγωνιστές μου;",
-        placeholder: "Γράψε εδώ εταιρείες ή άτομα που κάνουν κάτι παρόμοιο...",
+        placeholder: "Γράψε εδώ εταιρείες ή άτομα που κάνουν κάτι παρόμοιο…",
         rows: 4,
       },
       {
@@ -278,7 +278,7 @@ const SECTIONS: Section[] = [
   {
     id: "costs",
     emoji: "💰",
-    title: "Κόστος & Κέρδος",
+    title: "Κόστος και κέρδος",
     subtitle: "Κατέγραψε το κόστος παραγωγής του προϊόντος ή της υπηρεσίας σου.",
     color: "from-green-400 to-emerald-600",
     fields: [
@@ -286,7 +286,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "costs_materials",
         label: "Τι χρειάζεσαι για να ξεκινήσεις; (Υλικά / Πόροι):",
-        placeholder: "Λίστα: π.χ. Χαρτί 2 €, Μαρκαδόροι 5 €, Συσκευασίες 3 €...",
+        placeholder: "Λίστα: π.χ. Χαρτί 2 €, Μαρκαδόροι 5 €, Συσκευασίες 3 €…",
         rows: 6,
       },
       {
@@ -320,7 +320,7 @@ const SECTIONS: Section[] = [
         type: "textarea",
         key: "ads_ideas",
         label: "Πώς θα ενημερώσω το κοινό μου;",
-        placeholder: "Π.χ. Instagram posts, flyers στο σχολείο, word of mouth, TikTok...",
+        placeholder: "Π.χ. Instagram posts, flyers στο σχολείο, word of mouth, TikTok…",
         rows: 5,
       },
       {
@@ -685,7 +685,7 @@ function FieldRenderer({
             <textarea
               className={baseInput}
               rows={3}
-              placeholder="Γράψε εδώ..."
+              placeholder="Γράψε εδώ…"
               value={vals[i] ?? ""}
               onChange={(e) => {
                 const next = [...vals];
@@ -712,7 +712,7 @@ function FieldRenderer({
             <input
               type="text"
               className="flex-1 bg-transparent border-b-2 border-muted focus:border-primary focus:outline-none text-sm py-1"
-              placeholder="Τι θα κάνω..."
+              placeholder="Τι θα κάνω…"
               value={vals[day] ?? ""}
               onChange={(e) => onChange({ ...vals, [day]: e.target.value })}
             />

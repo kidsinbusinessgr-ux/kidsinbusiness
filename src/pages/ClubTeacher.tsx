@@ -225,7 +225,7 @@ const ClubTeacher = () => {
                       <div style={{ flex: 1 }}><label style={s.label}>Τίτλος</label><input style={s.input} value={lessonTitle} onChange={e => setLessonTitle(e.target.value)} placeholder="π.χ. Τι είναι το Lean Canvas;" /></div>
                     </div>
                     <label style={s.label}>Περιεχόμενο / Σημειώσεις</label>
-                    <textarea style={{ ...s.input, minHeight: 80, resize: "vertical" as const }} value={lessonContent} onChange={e => setLessonContent(e.target.value)} placeholder="Γράψε εδώ τις σημειώσεις..." />
+                    <textarea style={{ ...s.input, minHeight: 80, resize: "vertical" as const }} value={lessonContent} onChange={e => setLessonContent(e.target.value)} placeholder="Γράψε εδώ τις σημειώσεις…" />
                     <label style={s.label}>Αρχείο υλικού (PDF, PPTX, κλπ.)</label>
                     <input type="file" onChange={e => setLessonFile(e.target.files?.[0] || null)} style={{ marginBottom: 12 }} />
                     <div style={{ display: "flex", gap: 10 }}>
@@ -265,7 +265,7 @@ const ClubTeacher = () => {
                       <div style={{ flex: "0 0 160px" }}><label style={s.label}>Ημερομηνία παράδοσης</label><input style={s.input} type="date" value={challengeDue} onChange={e => setChallengeDue(e.target.value)} /></div>
                     </div>
                     <label style={s.label}>Περιγραφή</label>
-                    <textarea style={{ ...s.input, minHeight: 70, resize: "vertical" as const }} value={challengeDesc} onChange={e => setChallengeDesc(e.target.value)} placeholder="Τι πρέπει να κάνουν τα παιδιά..." />
+                    <textarea style={{ ...s.input, minHeight: 70, resize: "vertical" as const }} value={challengeDesc} onChange={e => setChallengeDesc(e.target.value)} placeholder="Τι πρέπει να κάνουν τα παιδιά…" />
                     <div style={{ display: "flex", gap: 10 }}>
                       <button style={s.btn} onClick={createChallenge} disabled={savingChallenge}>{savingChallenge ? <Loader2 size={14} className="animate-spin inline" /> : "Αποθήκευση"}</button>
                       <button style={s.btnSm} onClick={() => setShowNewChallenge(false)}>Άκυρο</button>

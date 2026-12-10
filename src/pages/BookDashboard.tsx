@@ -193,7 +193,7 @@ export default function BookDashboard() {
               className="w-full rounded-lg"
               src={AUTHOR_AUDIO_SRC}
             >
-              Ο browser σου δεν υποστηρίζει audio.
+              Ο browser σου δεν μπορεί να παίξει τον ήχο.
             </audio>
             <button
               onClick={dismissIntro}
@@ -244,7 +244,7 @@ export default function BookDashboard() {
                   }}
                   className="text-xs text-gray-400 hover:text-gray-600"
                 >
-                  Έξοδος
+                  Αποσύνδεση
                 </button>
               </div>
             ) : (
@@ -295,7 +295,7 @@ export default function BookDashboard() {
                   onClick={() => navigate("/activate")}
                   className="bg-white text-orange-700 font-bold px-5 py-2 rounded-xl text-sm hover:bg-orange-50"
                 >
-                  Εισαγωγή κωδικού →
+                  Γράψε τον κωδικό →
                 </button>
               </div>
             </div>
@@ -390,7 +390,7 @@ export default function BookDashboard() {
                         <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-purple-50/90">
                           <span className="text-2xl mb-1">🔑</span>
                           <span className="text-xs font-semibold text-purple-600 text-center px-1">
-                            {isLoggedIn ? "Εισαγωγή κωδικού" : "Εγγραφή"}
+                            {isLoggedIn ? "Γράψε τον κωδικό" : "Εγγραφή"}
                           </span>
                         </div>
                       )}
@@ -426,7 +426,7 @@ export default function BookDashboard() {
             <div className="text-5xl mb-3">🏆</div>
             <h2 className="text-2xl font-black mb-2">Συγχαρητήρια!</h2>
             <p className="text-lg font-medium mb-1">Ολοκλήρωσες το βιβλίο!</p>
-            <p className="text-sm opacity-90">Κέρδισες {totalCoins} coins και {BOOK_CHAPTERS.length} badges!</p>
+            <p className="text-sm opacity-90">Κέρδισες {totalCoins} νομίσματα και {BOOK_CHAPTERS.length} badges!</p>
             <p className="mt-3 text-sm opacity-80">Είσαι πλέον επίσημος <strong>Μικρός Επενδυτής</strong> 🌟</p>
           </div>
         )}
@@ -448,7 +448,7 @@ export default function BookDashboard() {
         </div>
 
         <div className="text-center text-xs text-gray-400 pb-4">
-          Βιβλίο: "Μικροί Επενδυτές, Μεγάλο Μέλλον" • Αρνιθενού Σταυρούλα, Μαθηματικός MSc
+          Βιβλίο «Μικροί Επενδυτές, Μεγάλο Μέλλον» • Αρνιθενού Σταυρούλα, Μαθηματικός MSc
         </div>
       </div>
     </div>

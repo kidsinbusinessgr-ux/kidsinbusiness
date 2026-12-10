@@ -92,7 +92,7 @@ const BookChapter = () => {
   if (allowed !== true) {
     return (
       <div style={{ minHeight: "100vh", background: "#FFFBF2", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Inter, sans-serif", color: "#4B2A86", fontWeight: 700 }}>
-        Φόρτωση...
+        Φόρτωση…
       </div>
     );
   }
@@ -102,7 +102,7 @@ const BookChapter = () => {
       <div style={{ minHeight: "100vh", background: "#FFFBF2", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Inter, sans-serif" }}>
         <div style={{ textAlign: "center", color: "#4B2A86" }}>
           <div style={{ fontSize: 48 }}>📚</div>
-          <div style={{ fontWeight: 800, fontSize: 20, marginTop: 12 }}>Κεφάλαιο δε βρέθηκε</div>
+          <div style={{ fontWeight: 800, fontSize: 20, marginTop: 12 }}>Το κεφάλαιο δε βρέθηκε</div>
           <button onClick={() => navigate("/book")} style={{ marginTop: 20, padding: "10px 24px", borderRadius: 12, background: "#4B2A86", color: "#fff", border: "none", fontWeight: 700, cursor: "pointer" }}>← Πίσω</button>
         </div>
       </div>
@@ -226,7 +226,7 @@ const BookChapter = () => {
         <div style={{ color: "#fff", fontSize: 24, fontWeight: 900, lineHeight: 1.2, marginBottom: 4 }}>{ch.titleEl}</div>
         <div style={{ color: "rgba(255,255,255,0.8)", fontSize: 14 }}>{ch.subtitleEl}</div>
         <div style={{ marginTop: 16, display: "inline-flex", alignItems: "center", gap: 8, background: "rgba(255,255,255,0.2)", borderRadius: 99, padding: "6px 16px", color: "#fff", fontWeight: 700, fontSize: 13 }}>
-          🪙 {ch.coins} coins · {ch.badge} {ch.badgeName}
+          🪙 {ch.coins} νομίσματα · {ch.badge} {ch.badgeName}
         </div>
         {alreadyDone && <div style={{ marginTop: 10, color: "rgba(255,255,255,0.9)", fontSize: 13, fontWeight: 700 }}>✅ Έχεις ολοκληρώσει αυτό το κεφάλαιο!</div>}
       </div>
@@ -377,7 +377,7 @@ const BookChapter = () => {
                   {/* Check / result */}
                   {!sortChecked ? (
                     <button style={{ ...s.primaryBtn, opacity: allAssigned ? 1 : 0.5 }} disabled={!allAssigned} onClick={() => setSortChecked(true)}>
-                      Έλεγχος Απαντήσεων ✓
+                      Έλεγχος απαντήσεων ✓
                     </button>
                   ) : (
                     <>
@@ -385,7 +385,7 @@ const BookChapter = () => {
                         {sortScore}/{allItems.length} σωστά {sortScore === allItems.length ? "🏆" : sortScore >= Math.ceil(allItems.length / 2) ? "⭐" : "💪"}
                       </div>
                       {sortScore >= Math.ceil(allItems.length / 2)
-                        ? <button style={s.primaryBtn} onClick={() => goToPhase("math")}>Μαθηματική Πρόκληση →</button>
+                        ? <button style={s.primaryBtn} onClick={() => goToPhase("math")}>Μαθηματική πρόκληση →</button>
                         : <div>
                             <div style={{ textAlign: "center", fontSize: 13, color: "#765F8F", marginBottom: 12 }}>Χρειάζεσαι τουλάχιστον {Math.ceil(allItems.length / 2)} σωστά για να συνεχίσεις!</div>
                             <button style={{ ...s.primaryBtn, background: "#765F8F" }} onClick={() => { setSortChecked(false); setSortAssignments({}); }}>🔄 Ξαναπροσπάθησε!</button>
@@ -415,7 +415,7 @@ const BookChapter = () => {
               <button
                 style={{ ...s.primaryBtn, opacity: (ch.activity.type === "choice" || ch.activity.type === "budget") && !activityChoice ? 0.5 : 1 }}
                 disabled={(ch.activity.type === "choice" || ch.activity.type === "budget") && !activityChoice}
-                onClick={() => goToPhase("math")}>Μαθηματική Πρόκληση →</button>
+                onClick={() => goToPhase("math")}>Μαθηματική πρόκληση →</button>
             )}
           </>
         )}
@@ -423,14 +423,14 @@ const BookChapter = () => {
         {/* ── MATH ── */}
         {phase === "math" && (
           <div style={s.card}>
-            <div style={s.cardTitle}>🔢 Μαθηματική Πρόκληση</div>
+            <div style={s.cardTitle}>🔢 Μαθηματική πρόκληση</div>
             {ch.mathChallenge.map((q, i) => {
               const val = mathAnswers[i];
               const correct = mathChecked ? parseFloat(val.trim().replace(",", ".")) === parseFloat(q.answer.replace(",", ".")) : null;
               return (
                 <div key={i} style={{ marginBottom: 20 }}>
                   <div style={{ fontSize: 14, fontWeight: 700, color: "#4B2A86", marginBottom: 8, lineHeight: 1.5 }}>{i + 1}. {q.question}</div>
-                  <input style={s.mathInput(correct)} type="text" inputMode="decimal" placeholder="Απάντηση..." value={val}
+                  <input style={s.mathInput(correct)} type="text" inputMode="decimal" placeholder="Απάντηση…" value={val}
                     onChange={(e) => { const a = [...mathAnswers]; a[i] = e.target.value; setMathAnswers(a); setMathChecked(false); }} />
                   {mathChecked && (
                     <div style={{ fontSize: 12, marginTop: 4, fontWeight: 600, color: correct ? "#15803d" : "#b91c1c" }}>
@@ -445,7 +445,7 @@ const BookChapter = () => {
               : <div>
                   <div style={{ textAlign: "center", fontWeight: 900, fontSize: 18, color: "#4B2A86", marginBottom: 16 }}>{mathCorrect}/{ch.mathChallenge.length} σωστά {mathCorrect === ch.mathChallenge.length ? "🏆" : "💪"}</div>
                   {mathCorrect >= Math.ceil(ch.mathChallenge.length / 2)
-                    ? <button style={s.primaryBtn} onClick={completeCh}>🎉 Ολοκλήρωση Κεφαλαίου → +{ch.coins} coins</button>
+                    ? <button style={s.primaryBtn} onClick={completeCh}>🎉 Ολοκλήρωση κεφαλαίου → +{ch.coins} νομίσματα</button>
                     : <div>
                         <div style={{ textAlign: "center", fontSize: 13, color: "#765F8F", marginBottom: 12 }}>Χρειάζεσαι τουλάχιστον {Math.ceil(ch.mathChallenge.length / 2)} σωστά για να συνεχίσεις!</div>
                         <button style={{ ...s.primaryBtn, background: "#765F8F" }} onClick={() => { setMathChecked(false); setMathAnswers(new Array(ch.mathChallenge.length).fill("")); }}>🔄 Ξαναπροσπάθησε!</button>
@@ -463,12 +463,12 @@ const BookChapter = () => {
             <div style={{ fontSize: 22, fontWeight: 900, color: "#4B2A86", marginBottom: 8 }}>Μπράβο! Κέρδισες το badge</div>
             <div style={{ fontSize: 18, fontWeight: 800, color: "#765F8F", marginBottom: 24 }}>{ch.badgeName}</div>
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, background: `linear-gradient(135deg, ${grad})`, borderRadius: 99, padding: "12px 28px", color: "#fff", fontWeight: 900, fontSize: 22, marginBottom: 28 }}>
-              🪙 +{ch.coins} coins!
+              🪙 +{ch.coins} νομίσματα!
             </div>
             <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
               {ch.id < 16 && (
                 <button style={{ padding: "12px 28px", borderRadius: 14, background: "#4B2A86", color: "#fff", fontWeight: 800, fontSize: 14, border: "none", cursor: "pointer" }}
-                  onClick={() => navigate(`/book/${ch.id + 1}`)}>Επόμενο Κεφάλαιο →</button>
+                  onClick={() => navigate(`/book/${ch.id + 1}`)}>Επόμενο κεφάλαιο →</button>
               )}
               <button style={{ padding: "12px 28px", borderRadius: 14, background: "#f4eaff", color: "#4B2A86", fontWeight: 800, fontSize: 14, border: "none", cursor: "pointer" }}
                 onClick={() => navigate("/book")}>Όλα τα κεφάλαια</button>

@@ -142,7 +142,7 @@ const StudentWorkspace = () => {
               type="text"
               value={nameInput}
               onChange={(e) => setNameInput(e.target.value)}
-              placeholder="Το όνομά μου..."
+              placeholder="Το όνομά μου…"
               className="border-2 rounded-xl px-4 py-3 text-lg text-center focus:outline-none focus:border-primary"
               maxLength={30}
             />

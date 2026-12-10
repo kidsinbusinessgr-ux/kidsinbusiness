@@ -217,14 +217,14 @@ function StepJoin({ onNext }: { onNext: (name: string, team: string) => void }) 
       <div style={s.sub}>Συμπλήρωσε τα στοιχεία σου για να μπεις στην τάξη.</div>
       <input
         style={s.inputBase}
-        placeholder="Όνομα μαθητή..."
+        placeholder="Όνομα μαθητή…"
         value={name}
         onChange={(e) => { setName(e.target.value); setError(""); }}
         maxLength={40}
       />
       <input
         style={{ ...s.inputBase, letterSpacing: "0.1em", textAlign: "center" as const }}
-        placeholder="Κωδικός τάξης (π.χ. KIB-7X4)..."
+        placeholder="Κωδικός τάξης (π.χ. KIB-7X4)…"
         value={code}
         onChange={(e) => { setCode(e.target.value); setError(""); }}
         maxLength={12}
@@ -307,7 +307,7 @@ function StepSimulation({
       </div>
 
       {(["marketing", "materials", "staff"] as const).map((key) => {
-        const labels = { marketing: "Διαφήμιση (social)", materials: "Υλικά κατασκευής", staff: "Συσκευασία & αποστολή" };
+        const labels = { marketing: "Διαφήμιση (social)", materials: "Υλικά κατασκευής", staff: "Συσκευασία και αποστολή" };
         const colors = { marketing: "#765F8F", materials: "#1D9E75", staff: "#EF9F27" };
         return (
           <div key={key} style={{ marginBottom: 12 }}>

@@ -6,7 +6,7 @@ export type LangStringArray = Record<Language, string[]>;
 export const translations = {
   actions: {
     pageTitle: {
-      el: "Δράσεις & Challenges",
+      el: "Δράσεις και Challenges",
       en: "Actions & Challenges",
     } as LangString,
     pageSubtitle: {
@@ -446,7 +446,7 @@ export const translations = {
       en: "Publish your own classroom activities",
     } as LangString,
     ideasInspirationTitle: {
-      el: "Ιδέες & Έμπνευση",
+      el: "Ιδέες και έμπνευση",
       en: "Ideas & inspiration",
     } as LangString,
     ideasInspirationDescription: {
@@ -476,7 +476,7 @@ export const translations = {
   },
   dashboard: {
     loadingText: {
-      el: "Φόρτωση...",
+      el: "Φόρτωση…",
       en: "Loading...",
     } as LangString,
     welcomeTitle: {
@@ -724,7 +724,7 @@ export const translations = {
       en: "Download image",
     } as LangString,
     pricingWorksheetCaption: {
-      el: "Pricing Simulator – Πίνακας Τιμής & Κέρδους",
+      el: "Pricing Simulator – Πίνακας τιμής και κέρδους",
       en: "Pricing Simulator – Price & Profit table",
     } as LangString,
     pricingWorksheetDownload: {
@@ -787,7 +787,7 @@ export const translations = {
       en: "What did the student do well? What are the next steps?",
     } as LangString,
     saveButton: {
-      el: "Οριστικοποίηση & Επιβράβευση 50 Νομισμάτων",
+      el: "Οριστικοποίηση και επιβράβευση 50 νομισμάτων",
       en: "Finalize Review & Award 50 Coins",
     } as LangString,
     recentEvaluations: {

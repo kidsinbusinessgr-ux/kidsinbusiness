@@ -19,7 +19,7 @@ const BIZ = [
   { id:"hair",    name:"Κομμωτήριο",     emoji:"💈", buy:1500, profit:210, expense:75,  desc:"Στυλ για όλους!"           },
   { id:"gym",     name:"Γυμναστήριο",    emoji:"💪", buy:2500, profit:340, expense:120, desc:"Υγεία και δύναμη!"         },
   { id:"spa",     name:"Spa Center",     emoji:"🧖", buy:2200, profit:270, expense:95,  desc:"Χαλάρωση και ομορφιά!"    },
-  { id:"toys",    name:"Μαγαζί με Παιχνίδια",emoji:"🎮", buy:1700, profit:240, expense:80,  desc:"Παιχνίδια για όλες τις ηλικίες!" },
+  { id:"toys",    name:"Μαγαζί με παιχνίδια",emoji:"🎮", buy:1700, profit:240, expense:80,  desc:"Παιχνίδια για όλες τις ηλικίες!" },
 ];
 
 // ── Module 2 Scenarios ─────────────────────────────────────────────────────────
@@ -29,39 +29,39 @@ const M2 = [
   { biz:"💪 Γυμναστήριο",      income:500, expense:200, fact:"Πολλά νέα μέλη εγγράφηκαν τον Ιανουάριο!" },
   { biz:"💈 Κομμωτήριο",       income:210, expense:240, fact:"Αγοράστηκαν νέα προϊόντα ομορφιάς." },
   { biz:"🧖 Spa Center",       income:380, expense:170, fact:"Οι πελάτες αγαπούν τα νέα θεραπευτικά πακέτα." },
-  { biz:"🎮 Μαγαζί με Παιχνίδια",   income:290, expense:290, fact:"Έσοδα και έξοδα ισοφαρίστηκαν αυτόν τον μήνα." },
-  { biz:"🏪 Super Market",     income:600, expense:250, fact:"Σεζόν διακοπών — πολύ κόσμος!" },
-  { biz:"🚙 Rent a Car",       income:420, expense:500, fact:"Επισκευές σε αυτοκίνητα ανέβασαν τα έξοδα." },
+  { biz:"🎮 Μαγαζί με παιχνίδια",   income:290, expense:290, fact:"Έσοδα και έξοδα ισοφαρίστηκαν αυτόν τον μήνα." },
+  { biz:"🏪 Σούπερ μάρκετ",     income:600, expense:250, fact:"Σεζόν διακοπών — πολύ κόσμος!" },
+  { biz:"🚙 Ενοικίαση αυτοκινήτων",       income:420, expense:500, fact:"Επισκευές σε αυτοκίνητα ανέβασαν τα έξοδα." },
 ];
 
 // ── Module 3 Risk Cards ────────────────────────────────────────────────────────
 const M3 = [
   {
-    emoji:"🔥", title:"Ευκαιρία Χορηγίας!",
+    emoji:"🔥", title:"Ευκαιρία χορηγίας!",
     story:"Μια μεγάλη εταιρεία θέλει να χρηματοδοτήσει την επιχείρησή σου. Ζητά να βάλει το λογότυπό της στην πρόσοψη.",
     a:{ text:"Δέχομαι! 🤝", delta:+600, explain:"Τέλεια! Η χρηματοδότηση βοηθάει στην ανάπτυξη!" },
     b:{ text:"Ευχαριστώ αλλά όχι", delta:+0, explain:"Διατηρείς ανεξαρτησία — αλλά χάνεις χρήματα." },
   },
   {
-    emoji:"⛈️", title:"Κακός Καιρός!",
+    emoji:"⛈️", title:"Κακός καιρός!",
     story:"Μια μεγάλη καταιγίδα χτύπησε την περιοχή. Λίγοι πελάτες ήρθαν σήμερα.",
     a:{ text:"Κλείνω προσωρινά 🚪", delta:-100, explain:"Σωστή απόφαση! Λιγότερη ζημιά από τη λειτουργία χωρίς πελάτες.", tone:"invest" },
     b:{ text:"Μένω ανοιχτός 💪",    delta:-300, explain:"Ατυχία! Τα έξοδα συνεχίζονται χωρίς έσοδα." },
   },
   {
-    emoji:"🏆", title:"Βραβείο Επιχείρησης!",
-    story:"Σε ψήφισαν για το βραβείο 'Καλύτερη Επιχείρηση της Χρονιάς'! Χρειάζεται λίγος χρόνος για συμμετοχή.",
+    emoji:"🏆", title:"Βραβείο επιχείρησης!",
+    story:"Σε ψήφισαν για το βραβείο «Καλύτερη επιχείρηση της χρονιάς»! Χρειάζεται λίγος χρόνος για συμμετοχή.",
     a:{ text:"Συμμετέχω! 🏆",       delta:+500, explain:"Μπράβο! Η αναγνωρισιμότητα φέρνει νέους πελάτες!" },
     b:{ text:"Είμαι πολυάσχολος 😅", delta:+50, explain:"Εντάξει, αλλά χάνεις μια μεγάλη ευκαιρία!", tone:"bad" },
   },
   {
-    emoji:"💡", title:"Νέα Ιδέα!",
+    emoji:"💡", title:"Νέα ιδέα!",
     story:"Σκέφτεσαι να ανανεώσεις τον κατάλογο προϊόντων. Χρειάζεται επένδυση 300 € αλλά μπορεί να φέρει περισσότερους πελάτες.",
     a:{ text:"Επενδύω 300 € 🚀",   delta:+500, explain:"Η καινοτομία πληρώνει! Κέρδισες 200 € καθαρό κέρδος." },
     b:{ text:"Μένω ως έχω 😴",    delta:+0,   explain:"Ασφαλής επιλογή, αλλά χάνεις ευκαιρία ανάπτυξης." },
   },
   {
-    emoji:"📉", title:"Λίγοι Πελάτες...",
+    emoji:"📉", title:"Λίγοι πελάτες…",
     story:"Αυτόν τον μήνα ήρθαν λιγότεροι πελάτες. Τι κάνεις για να τους προσελκύσεις;",
     a:{ text:"Κάνω προσφορές 🎁",    delta:-100, explain:"Εξυπνάδα! Μικρότερο κέρδος τώρα, αλλά περισσότεροι πελάτες μακροπρόθεσμα!", tone:"invest" },
     b:{ text:"Διαφημίζομαι 📢",       delta:-150, explain:"Η διαφήμιση κοστίζει αλλά χτίζει την επιχείρηση!", tone:"invest" },
@@ -72,15 +72,15 @@ const M3 = [
 const M4_EVENTS = [
   { emoji:"🔥", title:"Χορηγία!", story:"Μια μεγάλη εταιρεία θέλει να χρηματοδοτήσει την επιχείρησή σου! Θα δεχτείς τη συνεργασία ή θα διατηρήσεις την ανεξαρτησία σου;",
     a:{ text:"Δέχομαι τη χορηγία 🤝", delta:+400 }, b:{ text:"Ευχαριστώ, αλλά όχι", delta:+0 } },
-  { emoji:"⛈️", title:"Κακός Καιρός!", story:"Φοβερή καταιγίδα σήμερα! Λίγοι πελάτες θα βγουν έξω. Κλείνεις νωρίς για να γλιτώσεις τα έξοδα ή μένεις ανοιχτός ελπίζοντας σε πελάτες;",
+  { emoji:"⛈️", title:"Κακός καιρός!", story:"Φοβερή καταιγίδα σήμερα! Λίγοι πελάτες θα βγουν έξω. Κλείνεις νωρίς για να γλιτώσεις τα έξοδα ή μένεις ανοιχτός ελπίζοντας σε πελάτες;",
     a:{ text:"Κλείνω νωρίς 🚪", delta:-100 }, b:{ text:"Μένω ανοιχτός 💪", delta:-280 } },
-  { emoji:"🏆", title:"Βραβείο Επιχείρησης!", story:"Σε ψήφισαν για το βραβείο 'Καλύτερη Νέα Επιχείρηση'! Χρειάζεται χρόνο και ενέργεια να συμμετέχεις — αξίζει τον κόπο;",
+  { emoji:"🏆", title:"Βραβείο επιχείρησης!", story:"Σε ψήφισαν για το βραβείο «Καλύτερη νέα επιχείρηση»! Χρειάζεται χρόνο και ενέργεια να συμμετέχεις — αξίζει τον κόπο;",
     a:{ text:"Συμμετέχω! 🏆", delta:+350 }, b:{ text:"Δεν έχω χρόνο 😅", delta:+0 } },
-  { emoji:"💡", title:"Νέα Ιδέα!", story:"Σκέφτηκες ένα νέο προϊόν για την επιχείρησή σου! Χρειάζεται επένδυση χρόνου και χρήματος, αλλά μπορεί να φέρει πολλούς νέους πελάτες.",
+  { emoji:"💡", title:"Νέα ιδέα!", story:"Σκέφτηκες ένα νέο προϊόν για την επιχείρησή σου! Χρειάζεται επένδυση χρόνου και χρήματος, αλλά μπορεί να φέρει πολλούς νέους πελάτες.",
     a:{ text:"Επενδύω στην ιδέα! 🚀", delta:+300 }, b:{ text:"Μένω στο παλιό 😴", delta:+0 } },
   { emoji:"💰", title:"Επιδότηση!", story:"Το κράτος δίνει χρήματα σε νέες επιχειρήσεις που κάνουν αίτηση. Η διαδικασία παίρνει χρόνο — αξίζει να προσπαθήσεις;",
-    a:{ text:"Κάνω αίτηση! 📋", delta:+300 }, b:{ text:"Δεν θα μπω στη διαδικασία", delta:+0 } },
-  { emoji:"🎉", title:"Εποχή Γιορτών!", story:"Έρχονται γιορτές και ο κόσμος ψωνίζει! Κάνεις εκπτώσεις για να φέρεις περισσότερους πελάτες ή κρατάς τις τιμές σου;",
+    a:{ text:"Κάνω αίτηση! 📋", delta:+300 }, b:{ text:"Δε θα μπω στη διαδικασία", delta:+0 } },
+  { emoji:"🎉", title:"Εποχή γιορτών!", story:"Έρχονται γιορτές και ο κόσμος ψωνίζει! Κάνεις εκπτώσεις για να φέρεις περισσότερους πελάτες ή κρατάς τις τιμές σου;",
     a:{ text:"Κάνω εκπτώσεις 🎁", delta:-80 }, b:{ text:"Κανονικές τιμές 💰", delta:+200 } },
 ];
 
@@ -89,7 +89,7 @@ const M4_EVENTS = [
 const M1_GOALS = [
   { emoji:"🚲", name:"Ποδήλατο",     price:45, grad:"from-emerald-400 to-teal-600"   },
   { emoji:"🎮", name:"Βιντεοπαιχνίδι", price:30, grad:"from-blue-400 to-indigo-600"  },
-  { emoji:"🎒", name:"Νέο Σακίδιο",  price:20, grad:"from-violet-500 to-purple-700"  },
+  { emoji:"🎒", name:"Νέο σακίδιο",  price:20, grad:"from-violet-500 to-purple-700"  },
 ];
 const WEEKLY_INCOME = 10;
 type M1Item = { emoji:string; name:string; price:number; type:"need"|"want" };
@@ -297,10 +297,10 @@ export default function MarketGame() {
   // ══════════════════════════════════════════════════════════════════════════════
   if (screen === "hub") {
     const modules = [
-      { id:"m1" as Screen, emoji:"🐷", title:"Ο Κουμπαράς μου", desc:"Αποτάμιευσε χρήματα και φτάσε τον στόχο σου!", color:"from-emerald-400 to-teal-600", bg:"bg-emerald-500" },
+      { id:"m1" as Screen, emoji:"🐷", title:"Ο κουμπαράς μου", desc:"Αποτάμιευσε χρήματα και φτάσε τον στόχο σου!", color:"from-emerald-400 to-teal-600", bg:"bg-emerald-500" },
       { id:"m2" as Screen, emoji:"📊", title:"Κέρδος ή Ζημιά;",    desc:"Ξέρεις να υπολογίζεις αν η επιχείρηση κερδίζει;", color:"from-blue-400 to-indigo-600",  bg:"bg-blue-500"   },
-      { id:"m3" as Screen, emoji:"⚠️", title:"Κάρτες Ρίσκου",     desc:"Αντιμετώπισε εκπλήξεις και πάρε αποφάσεις!",    color:"from-orange-400 to-rose-500",  bg:"bg-orange-500" },
-      { id:"m4" as Screen, emoji:"🏆", title:"Μεγάλος Επιχειρηματίας", desc:"Παίξε εναντίον ενός αντιπάλου για 6 ημέρες!", color:"from-violet-500 to-purple-700", bg:"bg-violet-600" },
+      { id:"m3" as Screen, emoji:"⚠️", title:"Κάρτες ρίσκου",     desc:"Αντιμετώπισε εκπλήξεις και πάρε αποφάσεις!",    color:"from-orange-400 to-rose-500",  bg:"bg-orange-500" },
+      { id:"m4" as Screen, emoji:"🏆", title:"Μεγάλος επιχειρηματίας", desc:"Παίξε εναντίον ενός αντιπάλου για 6 ημέρες!", color:"from-violet-500 to-purple-700", bg:"bg-violet-600" },
     ];
     return (
       <div className="min-h-screen flex flex-col items-center game-font"
@@ -333,7 +333,7 @@ export default function MarketGame() {
         <div className="mx-4 mt-6 w-full max-w-sm rounded-2xl overflow-hidden" style={{background:"rgba(255,255,255,0.08)", border:"1px solid rgba(255,255,255,0.15)"}}>
           <div className="px-4 py-3 text-center">
             <p className="text-white font-bold text-sm leading-snug">🎲 Ανακάλυψε τα <span className="text-amber-300">εκπαιδευτικά παιχνίδια</span> μας!</p>
-            <p className="text-white/70 text-xs mt-1">Κάρτες, επιτραπέζια & άλλα — με <span className="text-amber-300 font-bold">20% έκπτωση</span>:</p>
+            <p className="text-white/70 text-xs mt-1">Κάρτες, επιτραπέζια και άλλα — με <span className="text-amber-300 font-bold">20% έκπτωση</span>:</p>
             <div className="inline-block mt-1 px-3 py-1 rounded-full font-black text-sm tracking-widest text-indigo-900" style={{background:"#fbbf24"}}>
               BOOK2026
             </div>
@@ -380,7 +380,7 @@ export default function MarketGame() {
           <button onClick={() => navigate("/book")} className="text-white/40 text-xs hover:text-white/60">← Πίσω στο βιβλίο</button>
           <button onClick={() => setMuted(m => !m)}
             className="text-white/40 text-xs hover:text-white/60 border border-white/20 rounded-full px-3 py-1">
-            {muted ? "🔇 Ήχος OFF" : "🔊 Ήχος ON"}
+            {muted ? "🔇 Ήχος κλειστός" : "🔊 Ήχος ανοιχτός"}
           </button>
         </div>
       </div>
@@ -409,7 +409,7 @@ export default function MarketGame() {
         <div className="relative bg-gradient-to-r from-emerald-500 to-teal-600 px-4 pt-10 pb-4 text-white">
           <BackBtn onBack={goHub} />
           <div className="text-center">
-            <div className="text-lg font-black">🏦 Αποταμίευση & Στόχος</div>
+            <div className="text-lg font-black">🏦 Αποταμίευση και στόχος</div>
             {m1Phase === "week" && (
               <>
                 <ProgressBar step={m1Week} total={WEEKS} />
@@ -426,8 +426,8 @@ export default function MarketGame() {
             <>
               <div className="bg-white rounded-3xl p-5 shadow-lg max-w-sm w-full text-center">
                 <div className="text-5xl mb-2">🐷</div>
-                <h2 className="text-2xl font-black text-emerald-700 mb-1">Ο Κουμπαράς μου!</h2>
-                <p className="text-gray-600 text-sm mb-4">Κάθε εβδομάδα κερδίζεις <strong className="text-emerald-700">{WEEKLY_INCOME} €</strong> χαρτζιλίκι. Επίλεξε τι θέλεις να αγοράσεις και αποφάσισε τι αξίζει να ξοδέψεις!</p>
+                <h2 className="text-2xl font-black text-emerald-700 mb-1">Ο κουμπαράς μου!</h2>
+                <p className="text-gray-600 text-sm mb-4">Κάθε εβδομάδα κερδίζεις <strong className="text-emerald-700">{WEEKLY_INCOME} €</strong> χαρτζιλίκι. Διάλεξε τι θέλεις να αγοράσεις και αποφάσισε τι αξίζει να ξοδέψεις!</p>
                 <p className="font-black text-gray-700 mb-3">Ποιος είναι ο στόχος σου;</p>
                 <div className="flex flex-col gap-2">
                   {M1_GOALS.map((g, i) => (
@@ -539,7 +539,7 @@ export default function MarketGame() {
                 }}
                 className="w-full max-w-sm py-4 rounded-2xl font-black text-white text-lg shadow-xl active:scale-95"
                 style={{ background:"linear-gradient(90deg,#10b981,#059669)", boxShadow:"0 5px 0 #047857" }}>
-                {m1Week+1 < WEEKS ? `Επόμενη Εβδομάδα →` : "Τελικό Αποτέλεσμα! 🏁"}
+                {m1Week+1 < WEEKS ? `Επόμενη εβδομάδα →` : "Τελικό αποτέλεσμα! 🏁"}
               </button>
             </>
           )}
@@ -582,7 +582,7 @@ export default function MarketGame() {
                 <button onClick={goHub}
                   className="flex-1 py-3 rounded-2xl font-black text-white text-sm shadow-lg"
                   style={{ background:"linear-gradient(90deg,#10b981,#059669)" }}>
-                  Κεντρική →
+                  Αρχική →
                 </button>
               </div>
             </>
@@ -683,7 +683,7 @@ export default function MarketGame() {
                   }}
                     className="w-full py-3 rounded-2xl font-black text-white shadow-md"
                     style={{ background:"linear-gradient(90deg,#6366f1,#4f46e5)" }}>
-                    {m2Step+1 < M2.length ? "Επόμενη →" : "Τελικό Αποτέλεσμα! 🏁"}
+                    {m2Step+1 < M2.length ? "Επόμενη →" : "Τελικό αποτέλεσμα! 🏁"}
                   </button>
                 </div>
               )}
@@ -711,7 +711,7 @@ export default function MarketGame() {
                 <button onClick={goHub}
                   className="flex-1 py-3 rounded-2xl font-black text-white text-sm"
                   style={{ background:"linear-gradient(90deg,#6366f1,#4f46e5)" }}>
-                  Κεντρική →
+                  Αρχική →
                 </button>
               </div>
             </div>
@@ -722,7 +722,7 @@ export default function MarketGame() {
   }
 
   // ══════════════════════════════════════════════════════════════════════════════
-  // MODULE 3 — Κάρτες Ρίσκου
+  // MODULE 3 — Κάρτες ρίσκου
   // ══════════════════════════════════════════════════════════════════════════════
   if (screen === "m3") {
     const card = M3[m3Step] ?? null;
@@ -733,7 +733,7 @@ export default function MarketGame() {
         <div className="relative bg-gradient-to-r from-orange-500 to-rose-500 px-4 pt-10 pb-4 text-white">
           <BackBtn onBack={goHub} />
           <div className="text-center">
-            <div className="font-black text-lg">⚠️ Κάρτες Ρίσκου</div>
+            <div className="font-black text-lg">⚠️ Κάρτες ρίσκου</div>
             {!done && (
               <>
                 <ProgressBar step={m3Step} total={M3.length} />
@@ -748,7 +748,7 @@ export default function MarketGame() {
           {m3Step === 0 && !m3Result && (
             <div className="bg-white rounded-3xl p-5 shadow-lg max-w-xs w-full text-center">
               <div className="text-5xl mb-3">⚠️</div>
-              <h2 className="text-xl font-black text-orange-700 mb-2">Κάρτες Ρίσκου!</h2>
+              <h2 className="text-xl font-black text-orange-700 mb-2">Κάρτες ρίσκου!</h2>
               <p className="text-gray-600 text-sm mb-3">Ο επιχειρηματίας αντιμετωπίζει εκπλήξεις κάθε ημέρα. Ξεκινάς με <strong className="text-orange-700">2.000 €</strong>. Πάρε τις καλύτερες αποφάσεις!</p>
               <div className="bg-orange-50 rounded-2xl p-3 text-xs text-gray-600 text-left space-y-1">
                 <div>🃏 Θα εμφανιστούν {M3.length} κάρτες</div>
@@ -823,7 +823,7 @@ export default function MarketGame() {
                 <button onClick={goHub}
                   className="flex-1 py-3 rounded-2xl font-black text-white text-sm"
                   style={{ background:"linear-gradient(90deg,#f97316,#ef4444)" }}>
-                  Κεντρική →
+                  Αρχική →
                 </button>
               </div>
             </div>
@@ -834,7 +834,7 @@ export default function MarketGame() {
   }
 
   // ══════════════════════════════════════════════════════════════════════════════
-  // MODULE 4 — Μεγάλος Επιχειρηματίας
+  // MODULE 4 — Μεγάλος επιχειρηματίας
   // ══════════════════════════════════════════════════════════════════════════════
   if (screen === "m4") {
     const ROUNDS = 6;
@@ -884,7 +884,7 @@ export default function MarketGame() {
         <div className="relative bg-gradient-to-r from-violet-600 to-purple-700 px-4 pt-10 pb-4 text-white">
           <BackBtn onBack={goHub} />
           <div className="text-center">
-            <div className="font-black text-lg">🏆 Μεγάλος Επιχειρηματίας</div>
+            <div className="font-black text-lg">🏆 Μεγάλος επιχειρηματίας</div>
             {m4Phase !== "char" && m4Phase !== "biz" && m4Phase !== "done" && (
               <>
                 <ProgressBar step={m4Round-1} total={ROUNDS} />
@@ -1006,7 +1006,7 @@ export default function MarketGame() {
           {m4Phase === "eventResult" && m4EvRes && m4Biz && (
             <div className="flex-1 flex flex-col items-center justify-center gap-4">
               <div className="bg-white rounded-3xl p-5 shadow-lg max-w-xs w-full">
-                <div className="text-center font-black text-violet-700 text-base mb-3">Αποτέλεσμα Μέρας {m4Round}</div>
+                <div className="text-center font-black text-violet-700 text-base mb-3">Αποτέλεσμα ημέρας {m4Round}</div>
                 <div className="space-y-2">
                   <div className={`flex justify-between rounded-2xl p-3 ${m4EvRes.pDelta>=0?"bg-emerald-50":"bg-rose-50"}`}>
                     <span className="font-semibold text-sm">{char.emoji} {char.trait}</span>
@@ -1028,7 +1028,7 @@ export default function MarketGame() {
               <button onClick={nextRound}
                 className="w-full max-w-xs py-4 rounded-2xl font-black text-white text-lg shadow-xl"
                 style={{ background:"linear-gradient(90deg,#7c3aed,#6d28d9)", boxShadow:"0 5px 0 #5b21b6" }}>
-                {m4Round < ROUNDS ? `Ημέρα ${m4Round+1} →` : "Τελικό Αποτέλεσμα! 🏁"}
+                {m4Round < ROUNDS ? `Ημέρα ${m4Round+1} →` : "Τελικό αποτέλεσμα! 🏁"}
               </button>
             </div>
           )}
@@ -1039,7 +1039,7 @@ export default function MarketGame() {
               <div className="text-6xl animate-bounce">{m4Player > m4Bot ? "🏆" : m4Player < m4Bot ? "😤" : "🤝"}</div>
               <div className="bg-white rounded-3xl p-5 shadow-lg max-w-xs w-full text-center">
                 <h2 className="text-2xl font-black text-violet-700 mb-3">
-                  {m4Player > m4Bot ? "Κέρδισες!" : m4Player < m4Bot ? "Ο Άλεξ κέρδισε..." : "Ισοπαλία!"}
+                  {m4Player > m4Bot ? "Κέρδισες!" : m4Player < m4Bot ? "Ο Άλεξ κέρδισε…" : "Ισοπαλία!"}
                 </h2>
                 <div className="space-y-2 mb-3">
                   <div className={`flex justify-between rounded-2xl p-3 border-2 ${m4Player>m4Bot?"border-violet-400 bg-violet-50":"border-gray-200 bg-gray-50"}`}>
@@ -1061,7 +1061,7 @@ export default function MarketGame() {
                 <button onClick={goHub}
                   className="flex-1 py-3 rounded-2xl font-black text-white text-sm"
                   style={{ background:"linear-gradient(90deg,#7c3aed,#6d28d9)" }}>
-                  Κεντρική →
+                  Αρχική →
                 </button>
               </div>
             </div>

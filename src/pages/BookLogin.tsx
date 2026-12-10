@@ -131,8 +131,8 @@ const BookLogin = () => {
           </div>
         )}
 
-        <input style={inp()} type="text" placeholder="Όνομα παιδιού..." value={name} onChange={e => { setName(e.target.value); setError(""); }}  maxLength={50}/>
-        <input style={inp()} type="number" placeholder="Ηλικία..." value={age} min="6" max="18" onChange={e => { setAge(e.target.value); setError(""); }} />
+        <input style={inp()} type="text" placeholder="Όνομα παιδιού…" value={name} onChange={e => { setName(e.target.value); setError(""); }}  maxLength={50}/>
+        <input style={inp()} type="number" placeholder="Ηλικία…" value={age} min="6" max="18" onChange={e => { setAge(e.target.value); setError(""); }} />
         <input style={inp()} type="email" placeholder="Email γονιού…" value={parentEmail} onChange={e => { setParentEmail(e.target.value); setError(""); }}  maxLength={100}/>
         <div style={{ fontSize: 12, color: "#765F8F", margin: "-4px 0 10px", textAlign: "left" }}>
           Θα στείλουμε ένα email στον γονιό σου για να το επιβεβαιώσει.

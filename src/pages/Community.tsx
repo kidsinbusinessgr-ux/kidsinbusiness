@@ -22,7 +22,7 @@ const Community = () => {
           : "How I adapted Chapter 2 for my class",
       excerpt:
         language === "el"
-          ? "Οι μαθητές μου λάτρεψαν την προσθήκη μιας δραστηριότητας με lego..."
+          ? "Οι μαθητές μου λάτρεψαν την προσθήκη μιας δραστηριότητας με lego…"
           : "My students loved adding a Lego-based activity...",
       likes: 24,
       comments: 8,
@@ -37,7 +37,7 @@ const Community = () => {
           : "5 ways to encourage collaboration",
       excerpt:
         language === "el"
-          ? "Μετά από 2 χρόνια διδασκαλίας επιχειρηματικότητας, αυτές είναι οι..."
+          ? "Μετά από 2 χρόνια διδασκαλίας επιχειρηματικότητας, αυτές είναι οι…"
           : "After 2 years of teaching entrepreneurship, these are my top learnings...",
       likes: 42,
       comments: 15,
@@ -52,7 +52,7 @@ const Community = () => {
           : "Mini Challenge: Business from recyclables",
       excerpt:
         language === "el"
-          ? "Δημιούργησα ένα challenge που συνδυάζει περιβαλλοντική συνείδηση..."
+          ? "Δημιούργησα ένα challenge που συνδυάζει περιβαλλοντική συνείδηση…"
           : "I created a challenge that combines environmental awareness with entrepreneurship...",
       likes: 31,
       comments: 12,

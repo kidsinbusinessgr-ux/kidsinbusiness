@@ -27,7 +27,7 @@ export const BUSINESS_PLAN_CHAPTERS: Chapter[] = [
   {
     id: 2,
     slug: "idees-kai-dhmioyrgikothta",
-    titleEl: "Ιδέες & Δημιουργικότητα",
+    titleEl: "Ιδέες και δημιουργικότητα",
     titleEn: "Ideas & Creativity",
     descriptionEl: "Ανακάλυψε πώς να εντοπίζεις ευκαιρίες και να αναπτύσσεις καινοτόμες ιδέες",
     descriptionEn: "Discover how to spot opportunities and develop innovative ideas",
@@ -51,7 +51,7 @@ export const BUSINESS_PLAN_CHAPTERS: Chapter[] = [
   {
     id: 4,
     slug: "synergasia-kai-roloi",
-    titleEl: "Συνεργασία & Ρόλοι",
+    titleEl: "Συνεργασία και ρόλοι",
     titleEn: "Collaboration & Roles",
     descriptionEl: "Κατανόησε τη σημασία της ομαδικής εργασίας και των διαφορετικών ρόλων",
     descriptionEn: "Understand the importance of teamwork and different roles",
