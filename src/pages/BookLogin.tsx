@@ -1,7 +1,10 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
-import { BOOK_USER_KEY, checkBookAccess, hadOldAccess, redeemBookCode } from "@/lib/bookAccess";
+import { BOOK_TOKEN_KEY, BOOK_USER_KEY, checkBookAccess, hadOldAccess, redeemBookCode } from "@/lib/bookAccess";
+
+// Buddy's server sends the parent's confirmation email (this site has no mail).
+const BUDDY_URL = import.meta.env.VITE_BUDDY_URL || "https://buddy.kidsinbusiness.gr";
 
 type SavedUser = { name?: string; age?: number; parentEmail?: string };
 
@@ -63,12 +66,23 @@ const BookLogin = () => {
     // Νέα εγγραφή μόνο για νέο παιδί (όχι για όποιον ξαναγράφει τον κωδικό του)
     if (!sameChild) {
       try {
-        await supabase.from("book_registrations").insert({
+        // Η εγγραφή γίνεται στον server και ο γονιός παίρνει email για να την επιβεβαιώσει
+        // (migration 20261210120000_book_parent_consent.sql, Buddy /api/book-consent).
+        const accessToken = localStorage.getItem(BOOK_TOKEN_KEY);
+        const { data: regId } = await (supabase as any).rpc("register_book_child", {
+          access_token: accessToken,
           child_name: name.trim(),
           child_age: Number(age),
           parent_email: cleanEmail,
-          registered_at: new Date().toISOString(),
         });
+        if (typeof regId === "string" && accessToken) {
+          fetch(`${BUDDY_URL}/api/book-consent`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ id: regId, accessToken }),
+            keepalive: true,
+          }).catch(() => {});
+        }
       } catch {}
     }
 
@@ -120,6 +134,9 @@ const BookLogin = () => {
         <input style={inp()} type="text" placeholder="Όνομα παιδιού..." value={name} onChange={e => { setName(e.target.value); setError(""); }}  maxLength={50}/>
         <input style={inp()} type="number" placeholder="Ηλικία..." value={age} min="6" max="18" onChange={e => { setAge(e.target.value); setError(""); }} />
         <input style={inp()} type="email" placeholder="Email γονέα..." value={parentEmail} onChange={e => { setParentEmail(e.target.value); setError(""); }}  maxLength={100}/>
+        <div style={{ fontSize: 12, color: "#765F8F", margin: "-4px 0 10px", textAlign: "left" }}>
+          Θα στείλουμε ένα email στον γονιό σου για να το επιβεβαιώσει.
+        </div>
         <input style={inp({ letterSpacing: "0.08em", textAlign: "center" })} type="text" placeholder="Κωδικός βιβλίου..."
           value={code} onChange={e => { setCode(e.target.value); setError(""); }}
           onKeyDown={e => e.key === "Enter" && handleSubmit()}  maxLength={30}/>

@@ -37,6 +37,7 @@ import BookDashboard from "@/pages/BookDashboard";
 import BookChapter from "@/pages/BookChapter";
 import BookLogin from "@/pages/BookLogin";
 import BookActivate from "@/pages/BookActivate";
+import BookConsent from "@/pages/BookConsent";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import BookFounderDashboard from "@/pages/BookFounderDashboard";
 import MarketGame from "@/pages/MarketGame";
@@ -80,6 +81,7 @@ const App = () => (
           <Route path="/auth" element={<Auth />} />
           <Route path="/book-login" element={<BookLogin />} />
           <Route path="/activate" element={<BookActivate />} />
+          <Route path="/book-consent" element={<BookConsent />} />
           <Route path="/book-founder" element={<BookFounderDashboard />} />
           <Route path="/book-admin" element={<BookFounderDashboard />} />
           <Route path="/book" element={<BookDashboard />} />
