@@ -70,7 +70,7 @@ export default function BookAuth() {
 
   const handleLogin = async () => {
     if (!email.trim() || !password.trim()) {
-      setError("Συμπλήρωσε email και κωδικό.");
+      setError("Συμπλήρωσε email και κωδικό πρόσβασης.");
       return;
     }
     setLoading(true);
@@ -80,7 +80,7 @@ export default function BookAuth() {
       password,
     });
     if (loginError) {
-      setError("Λανθασμένο email ή κωδικός. Δοκίμασε ξανά.");
+      setError("Λάθος email ή κωδικός πρόσβασης. Δοκίμασε ξανά.");
       setLoading(false);
       return;
     }
@@ -108,7 +108,7 @@ export default function BookAuth() {
           <h1 className="text-2xl font-bold text-gray-800 mb-2">Έλεγξε το email σου!</h1>
           <p className="text-gray-500 mb-6">
             Στείλαμε σύνδεσμο επιβεβαίωσης στο <strong>{email}</strong>.<br />
-            Άνοιξέ το email και κάνε κλικ στον σύνδεσμο για να συνεχίσεις.
+            Άνοιξε το email και κάνε κλικ στον σύνδεσμο για να συνεχίσεις.
           </p>
           <div className="bg-white rounded-2xl shadow p-5 text-left text-sm text-gray-600 mb-6">
             <p className="font-semibold text-gray-700 mb-2">📌 Τι να κάνεις:</p>
@@ -149,7 +149,7 @@ export default function BookAuth() {
                 mode === "register" ? "bg-white shadow text-purple-700" : "text-gray-500 hover:text-gray-700"
               }`}
             >
-              Νέα Εγγραφή
+              Νέα εγγραφή
             </button>
             <button
               onClick={() => { setMode("login"); setError(""); }}
@@ -239,7 +239,7 @@ export default function BookAuth() {
               disabled={loading}
               className="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white font-bold py-3 rounded-xl hover:opacity-90 transition-opacity disabled:opacity-50 text-sm"
             >
-              {loading ? "Φόρτωση..." : mode === "register" ? "🚀 Εγγραφή" : "✨ Σύνδεση"}
+              {loading ? "Φόρτωση…" : mode === "register" ? "🚀 Εγγραφή" : "✨ Σύνδεση"}
             </button>
           </div>
 

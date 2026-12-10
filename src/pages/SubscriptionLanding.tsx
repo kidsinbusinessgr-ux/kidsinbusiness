@@ -24,9 +24,9 @@ const SubscriptionLanding = () => {
   };
 
   const features = [
-    { icon: "📖", title: "16 Κεφάλαια", desc: "Διαδραστικό περιεχόμενο για κάθε ηλικία" },
-    { icon: "🎮", title: "Παιχνίδι Αγοράς", desc: "Simulation χρηματιστηρίου" },
-    { icon: "✅", title: "Κουίζ & Αξιολόγηση", desc: "Τεστ γνώσεων ανά κεφάλαιο" },
+    { icon: "📖", title: "16 κεφάλαια", desc: "Διαδραστικό περιεχόμενο για παιδιά 7–12 ετών" },
+    { icon: "🎮", title: "Παιχνίδι αγοράς", desc: "Εφαρμόζεις όσα έμαθες σε ένα παιχνίδι" },
+    { icon: "✅", title: "Κουίζ και αξιολόγηση", desc: "Τεστ γνώσεων ανά κεφάλαιο" },
     { icon: "👨‍👩‍👧", title: "Πίνακας γονιού", desc: "Παρακολούθηση προόδου" },
   ];
 
@@ -42,7 +42,7 @@ const SubscriptionLanding = () => {
       <header style={{ backgroundColor: "#fff", borderBottom: "1px solid rgba(0,0,0,0.06)", padding: "12px 24px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
         <img src="/logo.png" alt="Kids in Business" style={{ height: 44 }} />
         <nav style={{ display: "flex", gap: 24, alignItems: "center" }}>
-          <a href="/book" style={{ color: "#4B2A86", textDecoration: "none", fontSize: 14, fontWeight: 700 }}>Το Βιβλίο</a>
+          <a href="/book" style={{ color: "#4B2A86", textDecoration: "none", fontSize: 14, fontWeight: 700 }}>Το βιβλίο</a>
           <a href="/auth" style={{ color: "#fff", textDecoration: "none", fontSize: 14, fontWeight: 700, backgroundColor: "#4B2A86", padding: "8px 20px", borderRadius: 999 }}>Σύνδεση</a>
         </nav>
       </header>
@@ -60,7 +60,7 @@ const SubscriptionLanding = () => {
 
         {/* Feature badges */}
         <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap", marginBottom: 28 }}>
-          {["📚 16 Κεφάλαια", "🎮 Παιχνίδι Αγοράς", "✅ Κουίζ"].map((t) => (
+          {["📚 16 κεφάλαια", "🎮 Παιχνίδι αγοράς", "✅ Κουίζ"].map((t) => (
             <span key={t} style={{ backgroundColor: "rgba(255,255,255,0.2)", fontWeight: 700, borderRadius: 20, padding: "6px 16px", fontSize: 13 }}>{t}</span>
           ))}
         </div>
@@ -90,15 +90,15 @@ const SubscriptionLanding = () => {
         {/* Card 1 — Book Code */}
         <div style={{ ...cardBase, backgroundColor: "#fff", boxShadow: "0 8px 32px rgba(39,15,87,0.13)" }}>
           <div style={{ fontSize: 46, marginBottom: 12 }}>📚</div>
-          <h2 style={{ color: "#4B2A86", fontSize: 20, fontWeight: 800, margin: "0 0 8px" }}>Έχω το Βιβλίο</h2>
+          <h2 style={{ color: "#4B2A86", fontSize: 20, fontWeight: 800, margin: "0 0 8px" }}>Έχω το βιβλίο</h2>
           <p style={{ color: "#5a4070", fontSize: 12, fontWeight: 700, margin: "0 0 10px" }}>Για παιδιά 7–12 ετών</p>
           <p style={{ color: "#5a4070", fontSize: 14, lineHeight: 1.7, margin: "0 0 20px" }}>
-            Αγόρασες το βιβλίο; Εισάγαγε τον κωδικό σου και απόκτησε <strong>δωρεάν</strong> πρόσβαση στην πλατφόρμα.
+            Αγόρασες το βιβλίο; Γράψε τον κωδικό του βιβλίου και μπες <strong>δωρεάν</strong> στην πλατφόρμα.
           </p>
           {!showCodeInput ? (
             <button onClick={() => setShowCodeInput(true)}
               style={{ backgroundColor: "#4B2A86", color: "#FFFBF2", border: "none", borderRadius: 10, padding: "12px 20px", fontSize: 15, fontWeight: 700, cursor: "pointer", width: "100%" }}>
-              Εισαγωγή Κωδικού →
+              Γράψε τον κωδικό →
             </button>
           ) : (
             <div style={{ textAlign: "left" }}>
@@ -140,7 +140,7 @@ const SubscriptionLanding = () => {
             <h2 style={{ fontSize: 20, fontWeight: 800, margin: "8px 0 6px" }}>Kids in Business Finance Buddy</h2>
             <p style={{ fontSize: 14, lineHeight: 1.6, margin: 0, opacity: 0.92 }}>
               Η νέα μας εφαρμογή για παιδιά 12+: χαρτζιλίκι και στόχοι, εικονικές επενδύσεις σε πραγματικές
-              μετοχές και το δικό τους startup. Δωρεάν όσο διαρκεί η δοκιμαστική περίοδος. Την εγγραφή την κάνει ο γονιός.
+              μετοχές και τη δική τους startup. Δωρεάν όσο διαρκεί η δοκιμαστική περίοδος. Την εγγραφή την κάνει ο γονιός.
             </p>
           </div>
           <a

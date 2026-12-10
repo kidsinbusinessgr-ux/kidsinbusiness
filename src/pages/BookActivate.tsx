@@ -92,7 +92,7 @@ export default function BookActivate() {
         {/* Card */}
         <div className="bg-white rounded-2xl shadow-lg p-6">
           <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-4 mb-5 text-sm text-yellow-800 text-center">
-            📖 Ο κωδικός βρίσκεται στην <strong>πρώτη σελίδα</strong> του βιβλίου σου
+            📖 Ο κωδικός βρίσκεται στο <strong>εσωτερικό εξώφυλλο</strong> του βιβλίου σου
           </div>
 
           <div className="space-y-4">
@@ -123,7 +123,7 @@ export default function BookActivate() {
               disabled={loading}
               className="w-full bg-[#4B2A86] text-white font-bold py-3 rounded-xl hover:opacity-90 transition-opacity disabled:opacity-50"
             >
-              {loading ? "Ελέγχω τον κωδικό..." : "🚀 Ξεκλείδωσε τώρα!"}
+              {loading ? "Ελέγχω τον κωδικό…" : "🚀 Ξεκλείδωσε τώρα!"}
             </button>
           </div>
 

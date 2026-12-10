@@ -68,7 +68,7 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
             </h1>
             <p className="mt-5 max-w-xl text-lg text-white/90">
               Το βιβλίο «Μικροί Επενδυτές, Μεγάλο Μέλλον» ζωντανεύει εδώ: {BOOK_CHAPTERS.length} κεφάλαια
-              με ιστορίες, κουίζ, νομίσματα και badges. Τα {FREE_CHAPTERS} πρώτα κεφάλαια είναι δωρεάν.
+              με ιστορίες, κουίζ, νομίσματα και badges (διακρίσεις). Τα {FREE_CHAPTERS} πρώτα κεφάλαια είναι δωρεάν.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <button
@@ -227,9 +227,9 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
         </div>
       </section>
 
-      {/* Για γονείς και δασκάλους */}
+      {/* Για γονείς και εκπαιδευτικούς */}
       <section id="goneis" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-16">
-        <h2 className="text-center text-3xl font-black sm:text-4xl" style={{ color: PURPLE }}>Για γονείς και δασκάλους</h2>
+        <h2 className="text-center text-3xl font-black sm:text-4xl" style={{ color: PURPLE }}>Για γονείς και εκπαιδευτικούς</h2>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           <div className="rounded-3xl bg-white p-6 shadow-sm">
             <div className="text-3xl">📘</div>
@@ -249,7 +249,7 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
           </div>
           <div className="rounded-3xl bg-white p-6 shadow-sm">
             <div className="text-3xl">🧮</div>
-            <h3 className="mt-2 text-lg font-black">Γραμμένο από Μαθηματικό</h3>
+            <h3 className="mt-2 text-lg font-black">Γραμμένο από μαθηματικό</h3>
             <p className="mt-2 text-gray-600">
               Χρήματα, αποταμίευση, τράπεζα, πληθωρισμός και επενδύσεις, με απλά λόγια για παιδιά
               του δημοτικού.
@@ -288,7 +288,7 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
               χρήματά τους από μικρά. Άκου το μήνυμά της:
             </p>
             <audio controls preload="none" className="mt-4 w-full max-w-md" src={audioSrc}>
-              Ο browser σου δεν υποστηρίζει audio.
+              Ο browser σου δεν μπορεί να παίξει τον ήχο.
             </audio>
           </div>
         </div>
@@ -297,7 +297,7 @@ export default function BookLanding({ audioSrc }: { audioSrc: string }) {
       {/* Τελική πρόσκληση */}
       <section className="px-4 py-16" style={{ background: PURPLE }}>
         <div className="mx-auto max-w-3xl text-center text-white">
-          <h2 className="text-3xl font-black sm:text-4xl">Έτοιμος για το πρώτο νησί;</h2>
+          <h2 className="text-3xl font-black sm:text-4xl">Πάμε στο πρώτο νησί;</h2>
           <p className="mt-3 text-white/85">Το 1ο κεφάλαιο είναι δωρεάν και ανοίγει με ένα κλικ.</p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <button

@@ -133,11 +133,11 @@ const BookLogin = () => {
 
         <input style={inp()} type="text" placeholder="Όνομα παιδιού..." value={name} onChange={e => { setName(e.target.value); setError(""); }}  maxLength={50}/>
         <input style={inp()} type="number" placeholder="Ηλικία..." value={age} min="6" max="18" onChange={e => { setAge(e.target.value); setError(""); }} />
-        <input style={inp()} type="email" placeholder="Email γονιού..." value={parentEmail} onChange={e => { setParentEmail(e.target.value); setError(""); }}  maxLength={100}/>
+        <input style={inp()} type="email" placeholder="Email γονιού…" value={parentEmail} onChange={e => { setParentEmail(e.target.value); setError(""); }}  maxLength={100}/>
         <div style={{ fontSize: 12, color: "#765F8F", margin: "-4px 0 10px", textAlign: "left" }}>
           Θα στείλουμε ένα email στον γονιό σου για να το επιβεβαιώσει.
         </div>
-        <input style={inp({ letterSpacing: "0.08em", textAlign: "center" })} type="text" placeholder="Κωδικός βιβλίου..."
+        <input style={inp({ letterSpacing: "0.08em", textAlign: "center" })} type="text" placeholder="Κωδικός βιβλίου…"
           value={code} onChange={e => { setCode(e.target.value); setError(""); }}
           onKeyDown={e => e.key === "Enter" && handleSubmit()}  maxLength={30}/>
 
@@ -151,14 +151,14 @@ const BookLogin = () => {
           style={{ width: "100%", padding: "14px", borderRadius: 14, background: loading ? "#aaa" : "#4B2A86", color: "#fff", fontWeight: 800, fontSize: 16, border: "none", cursor: loading ? "default" : "pointer", marginBottom: 16 }}
           onClick={handleSubmit} disabled={loading || checking}
         >
-          {loading || checking ? "Φόρτωση..." : "Σύνδεση 🚀"}
+          {loading || checking ? "Φόρτωση…" : "Σύνδεση 🚀"}
         </button>
 
         <div style={{ fontSize: 12, color: "#aaa" }}>
-          Ο κωδικός βρίσκεται στο εξώφυλλο του βιβλίου σου
+          Ο κωδικός βρίσκεται στο εσωτερικό εξώφυλλο του βιβλίου σου
         
         <div style={{ marginTop: 12, fontSize: 11, color: "#bbb" }}>
-          <a href="/privacy" style={{ color: "#765F8F", textDecoration: "underline" }}>Πολιτική Απορρήτου & Όροι Χρήσης</a>
+          <a href="/privacy" style={{ color: "#765F8F", textDecoration: "underline" }}>Πολιτική Απορρήτου και Όροι Χρήσης</a>
         </div></div>
       </div>
     </div>
