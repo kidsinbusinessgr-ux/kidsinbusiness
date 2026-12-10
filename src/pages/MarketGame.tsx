@@ -218,7 +218,7 @@ const BizCard = ({ biz, cash, selected, onSelect }: { biz:typeof BIZ[0]; cash:nu
           <div className={`font-black ${netP>0?"text-blue-700":"text-red-600"}`}>{netP>0?"+":""}{netP} €</div>
         </div>
       </div>
-      {!canAfford && <div className="text-[10px] text-red-500 font-bold mt-1 text-center">Δεν φτάνουν τα χρήματα</div>}
+      {!canAfford && <div className="text-[10px] text-red-500 font-bold mt-1 text-center">Δε φτάνουν τα χρήματα</div>}
     </button>
   );
 };

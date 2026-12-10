@@ -243,7 +243,7 @@ export default function GameSession() {
               <h2 className="font-bold text-lg">📊 Αγορά Μεριδίων</h2>
               {round < 2 && (
                 <div className="bg-muted/50 rounded-xl p-6 text-center text-muted-foreground">
-                  Η αγορά ανοίγει στο Round 2 (Pitch & Επενδύσεις).
+                  Η αγορά ανοίγει στο Round 2 (Pitch και επενδύσεις).
                 </div>
               )}
               {round >= 2 && allCompanies.filter(c => !isTeacher && player ? c.player_id !== player.id : true).map(company => (
@@ -620,7 +620,7 @@ function TeacherRoundPanel({ session, allCompanies, players, salesInput, setSale
               </div>
             ))}
             <Button onClick={onEnterSales} className="w-full mt-2">
-              💰 Καταχώρηση & Υπολογισμός Μερισμάτων
+              💰 Καταχώρηση και υπολογισμός μερισμάτων
             </Button>
             {salesMsg && <p className="text-sm text-center">{salesMsg}</p>}
           </CardContent>

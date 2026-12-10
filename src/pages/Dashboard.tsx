@@ -416,7 +416,7 @@ const Dashboard = () => {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <BookOpen className="w-5 h-5 text-primary" />
-                Πρόοδος στις δράσεις & challenges
+                Πρόοδος στις δράσεις και στα challenges
               </CardTitle>
               <CardDescription>Συνολική εικόνα προόδου από τη σελίδα Δράσεις.</CardDescription>
             </CardHeader>

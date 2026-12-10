@@ -65,9 +65,9 @@ export interface GameTransaction {
 
 export const ROUND_NAMES: Record<number, { el: string; icon: string; description_el: string }> = {
   1: { el: 'Ίδρυση Εταιρείας', icon: '🏗️', description_el: 'Δημιούργησε την εταιρεία σου, ορίσε τιμές και ετοίμασε το pitch σου.' },
-  2: { el: 'Pitch & Επενδύσεις', icon: '🎤', description_el: 'Παρουσίασε την εταιρεία σου και επένδυσε στις εταιρείες των άλλων.' },
+  2: { el: 'Pitch και επενδύσεις', icon: '🎤', description_el: 'Παρουσίασε την εταιρεία σου και επένδυσε στις εταιρείες των άλλων.' },
   3: { el: 'Πωλήσεις', icon: '📈', description_el: 'Οι πωλήσεις καταγράφονται. Ποια εταιρεία πούλησε περισσότερο;' },
-  4: { el: 'Αποτελέσματα & Μερίσματα', icon: '🏆', description_el: 'Τα κέρδη μοιράζονται! Δες το τελικό leaderboard.' },
+  4: { el: 'Αποτελέσματα και μερίσματα', icon: '🏆', description_el: 'Τα κέρδη μοιράζονται! Δες το τελικό leaderboard.' },
 };
 
 export const COMPANY_COLORS = [

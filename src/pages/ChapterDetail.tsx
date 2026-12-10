@@ -114,7 +114,7 @@ const chapterContent: Record<string, ChapterContent> = {
     lesson2Title: "Πώς να Ενισχύσεις τη Δημιουργικότητά σου",
     lesson2Paragraphs: [
       "Προσπάθησε να βλέπεις τα πράγματα από διαφορετική οπτική.",
-      "Μην φοβάσαι να κάνεις λάθη, γιατί από αυτά μαθαίνουμε.",
+      "Μη φοβάσαι να κάνεις λάθη, γιατί από αυτά μαθαίνουμε.",
     ],
     activityTitle: "Δραστηριότητα: Δημιουργικό Brainstorming",
     activitySteps: [

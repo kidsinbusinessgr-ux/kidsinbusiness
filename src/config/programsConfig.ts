@@ -127,7 +127,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 2: Describe yourself in exactly 5 words.",
               "🃏 Card 3: What makes you happy? Explain why."
             ],
-            tipEl: "💡 Το πρώτο βήμα δεν είναι να μιλήσεις τέλεια — είναι να μιλήσεις χωρίς φόβο. Μην διορθώνεις, απλώς άκου με ενδιαφέρον και κάνε 1 ερώτηση στο τέλος κάθε απάντησης.",
+            tipEl: "💡 Το πρώτο βήμα δεν είναι να μιλήσεις τέλεια — είναι να μιλήσεις χωρίς φόβο. Μη διορθώνεις, απλώς άκου με ενδιαφέρον και κάνε 1 ερώτηση στο τέλος κάθε απάντησης.",
             tipEn: "💡 The first step is not to speak perfectly — it's to speak without fear. Don't correct, just listen with interest and ask 1 question after each answer.",
             reflectionEl: "Πώς ένιωσες όταν μιλούσες; Τι σου φάνηκε πιο εύκολο;",
             reflectionEn: "How did you feel when you spoke? What felt easiest?"
@@ -233,7 +233,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 25: Copy the movements and body language of someone next to you.",
               "🃏 Discussion: Which posture shows confidence and which shows anxiety? Demonstrate both."
             ],
-            tipEl: "💡 Μην λες «μην κοιτάς κάτω» σαν διόρθωση. Πες τι κάνει σωστά όταν συμβαίνει, ώστε να το επαναλάβει από μόνο του.",
+            tipEl: "💡 Μη λες «μην κοιτάς κάτω» σαν διόρθωση. Πες τι κάνει σωστά όταν συμβαίνει, ώστε να το επαναλάβει από μόνο του.",
             tipEn: "💡 Don't say 'don't look down' as a correction. Say what they're doing right when it happens, so they repeat it on their own.",
             reflectionEl: "Τι πρόσεξες στο σώμα σου όσο μιλούσες;",
             reflectionEn: "What did you notice about your body while you were speaking?"
@@ -305,7 +305,7 @@ export const PROGRAMS: Program[] = [
               "🃏 Card 29: Try to say 'I am angry' without speaking — only with your body.",
               "🃏 Card 30: Present something as if you're excited, but keep your face completely serious."
             ],
-            tipEl: "💡 Βιντεοσκόπησε τον εαυτό σου αν θέλεις — είναι το καλύτερο feedback! Δεν χρειάζεται να το δείξεις σε κανέναν.",
+            tipEl: "💡 Βιντεοσκόπησε τον εαυτό σου αν θέλεις — είναι το καλύτερο feedback! Δε χρειάζεται να το δείξεις σε κανέναν.",
             tipEn: "💡 Record yourself if you want — it's the best feedback! You don't have to show it to anyone.",
             reflectionEl: "Τι πρόσεξες που θέλεις να αλλάξεις; Τι σου φάνηκε καλό;",
             reflectionEn: "What did you notice that you want to change? What seemed good?"

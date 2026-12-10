@@ -91,7 +91,7 @@ export const classActivities: ClassActivity[] = [
     id: "class-3",
     title: "Virtual Stock Market",
     description:
-      "Οι μαθητές πουλάνε \"μετοχές\" της εικονικής τους επιχείρησης για να συγκεντρώσουν αρχικό κεφάλαιο.",
+      "Οι μαθητές πουλάνε «μετοχές» της εικονικής τους επιχείρησης για να συγκεντρώσουν αρχικό κεφάλαιο.",
     duration: "45 λεπτά",
     chapter: "Chapter 6",
     chapterId: "6",
